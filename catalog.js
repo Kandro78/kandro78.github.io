@@ -465,7 +465,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2263,
+    "downloads": 2264,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
