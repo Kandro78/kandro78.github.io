@@ -388,7 +388,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 281
+    "subs": 282
   },
   {
     "key": "fo3-cheatmenu",
@@ -547,7 +547,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3361
+    "subs": 3363
   },
   {
     "key": "g1r-difficultymenu",
@@ -607,7 +607,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1258
+    "subs": 1259
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -919,7 +919,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10158,
+    "subs": 10159,
     "reviewCompatibility": true
   },
   {
@@ -1275,7 +1275,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2249
+    "subs": 2248
   },
   {
     "key": "oblivionremastered-cheatmenu",
