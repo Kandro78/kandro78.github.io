@@ -1,0 +1,88 @@
+name: Refresh K78 Mods
+on:
+  workflow_dispatch:
+    inputs:
+      preview:
+        type: boolean
+        description: Test without saving or deploying
+        default: false
+  schedule:
+    - cron: '3-58/5 * * * *'
+permissions: {}
+concurrency:
+  group: k78-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.K78_CLOUD == 'enabled')
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.sync.outputs.build }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Prepare release reader
+        run: |
+          cp -r .github/site tools
+          pip install --disable-pip-version-check -q requests==2.34.2 pillow==13.0.0
+      - name: Read public listings
+        id: sync
+        env:
+          NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ github.event_name == 'schedule' && 'poll' || 'refresh' }}
+        run: python -u tools/sync.py
+      - name: Build, test in Chrome and package
+        if: steps.sync.outputs.build == 'true'
+        run: |
+          pip install --disable-pip-version-check -q playwright==1.66.1
+          python tools/build.py --social
+          python tools/test.py
+          python tools/package.py
+      - name: Store tested files for Pages
+        if: steps.sync.outputs.build == 'true' && !inputs.preview
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: _site
+      - name: Save tested release metadata and pages
+        if: steps.sync.outputs.build == 'true' && !inputs.preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git diff --cached --quiet || git commit -qm 'Update K78 public catalog and statistics'
+          git push origin HEAD:main
+  deploy:
+    needs: build
+    if: needs.build.outputs.deploy == 'true' && !inputs.preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Publish tested site
+        id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify published bytes
+        run: |
+          mkdir _site
+          cp index.html catalog.js history.json demo.html sitemap.xml _site/
+          python3 .github/site/verify.py

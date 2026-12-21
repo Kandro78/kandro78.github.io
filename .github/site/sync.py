@@ -1,0 +1,165 @@
+"""Read public release metadata. Keep credentials and raw responses out of the site."""
+import html, io, json, os, re, time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+import requests
+import discovery,release_watch
+from PIL import Image
+
+root=Path(__file__).resolve().parents[1]
+source=root/'catalog.js'
+data=json.loads(source.read_text(encoding='utf8').split(' = ',1)[1].split(';\nconst checked')[0])
+today=datetime.now(timezone.utc).date().isoformat()
+key=os.environ.pop('NEXUS_API_KEY')
+if not key:raise RuntimeError('Missing Nexus release reader secret')
+def get(path):
+    for delay in (.33,3,12):
+        time.sleep(delay)
+        r=requests.get('https://api.nexusmods.com/v3'+path,headers={'apikey':key,'User-Agent':'K78Mods/1.0'},timeout=35,allow_redirects=False)
+        if r.status_code not in (429,500,502,503,504):break
+    r.raise_for_status()
+    return r.json()['data']
+
+def clean(text):
+    return html.unescape(re.sub(r'<br\s*/?>','\n',text or '')).strip().replace('—',', ').replace('–','-')
+
+def gallery(d,uid):
+    images=[a for a in d['gallery_images'] if a['url']!= (d.get('primary_image') or {}).get('url')]
+    result=[]
+    for a in (images or d['gallery_images'])[:3]:
+        assert str(a['id']).isdigit()
+        name='gallery-'+uid+'-'+str(a['id'])
+        dest=root/'assets'/(name+'.webp')
+        if not dest.exists():
+            u=urlparse(a['url'])
+            assert u.scheme=='https' and u.hostname in ('staticdelivery.nexusmods.com','images.nexusmods.com')
+            r=requests.get(a['url'],timeout=35)
+            r.raise_for_status()
+            image=Image.open(io.BytesIO(r.content))
+            image.thumbnail((1280,1280))
+            image.save(dest,quality=87)
+        result.append(name)
+    return result
+
+def refresh(x,items):
+    uid=x['mod']['id']
+    assert uid.isdigit()
+    for m in items:
+        m['downloads']=None if m['key'].endswith('-tweaks') else x['stats']['downloads']
+        m['nexusStatus']=x['mod']['status']
+    if x['mod']['status']!='published':return
+    stamp=[x['updated_at'],x['media_count'],x['file_count'],x['quarantined_file_count']]
+    if all(m.get('stamp')==stamp for m in items) and not os.getenv('FULL_CHECK'):return
+    files=get('/mods/'+uid+'/files')['mod_files']
+    versions=[]
+    for f in files:
+        versions.extend(get('/mod-files/'+f['id']+'/versions')['versions'])
+    logs=get('/mods/'+uid+'/changelogs')
+    for m in items:
+        opt=m['key'].endswith('-tweaks')
+        choices=[v for v in versions if v['category']==('optional' if opt else 'main') and (not opt or 'Optional Tweaks' in v['name'])]
+        choices=[v for v in choices if v['is_primary']] or choices
+        if len(choices)!=1:
+            m['nexusStatus']='check files'
+            continue
+        v=choices[0]
+        if m['repo']!='K78CheatHub' and v['description']:m['note']=clean(v['description'])
+        if not opt and (m.get('stamp') or m['version']!=v['version']):
+            m['shots']=gallery(get('/mods/'+uid),uid) or m['shots']
+        if m['version']!=v['version']:m['reviewCompatibility']=True
+        m.update(stamp=stamp,scan=v['security_scan_status'],version=v['version'],date=v['uploaded_at'][:10])
+        m['changes']=next(([clean(s) for s in log['entries']] for log in logs if log['version']==m['version']),[])
+        assert re.fullmatch(r'[\w.+ -]+',m['version'])
+    print('Checked',items[0]['key'],flush=True)
+
+owners=release_watch.owners(get)
+observed={'Nexus':release_watch.nexus_stamp(owners),'GitHub':{}}
+pages={}
+for x in owners:
+    d=x['mod']
+    pages[discovery.public_url(d)]=x
+known={m['nexus'].split('?')[0] for m in data if m['nexus']}
+if len(known.intersection(pages))<len(known)*.85:raise RuntimeError('Incomplete Nexus owner list')
+for url in sorted(known):
+    items=[m for m in data if m['nexus'].split('?')[0]==url]
+    if url in pages:refresh(pages[url],items)
+    else:
+        for m in items:m['nexusStatus']='unlisted'
+for url in sorted(pages.keys()-known):
+    discovery.add_nexus(data,pages[url],refresh)
+try:profile=discovery.workshop_profile()
+except requests.RequestException as exc:
+    print('Workshop discovery deferred:',type(exc).__name__)
+    profile={}
+steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
+ids=sorted(set(steam)|set(profile))
+details=release_watch.details(ids)
+observed['Steam']=release_watch.steam_stamp(details)
+for item in details:
+    uid=item['publishedfileid']
+    if uid not in steam:discovery.add_steam(data,item,profile.get(uid),root/'assets')
+steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
+for item in details:
+    if item['publishedfileid'] not in steam:continue
+    m=steam[item['publishedfileid']]
+    m['steamOK']=item['result']==1 and item.get('visibility')==0 and not item.get('banned')
+    m['subs']=item.get('subscriptions',0) if m['steamOK'] else None
+    if m['steamOK'] and not m['nexus']:
+        date=datetime.fromtimestamp(item['time_updated'],timezone.utc).date().isoformat()
+        if date>m['date']:
+            m['date']=date
+            m['version']='Workshop'
+            m['reviewCompatibility']=True
+try:
+    for repo in discovery.github_candidates(data):
+        r=discovery.github_get('https://api.github.com/repos/Kandro78/'+repo['name']+'/releases/latest')
+        if r.status_code==404:continue
+        r.raise_for_status()
+        discovery.add_github(data,repo,r.json())
+except requests.RequestException as exc:
+    print('GitHub discovery deferred:',type(exc).__name__)
+discovery.page_keys(data)
+for m in data:
+    if not m['repo']:continue
+    releases=[]
+    url='https://api.github.com/repos/Kandro78/'+m['repo']+'/releases?per_page=100'
+    while url:
+        r=discovery.github_get(url)
+        m['githubOK']=r.status_code!=404
+        if not m['githubOK']:break
+        r.raise_for_status()
+        releases+=r.json()
+        url=r.links.get('next',{}).get('url')
+    packages=release_watch.packages
+    m['githubDownloads']=sum(a['download_count'] for rel in releases for a in packages(rel))
+    latest=next((v for v in releases if not v['prerelease'] and packages(v)),None)
+    if not latest:m['githubOK']=False
+    else:
+        observed['GitHub'][m['repo']]=release_watch.github_stamp(latest)
+        m['githubVersion']=latest['tag_name'].lstrip('v')
+        if not m['nexus']:
+            m.update(version=m['githubVersion'],date=latest['published_at'][:10])
+        if m['githubVersion']==m['version'] and latest['body']:m['changes']=[clean(latest['body'])]
+for m in data:
+    if any(m.get(k)==False for k in ('steamOK','githubOK')) or m.get('nexusStatus','published')!='published' or m['scan']=='quarantined':
+        print('Review availability:',m['key'])
+import hashlib
+observed['statisticsWindow']=int(time.time()//21600)
+digest=hashlib.sha256(json.dumps(observed,sort_keys=True).encode()).hexdigest()
+prior=root/'.github/release-digest'
+changed=not prior.exists() or prior.read_text().strip()!=digest
+if os.getenv('MODE')=='poll' and not changed:
+    print('No release changes.')
+    raise SystemExit(0)
+prior.write_text(digest+'\n')
+history=root/'history.json'
+readings=json.loads(history.read_text()) if history.exists() else {}
+readings[today]={k:sum(m.get(k) or 0 for m in data) for k in ['downloads','githubDownloads','subs']}
+history.write_text(json.dumps(readings,indent=2)+'\n')
+source.write_text('const catalog = '+json.dumps(data,ensure_ascii=False,indent=2)+';\nconst checked = "'+today+'";\n',encoding='utf8',newline='\n')
+print(readings[today])
+
+with open(os.environ['GITHUB_OUTPUT'],'a') as output:
+    print('build=true',file=output)
+
