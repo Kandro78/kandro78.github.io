@@ -74,7 +74,7 @@ document.addEventListener('keydown',e=>{
 })
 const updates=()=>'<h2 id="heading">Recently updated</h2>'+[...catalog].sort(newest).map(m=>`<a class="update" href="${m.key}.html"><small>${m.date}</small><div>${m===hub?m.title:esc(m.game+' · '+m.title)}<p>${esc((m.changes?.[0]||'View release details').slice(0,200))}</p></div><span>${m.version}</span></a>`).join('')
 const about=`<h2 id="heading">Kandro78</h2><p>I make free mods for PC games, from in-game cheat menus to camera tweaks and community patches. K78 Cheat Hub brings controls for 32 games into one Windows app.</p>
-<h3>${fmt(catalog.reduce((a,m)=>a+m.downloads,0))} Nexus downloads</h3><p>Nexus counts and versions were checked on ${checked}. Shared pages count once. Workshop subscriptions are separate. GitHub counts include public release assets across versions.</p>
+<h3>${fmt(catalog.reduce((a,m)=>a+m.downloads,0))} Nexus downloads</h3><p>Nexus counts and versions were checked on ${checked}. Shared pages count once. Workshop subscriptions are separate. GitHub counts include release ZIPs across versions.</p>
 <p>Game artwork belongs to the respective publishers. Cthulhu illustration generated with AI. This site is independent of the game studios.</p>
 <div class="links"><a class="btn" href="https://ko-fi.com/kandro78">Support on Ko-fi</a><a class="btn" href="https://www.nexusmods.com/profile/Kandro78/mods">Nexus profile</a></div>`
 let origin='home'

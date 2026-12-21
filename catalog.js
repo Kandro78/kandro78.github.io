@@ -54,7 +54,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2796
+    "subs": 2797
   },
   {
     "key": "cp2077-cheatmenu",
@@ -388,7 +388,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 280
+    "subs": 281
   },
   {
     "key": "fo3-cheatmenu",
@@ -547,7 +547,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3359
+    "subs": 3360
   },
   {
     "key": "g1r-difficultymenu",
@@ -607,7 +607,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1257
+    "subs": 1258
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -808,7 +808,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6243,
+    "downloads": 6244,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -889,7 +889,7 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.1.0",
+    "version": "3.6.0",
     "date": "2026-12-21",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
@@ -899,25 +899,28 @@ const catalog = [
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
-      "31293131722506-0",
-      "31293131722506-1",
-      "31293131722506-2"
+      "gallery-31293131722506-27668",
+      "gallery-31293131722506-27669",
+      "gallery-31293131722506-27670"
     ],
-    "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8.",
+    "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T10:43:03Z",
-      14,
-      23,
+      "2026-12-21T22:14:43Z",
+      17,
+      24,
       0
     ],
     "changes": [
-      "- Spawn Bandit, Spawn Cuman and both elite buttons now share 33 faces with Soldiers & Horses. Each enemy type cycles through eight outfits and six weapon sets in separate shuffled orders.",
-      "- Bandits mix swords, axes, maces and war hammers. Cumans can carry sabres and Cuman shields.",
-      "- Elites keep their heavy armour, top combat level and Master Strike. Their weapon sets include the tier 3 Duelling longsword."
+      "- Make a separate manual save before using Refund point. It resets all perks and relearns the others. Leave the controls alone until the menu returns. The mod does not make a backup.",
+      "- Henry > Stats & Skills lets you lower individual levels without losing XP or perks. Lower levels apply across saves and restarts. Reset restores your earned level. Reset All clears every lowered level.",
+      "- Henry > Individual Perks lists 268 perks in 20 groups. Gold checks show learned perks as soon as you load a save. Press + twice to add a perk for free or - twice to remove it without a refund.",
+      "- To get a point back for an eligible perk you bought, press - once, choose Refund point and confirm with \"I saved. Refund\". The menu restores tracked free perks at no cost. Lowered levels, missing prerequisites or unexpected point totals can block a refund.",
+      "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10155
+    "subs": 10156,
+    "reviewCompatibility": true
   },
   {
     "key": "kcd2-skiplogos",
@@ -1366,7 +1369,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1669
+    "subs": 1668
   },
   {
     "key": "tww3-cheatmenu",
@@ -1398,7 +1401,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3018
+    "subs": 3019
   },
   {
     "key": "underrail-cheatmenu",
