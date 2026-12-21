@@ -526,7 +526,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 1972,
+    "downloads": 1973,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -547,7 +547,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3360
+    "subs": 3361
   },
   {
     "key": "g1r-difficultymenu",
@@ -588,7 +588,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1674,
+    "downloads": 1675,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8169,
+    "downloads": 8170,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1160,7 +1160,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9162,
+    "downloads": 9167,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2248
+    "subs": 2249
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1412,7 +1412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 911,
+    "downloads": 912,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
