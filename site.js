@@ -21,7 +21,7 @@ const featured = ['kcd2','cp2077','skyrimse','ds3','g1r','bannerlord','witcher3'
 const rank=m=>{const i=featured.indexOf(m.key.split('-')[0]);return (i<0?100:i)+(m.category==='Cheat menus'?0:200)}
 const newest=(a,b)=>b.date.localeCompare(a.date)
 const fmt=n=>n.toLocaleString('en-US')
-const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const repo=m=>'https://github.com/Kandro78/'+m.repo
 const categories=['All mods','Cheat menus','Gameplay','Patches','Utilities','Favorites']
 const favorites=new Set()
@@ -34,7 +34,7 @@ function render(){
   $('#total').textContent=data.length+' '+(data.length===1?'mod':'mods')+' · '+new Set(data.map(m=>m.game)).size+' '+(new Set(data.map(m=>m.game)).size===1?'game':'games')
   $('#empty').hidden=!!data.length
   $('#list').innerHTML=data.map((m,i)=>`<div class="tile"><a href="${m.key}.html" class="card">
-   <div class="cover"><img loading="${i<4?'eager':'lazy'}" src="assets/${m.art}.webp" alt=""><span class="version">${m.version==='Workshop'?'Steam':'v'+m.version}</span></div>
+   <div class="cover"><img loading="${i<4?'eager':'lazy'}" src="assets/${m.art}.webp" alt=""><span class="version">${m.version==='Workshop'?'Steam':'v'+esc(m.version)}</span></div>
    <div class="copy"><strong>${esc(m.game)}</strong><small>${esc(m.title)}</small>
    <div class="info">${m.downloads!=null?svg('download')+fmt(m.downloads)+' Nexus downloads':m.repo?'GitHub':m.steam?'Steam Workshop':'Nexus Mods'}<i>${svg('arrow')}</i></div></div></a><button class="star" data-key="${m.key}" aria-pressed="${favorites.has(m.key)}" aria-label="Favorite ${esc(m.game)} ${esc(m.title)}">★</button></div>`).join('')
   document.querySelectorAll('.tile').forEach((tile,i)=>{
@@ -72,7 +72,7 @@ document.addEventListener('keydown',e=>{
     e.preventDefault();query.focus();query.scrollIntoView({block:'center'})
   }
 })
-const updates=()=>'<h2 id="heading">Recently updated</h2>'+[...catalog].sort(newest).map(m=>`<a class="update" href="${m.key}.html"><small>${m.date}</small><div>${m===hub?m.title:esc(m.game+' · '+m.title)}<p>${esc((m.changes?.[0]||'View release details').slice(0,200))}</p></div><span>${m.version}</span></a>`).join('')
+const updates=()=>'<h2 id="heading">Recently updated</h2>'+[...catalog].sort(newest).map(m=>`<a class="update" href="${m.key}.html"><small>${m.date}</small><div>${m===hub?m.title:esc(m.game+' · '+m.title)}<p>${esc((m.changes?.[0]||'View release details').slice(0,200))}</p></div><span>${esc(m.version)}</span></a>`).join('')
 const about=`<h2 id="heading">Kandro78</h2><p>I make free mods for PC games, from in-game cheat menus to camera tweaks and community patches. K78 Cheat Hub brings controls for 32 games into one Windows app.</p>
 <h3>${fmt(catalog.reduce((a,m)=>a+m.downloads,0))} Nexus downloads</h3><p>Nexus counts and versions were checked on ${checked}. Shared pages count once. Workshop subscriptions are separate. GitHub counts include release ZIPs across versions.</p>
 <p>Game artwork belongs to the respective publishers. Cthulhu illustration generated with AI. This site is independent of the game studios.</p>

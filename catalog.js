@@ -95,7 +95,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1956,
+    "downloads": 1957,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -797,7 +797,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1579
+    "subs": 1580
   },
   {
     "key": "kcd1-cheatmenu",
@@ -919,7 +919,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10156,
+    "subs": 10158,
     "reviewCompatibility": true
   },
   {
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10089,
+    "downloads": 10092,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1061,7 +1061,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9763
+    "subs": 9762
   },
   {
     "key": "poe1-treeoverlay",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2247
+    "subs": 2248
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1348,7 +1348,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2812,
+    "downloads": 2814,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1369,7 +1369,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1668
+    "subs": 1669
   },
   {
     "key": "tww3-cheatmenu",
@@ -1401,7 +1401,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3019
+    "subs": 3020
   },
   {
     "key": "underrail-cheatmenu",
@@ -1535,7 +1535,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1432,
+    "downloads": 1433,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -1566,7 +1566,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 443,
+    "downloads": 445,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
