@@ -1,0 +1,1743 @@
+const catalog = [
+  {
+    "key": "k78-cheathub",
+    "game": "Windows 10 and 11",
+    "title": "K78 Cheat Hub",
+    "version": "1.9.0",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/site/mods/2669",
+    "steam": "",
+    "repo": "K78CheatHub",
+    "downloads": 308,
+    "scan": "quarantined",
+    "category": "Trainer",
+    "art": "0",
+    "shots": [
+      "hub0",
+      "hub1"
+    ],
+    "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T19:25:17Z",
+      3,
+      4,
+      3
+    ],
+    "changes": [
+      "Press Play in the Hub to start Dark Souls III offline, even with Auto-connect off. Steam can stay online. Your saved Launch Setting stays the same.\n\nCheck for Offline on the title screen. If the Hub can't confirm it, you'll see a warning and Auto-connect will skip that session.\n\nConnecting to an already running game leaves its login options unchanged. To play online again, close DS3 and launch it outside the Hub without the standalone Cheat Menu.\n\nFixed an error that could appear when the Play button regained focus after closing a game.\r\n\r\nSHA-256: e2a0e2c1c07e330a10a4cd05c6373f65b31b0295a81476e62fdec6af84b48d4c"
+    ],
+    "githubOK": true,
+    "githubDownloads": 364,
+    "githubVersion": "1.9.0"
+  },
+  {
+    "key": "brotato-cheatmenu",
+    "game": "Brotato",
+    "title": "Cheat Menu",
+    "version": "1.2.0",
+    "date": "2026-12-13",
+    "nexus": "",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832015651",
+    "repo": "",
+    "downloads": null,
+    "scan": "",
+    "category": "Cheat menus",
+    "art": "1942280",
+    "shots": [
+      "brotato0",
+      "brotato1",
+      "brotato2",
+      "brotato3",
+      "brotato4",
+      "brotato5"
+    ],
+    "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
+    "steamOK": true,
+    "subs": 2796
+  },
+  {
+    "key": "cp2077-cheatmenu",
+    "game": "Cyberpunk 2077",
+    "title": "Cheat Menu",
+    "version": "1.1.0",
+    "date": "2026-12-01",
+    "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
+    "steam": "",
+    "repo": "",
+    "downloads": 2936,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1091500",
+    "shots": [
+      "14315126037644-0",
+      "14315126037644-1",
+      "14315126037644-2"
+    ],
+    "note": "Install with Vortex or extract into the game folder (r6\\scripts\\CheatMenu). For 2.5 and 2.51. Needs RED4ext, redscript 0.5.32 (not 1.0), Codeware and TweakXL. For 2.51 use the December 14 or newer versions.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-01T08:02:02Z",
+      7,
+      2,
+      0
+    ],
+    "changes": [
+      "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
+    ]
+  },
+  {
+    "key": "dao-cheatmenu",
+    "game": "Dragon Age: Origins",
+    "title": "Cheat Menu",
+    "version": "1.0.16",
+    "date": "2026-12-17",
+    "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
+    "steam": "",
+    "repo": "",
+    "downloads": 1956,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "47810",
+    "shots": [
+      "601295428573-0",
+      "601295428573-1",
+      "601295428573-2"
+    ],
+    "note": "The standalone version: extract into the game folder so you get bin_ship\\dinput8.dll, then press F8 in a loaded game. Take this one unless you use DAO Lib. Install only one of the two main files.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-17T23:02:31Z",
+      10,
+      10,
+      0
+    ],
+    "changes": [
+      "- Abilities tab: Learn now puts a learned talent or spell on that character's quickbar, so spells from other classes can be used (they sit in no talent tree to drag from). Remove takes it off the bar again.",
+      "- Abilities tab: new \"Remove and refund\" button that also gives back the talent, spell or skill point.",
+      "- Combat tab: \"Unlock nearby locks\" opens locked doors and chests around you, as a successful lockpick would. Locks that need a key or that no rogue can pick stay locked.",
+      "- Combat tab: \"Learn all crafting recipes\" adds every herbalism, poison, trap and rune recipe to the crafting book.",
+      "- New texts in all 9 languages (AI translations; corrections welcome)."
+    ]
+  },
+  {
+    "key": "enderal-cheatmenu",
+    "game": "Enderal Special Edition",
+    "title": "Cheat Menu",
+    "version": "1.0.3",
+    "date": "2026-11-23",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
+    "steam": "",
+    "repo": "",
+    "downloads": 393,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "976620",
+    "shots": [
+      "15826954486911-0",
+      "15826954486911-1",
+      "15826954486911-2"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable EnderalCheatMenu.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-23T20:17:07Z",
+      6,
+      8,
+      0
+    ],
+    "changes": [
+      "The title above the item lists in the F8 menu no longer runs into the scroll-up arrow (all languages). The scroll arrows now sit at the right end of the list, and long titles shrink to fit."
+    ]
+  },
+  {
+    "key": "enderal-fasttravel",
+    "game": "Enderal Special Edition",
+    "title": "Fast Travel Toggle",
+    "version": "1.0.0",
+    "date": "2026-10-19",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1138",
+    "steam": "",
+    "repo": "",
+    "downloads": 365,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486898-0"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Fast Travel MCM.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-19T15:02:29Z",
+      2,
+      2,
+      0
+    ],
+    "changes": []
+  },
+  {
+    "key": "enderal-lootgoblin",
+    "game": "Enderal Special Edition",
+    "title": "Loot Goblin",
+    "version": "1.2.0",
+    "date": "2026-11-07",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1135",
+    "steam": "",
+    "repo": "",
+    "downloads": 100,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486895-0",
+      "15826954486895-1"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Loot Goblin MCM.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-07T02:35:07Z",
+      3,
+      4,
+      0
+    ],
+    "changes": [
+      "Coin purses now count as Gold (renamed \"Gold and coin purses\" in the settings page) and are picked up even when Plant Vacuum is installed. Purses in someone else's house stay put while \"Other people's things\" is on.",
+      "New \"Gems\" switch for diamonds, rubies and other gemstones (they used to be under Other).",
+      "New \"Jewelry\" switch for rings, necklaces and circlets (they used to be under Equipment)."
+    ]
+  },
+  {
+    "key": "enderal-passiveregen",
+    "game": "Enderal Special Edition",
+    "title": "Passive Regen",
+    "version": "1.0.0",
+    "date": "2026-10-19",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1137",
+    "steam": "",
+    "repo": "",
+    "downloads": 288,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486897-0"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Passive Regen MCM.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-19T15:02:48Z",
+      2,
+      2,
+      0
+    ],
+    "changes": []
+  },
+  {
+    "key": "enderal-plantvacuum",
+    "game": "Enderal Special Edition",
+    "title": "Plant Vacuum",
+    "version": "1.3.0",
+    "date": "2026-12-10",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1133",
+    "steam": "",
+    "repo": "",
+    "downloads": 135,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486893-0",
+      "15826954486893-1",
+      "15826954486893-2"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Plant Vacuum MCM.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-10T21:19:05Z",
+      4,
+      2,
+      0
+    ],
+    "changes": [
+      "Coin purses have their own switch: Mod Configuration > Plant Vacuum > Coin purses (or IncludeCoinPurses in PlantVacuum.ini). Turning it off keeps purses out while herbs are still picked. Chests and other containers are never opened."
+    ]
+  },
+  {
+    "key": "enderal-sprintjump",
+    "game": "Enderal Special Edition",
+    "title": "Sprint Jump",
+    "version": "1.1.1",
+    "date": "2026-11-30",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
+    "steam": "",
+    "repo": "",
+    "downloads": 1506,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486896-0"
+    ],
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Sprint Jump MCM.esp.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-30T19:51:20Z",
+      2,
+      2,
+      0
+    ],
+    "changes": [
+      "Changes you make in the settings page are now saved in a separate file, Data\\SKSE\\Plugins\\SprintJump_User.ini, so updating the mod no longer resets them.",
+      "Removed leftover debug logging."
+    ]
+  },
+  {
+    "key": "enderal-weightless",
+    "game": "Enderal Special Edition",
+    "title": "Weightless Ingredients (or everything)",
+    "version": "2.0.0",
+    "date": "2026-10-19",
+    "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1134",
+    "steam": "",
+    "repo": "",
+    "downloads": 341,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "976620",
+    "shots": [
+      "15826954486894-0",
+      "15826954486894-1"
+    ],
+    "note": "Remove any classic Weightless plugins first. Install with your mod manager, or extract into Enderal SE's Data folder and enable Enderal - Weightless MCM.esp. Switch tabs in Mod Configuration > Weightless. Covers items from other mods.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-19T13:59:13Z",
+      3,
+      11,
+      0
+    ],
+    "changes": [
+      "New SKSE version: one plugin for every inventory tab, each switchable in game under Mod Configuration > Weightless.",
+      "Changes take effect immediately, cover items from other mods too and edit no records.",
+      "The 1.0.0 plugin files remain available as classic optional files for setups without SKSE."
+    ]
+  },
+  {
+    "key": "eu4-achievement-enabler",
+    "game": "Europa Universalis IV",
+    "title": "EU4 Achievement Enabler",
+    "version": "1.1.2",
+    "date": "2026-12-15",
+    "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
+    "steam": "",
+    "repo": "",
+    "downloads": 202,
+    "scan": "cleared",
+    "category": "Utilities",
+    "art": "236850",
+    "shots": [
+      "6554120093735-0"
+    ],
+    "note": "Download manually. If another mod already uses version.dll, rename that DLL to version_chain.dll first. Extract this version.dll next to eu4.exe in the game folder, outside the mod folder. Start the game normally.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-15T20:08:32Z",
+      1,
+      1,
+      0
+    ],
+    "changes": [
+      "Rebuilt with a different compiler version. Nexus had quarantined 1.1.0 and 1.1.1 because some antivirus engines flagged the DLL (false positive); this build is at 0 of 73 on VirusTotal.",
+      "version_chain.dll is now loaded on the first version.dll call, no longer while the DLL itself is loading.",
+      "The checksum patch no longer makes memory writable and executable at the same time.",
+      "version.dll now carries version information."
+    ]
+  },
+  {
+    "key": "eu4-cheatmenu",
+    "game": "Europa Universalis IV",
+    "title": "Cheat Menu",
+    "version": "3.0.0",
+    "date": "2026-11-08",
+    "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
+    "repo": "",
+    "downloads": 178,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "236850",
+    "shots": [
+      "6554120093734-0",
+      "6554120093734-1",
+      "6554120093734-2"
+    ],
+    "note": "Install with Vortex or extract dtuner.mod and the dtuner folder into Documents\\Paradox Interactive\\Europa Universalis IV\\mod. Add EU4 Cheat Menu to your active playset in the Paradox launcher. Install over 2.0.0 if updating.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-08T15:39:52Z",
+      10,
+      2,
+      0
+    ],
+    "changes": [
+      "The mod is the EU4 Cheat Menu again.",
+      "F8 / Insert / the top bar button open the cheat menu first.",
+      "The Difficulty Tuner (presets, You/AI settings, scaling, nemesis, challenges) is still complete, behind the new Difficulty button in the cheat menu.",
+      "With locked challenge settings the menu opens on the Tuner, as the cheats are locked.",
+      "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
+    ],
+    "steamOK": true,
+    "subs": 280
+  },
+  {
+    "key": "fo3-cheatmenu",
+    "game": "Fallout 3",
+    "title": "Cheat Menu",
+    "version": "1.0.3",
+    "date": "2026-11-25",
+    "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
+    "steam": "",
+    "repo": "",
+    "downloads": 956,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "22370",
+    "shots": [
+      "515396103308-0",
+      "515396103308-1",
+      "515396103308-2"
+    ],
+    "note": "Install with Vortex or MO2. Needs FOSE 1.2 beta 2 on Fallout 3 1.7.0.3 (Steam 1.7.0.4: Anniversary Patcher first).",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-25T04:52:02Z",
+      9,
+      4,
+      0
+    ],
+    "changes": [
+      "F8 now opens the menu on its own, without the pause menu behind it. Esc or F8 closes it; the pause menu entry stays.",
+      "New Settings tab: change the menu key and the spawn hotkey, pick the controller button that selects (A, X or Y), open the menu with the controller (hold Back, LB or the right stick, or Back + Start; off by default), skip the startup screens (off by default).",
+      "Controller: buttons pressed while the cheat menu is selected no longer reach the pause menu behind it (Quit).",
+      "Reorganized tabs: Movement speed on Player, Go to quest target on World, a Perks search and an \"Owned only\" filter.",
+      "Kill, Kill everyone nearby and Remove everything you spawned ask for a second click first.",
+      "Long item names are cut with \"...\" (full name in the info), duplicate names are numbered, and texts sit in the middle of their boxes.",
+      "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
+    ]
+  },
+  {
+    "key": "fo4-cheatmenu",
+    "game": "Fallout 4",
+    "title": "Cheat Menu",
+    "version": "1.6.2",
+    "date": "2026-11-25",
+    "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
+    "steam": "",
+    "repo": "",
+    "downloads": 3399,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "377160",
+    "shots": [
+      "4943507468609-0",
+      "4943507468609-1",
+      "4943507468609-2"
+    ],
+    "note": "F4SE plugin for Fallout 4 1.11.240 (F4SE 0.7.9). For 1.10.163 use the 1.10.163 file. Install with your mod manager or extract into the Data folder.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-25T17:13:49Z",
+      10,
+      2,
+      0
+    ],
+    "changes": [
+      "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
+    ]
+  },
+  {
+    "key": "fnv-cheatmenu",
+    "game": "Fallout: New Vegas",
+    "title": "Cheat Menu",
+    "version": "1.8.2",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
+    "steam": "",
+    "repo": "",
+    "downloads": 2263,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "22380",
+    "shots": [
+      "558345848831-0",
+      "558345848831-1",
+      "558345848831-2"
+    ],
+    "note": "Install with Vortex or MO2. Needs xNVSE.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T20:07:13Z",
+      9,
+      16,
+      0
+    ],
+    "changes": [
+      "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
+    ]
+  },
+  {
+    "key": "g1r-achievementswithmods",
+    "game": "Gothic 1 Remake",
+    "title": "Achievements With Mods",
+    "version": "1.0.2",
+    "date": "2026-12-12",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
+    "repo": "",
+    "downloads": 1920,
+    "scan": "cleared",
+    "category": "Utilities",
+    "art": "1297900",
+    "shots": [
+      "31658203939494-0"
+    ],
+    "note": "Extract into the game folder (creates G1R\\Mods\\Kandro78-AchievementsWithMods), then tick the mod in the Mod Management UI.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-12T18:57:57Z",
+      1,
+      3,
+      0
+    ],
+    "changes": [
+      "The game writes into your save that achievements are off as soon as you play it with mods, and they then stay off even after you remove the mods. The mod now switches them back on in the save. Saves you already made with mods are fixed too: load them once with this version and save.",
+      "Steam's progress counters (for example 0/5) can catch up this way: start the game once without mods, load that save and choose \"Continue anyway\". While mods are loaded, the counters still don't move."
+    ],
+    "steamOK": false,
+    "subs": null
+  },
+  {
+    "key": "g1r-cheatmenu",
+    "game": "Gothic 1 Remake",
+    "title": "Cheat Menu",
+    "version": "3.0.2",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
+    "repo": "",
+    "downloads": 1972,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1297900",
+    "shots": [
+      "31658203939477-0",
+      "31658203939477-1",
+      "31658203939477-2"
+    ],
+    "note": "For Gothic 1 Remake 1.1 or later, without UE4SS. Extract into the game folder containing G1R so you get G1R\\Mods\\Kandro78-G1RCheatMenu. In Steam, open the Mod Management UI, tick G1R Cheat Menu and click Start Game.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T17:32:30Z",
+      12,
+      24,
+      0
+    ],
+    "changes": [
+      "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
+    ],
+    "steamOK": true,
+    "subs": 3359
+  },
+  {
+    "key": "g1r-difficultymenu",
+    "game": "Gothic 1 Remake",
+    "title": "Difficulty Menu",
+    "version": "1.0.1",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/714",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836299905",
+    "repo": "",
+    "downloads": 125,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "1297900",
+    "shots": [
+      "31658203939530-0"
+    ],
+    "note": "Change the difficulty during a run with F8. Extract into the game folder, then enable it in the game's Mod Management UI.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T16:43:29Z",
+      2,
+      2,
+      0
+    ],
+    "changes": [
+      "Fixed: F8 and the menu's other keys could stop working after the game let go of the hero and took him over again."
+    ],
+    "steamOK": true,
+    "subs": 151
+  },
+  {
+    "key": "g1r-unofficialpatch",
+    "game": "Gothic 1 Remake",
+    "title": "Unofficial Patch",
+    "version": "1.0.32",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
+    "repo": "",
+    "downloads": 1674,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "1297900",
+    "shots": [
+      "31658203939516-0"
+    ],
+    "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T15:18:48Z",
+      2,
+      23,
+      0
+    ],
+    "changes": [
+      "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
+    ],
+    "steamOK": true,
+    "subs": 1257
+  },
+  {
+    "key": "g1r-unofficialpatch-tweaks",
+    "game": "Gothic 1 Remake",
+    "title": "Unofficial Patch · Optional Tweaks",
+    "version": "1.0.11",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/700?tab=files",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837490952",
+    "repo": "",
+    "downloads": null,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "1297900",
+    "shots": [],
+    "note": "Optional add-on for G1R Unofficial Patch 1.0.27+: closed exploits and design changes. New in 1.0.11: a Fire Mage thrown out of the Old Camp can join the Water Mages without becoming a mercenary. Extract into the game folder and enable both mods.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T15:18:48Z",
+      2,
+      23,
+      0
+    ],
+    "changes": [],
+    "steamOK": true,
+    "subs": 235
+  },
+  {
+    "key": "gk2-cheatmenu",
+    "game": "Graveyard Keeper 2",
+    "title": "Cheat Menu",
+    "version": "2.0.1",
+    "date": "2026-12-19",
+    "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
+    "repo": "",
+    "downloads": 1368,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "4358690",
+    "shots": [
+      "43843026157985-0",
+      "43843026157985-1",
+      "43843026157985-2"
+    ],
+    "note": "Extract into the game folder. Needs game version 1.011 or newer (the game ships BepInEx).",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-19T14:25:32Z",
+      11,
+      4,
+      0
+    ],
+    "changes": [
+      "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
+    ],
+    "steamOK": true,
+    "subs": 714
+  },
+  {
+    "key": "hades-cheatmenu",
+    "game": "Hades",
+    "title": "Cheat Menu",
+    "version": "1.1.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/hades/mods/251",
+    "steam": "",
+    "repo": "",
+    "downloads": 1795,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1145360",
+    "shots": [
+      "11458972745979-0",
+      "11458972745979-1",
+      "11458972745979-2"
+    ],
+    "note": "Extract into the Hades Content folder, then run modimporter.exe. Requires ModImporter.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T12:46:12Z",
+      7,
+      1,
+      0
+    ],
+    "changes": [
+      "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
+    ]
+  },
+  {
+    "key": "hades2-cheatmenu",
+    "game": "Hades II",
+    "title": "Cheat Menu",
+    "version": "1.1.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/hades2/mods/145",
+    "steam": "",
+    "repo": "",
+    "downloads": 1216,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1145350",
+    "shots": [
+      "27290222198929-0",
+      "27290222198929-1",
+      "27290222198929-2"
+    ],
+    "note": "Extract into the Hades II game folder. Requires Hell2Modding.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T12:46:16Z",
+      6,
+      2,
+      0
+    ],
+    "changes": [
+      "New row \"Keep Cheats On\" (Player tab): invulnerability, endless Magick, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default.",
+      "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
+    ]
+  },
+  {
+    "key": "standsurvivors-cheatmenu",
+    "game": "I Am Legion: Stand Survivors",
+    "title": "Cheat Menu",
+    "version": "1.1.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/iamlegionstandsurvivors/mods/5",
+    "steam": "",
+    "repo": "",
+    "downloads": 31,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "3109580",
+    "shots": [
+      "41064182317061-0"
+    ],
+    "note": "Extract into the game folder, close the game and run CheatMenu\\Install.bat. Run it again after every game update. Tested with game #2.1.0d.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T12:46:02Z",
+      2,
+      1,
+      0
+    ],
+    "changes": [
+      "New switch \"Keep cheats on after a restart\" at the bottom of the menu: god mode, one-hit kills, damage, game speed and pickup range are set again at the next start. Off by default."
+    ]
+  },
+  {
+    "key": "kenshi-2270",
+    "game": "Kenshi",
+    "title": "Cheat Menu",
+    "version": "2.0.0",
+    "date": "2026-12-18",
+    "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
+    "repo": "",
+    "downloads": 1957,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "233860",
+    "shots": [
+      "3161095932126-0",
+      "3161095932126-1",
+      "3161095932126-2"
+    ],
+    "note": "Extract into the Kenshi\\mods folder (ends up in mods\\CheatMenu), then tick CheatMenu in the launcher's Mods tab. Requires RE_Kenshi.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-18T15:27:48Z",
+      13,
+      37,
+      0
+    ],
+    "changes": [
+      "Balance window replaces Game rules: damage dealt and taken, move speed, skill XP (x0 freezes skills), construction, production and research speed and all survival rules, each both ways",
+      "Balance presets Vanilla, Story, Power fantasy, Hard, Brutal, Fast progress and 3 slots of your own",
+      "Search and favorites: press / with the menu open; right-click a row to pin it; Delete resets a row; Shift-click steps a multiplier back",
+      "Tidier main window: quick cheats and one list of windows, Search and favorites first; menu key and HUD button settings moved to Options, setting cats to an amount moved to Squad",
+      "Cheat Menu button above the speed buttons (Options: Hide HUD button)",
+      "A line at the top of the menu says what the last button did; category buttons show how many rows are on; the last open window opens again",
+      "World and travel: 5 saved positions; Travel to town shows each place's type",
+      "Base and research: learn any single research",
+      "Item spawner: pin items to the top of their list",
+      "Experimental: Advanced options (the game's own new-game settings) mid-game, freeze the time of day",
+      "Kill, despawn, mass limb removal, ruin buildings and wars need a second click",
+      "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
+    ],
+    "steamOK": true,
+    "subs": 1579
+  },
+  {
+    "key": "kcd1-cheatmenu",
+    "game": "Kingdom Come: Deliverance",
+    "title": "Cheat Menu",
+    "version": "1.18.0",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
+    "steam": "",
+    "repo": "",
+    "downloads": 6243,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "379430",
+    "shots": [
+      "9869834848630-0",
+      "9869834848630-1",
+      "9869834848630-2"
+    ],
+    "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T14:10:47Z",
+      8,
+      9,
+      0
+    ],
+    "changes": [
+      "Added Weather to the World tab. Click to cycle through Auto, Rain and Clear. Clear stops the rain even when the sky stays cloudy. Auto hands control back to the game."
+    ]
+  },
+  {
+    "key": "kcd1-skiplogos",
+    "game": "Kingdom Come: Deliverance",
+    "title": "Skip Startup Logos",
+    "version": "1.0.0",
+    "date": "2026-10-23",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
+    "steam": "",
+    "repo": "",
+    "downloads": 415,
+    "scan": "cleared",
+    "category": "Utilities",
+    "art": "379430",
+    "shots": [
+      "9869834848631-0"
+    ],
+    "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\skip_intro\\mod.manifest. Create Mods if missing. If Mods\\mod_order.txt exists, add skip_intro on its own line.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-23T00:49:54Z",
+      2,
+      1,
+      0
+    ],
+    "changes": []
+  },
+  {
+    "key": "kcd1-thirdperson",
+    "game": "Kingdom Come: Deliverance",
+    "title": "Third Person",
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
+    "steam": "",
+    "repo": "",
+    "downloads": 395,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "379430",
+    "shots": [
+      "9869834848717-0",
+      "9869834848717-1",
+      "9869834848717-2"
+    ],
+    "note": "Install with Vortex or extract into the game's Mods folder (Mods\\third_person\\mod.manifest). If Mods\\mod_order.txt exists, add third_person on its own line. F9 requires -devmode in Steam > Properties > General > Launch Options.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-11T09:01:55Z",
+      5,
+      1,
+      0
+    ],
+    "changes": [
+      "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
+    ]
+  },
+  {
+    "key": "kcd2-cheatmenu",
+    "game": "Kingdom Come: Deliverance II",
+    "title": "Cheat Menu",
+    "version": "3.1.0",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
+    "repo": "",
+    "downloads": 8169,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1771300",
+    "shots": [
+      "31293131722506-0",
+      "31293131722506-1",
+      "31293131722506-2"
+    ],
+    "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T10:43:03Z",
+      14,
+      23,
+      0
+    ],
+    "changes": [
+      "- Spawn Bandit, Spawn Cuman and both elite buttons now share 33 faces with Soldiers & Horses. Each enemy type cycles through eight outfits and six weapon sets in separate shuffled orders.",
+      "- Bandits mix swords, axes, maces and war hammers. Cumans can carry sabres and Cuman shields.",
+      "- Elites keep their heavy armour, top combat level and Master Strike. Their weapon sets include the tier 3 Duelling longsword."
+    ],
+    "steamOK": true,
+    "subs": 10155
+  },
+  {
+    "key": "kcd2-skiplogos",
+    "game": "Kingdom Come: Deliverance II",
+    "title": "Skip Startup Logos",
+    "version": "1.0.0",
+    "date": "2026-10-23",
+    "nexus": "",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824913360",
+    "repo": "",
+    "downloads": null,
+    "scan": "",
+    "category": "Utilities",
+    "art": "1771300",
+    "shots": [],
+    "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
+    "steamOK": true,
+    "subs": 221
+  },
+  {
+    "key": "kcd2-stackmerger",
+    "game": "Kingdom Come: Deliverance II",
+    "title": "Stack Merger",
+    "version": "0.1.0",
+    "date": "2026-10-25",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3913",
+    "steam": "",
+    "repo": "",
+    "downloads": 117,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "1771300",
+    "shots": [
+      "31293131722569-0",
+      "31293131722569-1"
+    ],
+    "note": "First release. Unpack into the game's Mods folder (Mods/stack_merger/mod.manifest) or install with Vortex. Add stack_merger to Mods/mod_order.txt if you have that file.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-25T22:43:00Z",
+      3,
+      1,
+      0
+    ],
+    "changes": []
+  },
+  {
+    "key": "kcd2-thirdperson",
+    "game": "Kingdom Come: Deliverance II",
+    "title": "Third Person",
+    "version": "1.3.4",
+    "date": "2026-12-15",
+    "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
+    "repo": "",
+    "downloads": 703,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "1771300",
+    "shots": [
+      "31293131722632-0",
+      "31293131722632-1",
+      "31293131722632-2"
+    ],
+    "note": "Install with Vortex or extract into the game's Mods folder (Mods\\third_person\\mod.manifest). If Mods\\mod_order.txt exists, add third_person on its own line. F9 requires -devmode in Steam > Properties > General > Launch Options.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-15T18:34:50Z",
+      11,
+      9,
+      0
+    ],
+    "changes": [
+      "Fixed a black bar at the top of the screen in third person after closing a helmet visor on 4:3 screens.",
+      "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
+    ],
+    "steamOK": true,
+    "subs": 1174
+  },
+  {
+    "key": "magicraft-cheatmenu",
+    "game": "Magicraft",
+    "title": "Cheat Menu",
+    "version": "1.2.1",
+    "date": "2026-12-17",
+    "nexus": "https://www.nexusmods.com/magicraft/mods/3",
+    "steam": "",
+    "repo": "",
+    "downloads": 483,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "2103140",
+    "shots": [
+      "42606075576323-0",
+      "42606075576323-1",
+      "42606075576323-2"
+    ],
+    "note": "Everything you need: BepInEx 5.4.23.5 plus the cheat menu. Extract into the Magicraft game folder (next to Magicraft.exe) and press F1 in game.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-17T21:18:01Z",
+      8,
+      2,
+      0
+    ],
+    "changes": [
+      "Works on the December 17 game update (1.2.74), which rebuilt the game's time scale code: game speed and pausing while the menu is open work again."
+    ]
+  },
+  {
+    "key": "bannerlord-cheatmenu",
+    "game": "Mount & Blade II: Bannerlord",
+    "title": "Cheat Menu",
+    "version": "2.1.0",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
+    "repo": "",
+    "downloads": 10089,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "261550",
+    "shots": [
+      "gallery-13632226211689-113270",
+      "gallery-13632226211689-113271",
+      "gallery-13632226211689-113272"
+    ],
+    "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T22:03:41Z",
+      11,
+      11,
+      0
+    ],
+    "changes": [
+      "- Added Boost Target on the Clan tab. Choose a companion or adult family member for skills, levels, attribute points and focus points. All is still the default.",
+      "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
+    ],
+    "steamOK": true,
+    "subs": 9763
+  },
+  {
+    "key": "poe1-treeoverlay",
+    "game": "Path of Exile",
+    "title": "PoE Tree Overlay",
+    "version": "0.9.3",
+    "date": "2026-11-01",
+    "nexus": "",
+    "steam": "",
+    "repo": "poe-tree-overlay",
+    "downloads": null,
+    "scan": "",
+    "category": "Utilities",
+    "art": "238960",
+    "shots": [
+      "poe0",
+      "poe1"
+    ],
+    "note": "See the setup guide on GitHub. Import your Path of Building build, then open the passive tree in game with P.",
+    "githubOK": true,
+    "githubDownloads": 41,
+    "githubVersion": "0.9.3",
+    "changes": [
+      "* The overlay tells you when a newer version is out: a note with the\n  download link in its window and a tray message. It asks GitHub once per\n  start; switch it off under Settings > Program.\n* Bug reports on GitHub use a form that asks for the version, resolution,\n  UI scale, display mode and log.txt.\n\nUnpack the zip anywhere and run `PoE Tree Overlay.exe` (to update: replace the old folder; settings and tree data in %APPDATA% stay). Windows SmartScreen may warn once (unsigned exe): More info -> Run anyway. See the [README](https://github.com/Kandro78/poe-tree-overlay#readme) for everything else."
+    ]
+  },
+  {
+    "key": "projectzomboid-477",
+    "game": "Project Zomboid",
+    "title": "Cheat Menu",
+    "version": "1.3.1",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
+    "repo": "",
+    "downloads": 2710,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "108600",
+    "shots": [
+      "2503965934045-0",
+      "2503965934045-1",
+      "2503965934045-2"
+    ],
+    "note": "Extract into C:\\Users\\<you>\\Zomboid\\mods (ends up in mods\\PZCheatMenu), enable it in the Mods menu, press F8 in game. Build 42.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T21:44:28Z",
+      11,
+      7,
+      0
+    ],
+    "changes": [
+      "Unlimited Carry: containers can now be filled with water, fuel and other liquids while carrying more than 50. This covers taps and rain barrels, gas pumps, siphoning, pouring from one container into another, and milking.",
+      "Tested on Build 42.22.2."
+    ],
+    "steamOK": true,
+    "subs": 955
+  },
+  {
+    "key": "civ5-cheatmenu",
+    "game": "Sid Meier's Civilization V",
+    "title": "Cheat Menu",
+    "version": "1.0.0",
+    "date": "2026-12-01",
+    "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
+    "steam": "",
+    "repo": "",
+    "downloads": 95,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "8930",
+    "shots": [
+      "5205500362791-0",
+      "5205500362791-1",
+      "5205500362791-2"
+    ],
+    "note": "Extract into Documents\\My Games\\Sid Meier's Civilization 5\\MODS. Open MODS in the game, tick Civ5 Cheat Menu, click Next and start or load your game from there.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-01T19:21:11Z",
+      6,
+      1,
+      0
+    ],
+    "changes": [
+      "First release."
+    ]
+  },
+  {
+    "key": "skyrimse-cheatmenu",
+    "game": "Skyrim Special Edition",
+    "title": "Cheat Menu",
+    "version": "2.5.0",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
+    "steam": "",
+    "repo": "",
+    "downloads": 9162,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "489830",
+    "shots": [
+      "7318624469664-0",
+      "7318624469664-1",
+      "7318624469664-2"
+    ],
+    "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T13:47:25Z",
+      12,
+      50,
+      0
+    ],
+    "changes": [
+      "Added Settings > VR Menu Size in Skyrim VR. Move either thumbstick left or right to adjust the size from 80% to 150%. Press X on Quest to reset it to 100%.",
+      "You can also set VRMenuScale=120 under [General] in Data\\SKSE\\Plugins\\SkyrimCheatMenu_User.ini before starting the game. The default is 100%. This changes the panel size while the cheat menu is open and leaves the viewing distance alone.",
+      "Tested with simulated VR controls in Skyrim Special Edition. The size change still needs confirmation on a headset."
+    ]
+  },
+  {
+    "key": "skyrimse-sprintjump",
+    "game": "Skyrim Special Edition",
+    "title": "Sprint Jump",
+    "version": "1.1.1",
+    "date": "2026-10-31",
+    "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
+    "steam": "",
+    "repo": "",
+    "downloads": 630,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "489830",
+    "shots": [
+      "7318624468923-0"
+    ],
+    "note": "Install with your mod manager, or extract into Skyrim Special Edition\\Data and enable Sprint Jump MCM.esp. Requires SKSE64 and Address Library. SkyUI is optional for the settings menu.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-10-31T14:38:22Z",
+      2,
+      4,
+      0
+    ],
+    "changes": [
+      "Changes you make in the settings page are now saved in a separate file, Data\\SKSE\\Plugins\\SprintJump_User.ini, so updating the mod no longer resets them.",
+      "Removed leftover debug logging."
+    ]
+  },
+  {
+    "key": "sts2-cheatmenu",
+    "game": "Slay the Spire 2",
+    "title": "Cheat Menu",
+    "version": "1.2.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
+    "repo": "",
+    "downloads": 1325,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "2868840",
+    "shots": [
+      "38293928412704-0",
+      "38293928412704-1",
+      "38293928412704-2"
+    ],
+    "note": "Extract into the game folder (or use Vortex). Press F8 in game.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T12:46:07Z",
+      16,
+      1,
+      0
+    ],
+    "changes": [
+      "New switch \"Keep Cheats On\" (Game tab): cheats that are on when you close the game are on again at the next start. Off by default. Travel Anywhere is not kept, and nothing is switched on in multiplayer.",
+      "The score multiplier moved from the Game tab to the Rewards tab."
+    ],
+    "steamOK": true,
+    "subs": 449
+  },
+  {
+    "key": "isaac-cheatmenu",
+    "game": "The Binding of Isaac: Rebirth",
+    "title": "Cheat Menu",
+    "version": "2.9",
+    "date": "2026-11-26",
+    "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
+    "repo": "",
+    "downloads": 2425,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "250900",
+    "shots": [
+      "5553392713871-0",
+      "5553392713871-1",
+      "5553392713871-2"
+    ],
+    "note": "Extract into The Binding of Isaac Rebirth\\mods so you have mods\\cheatmenu\\main.lua. Turn on Cheat Menu in the Mods menu. Enable only one copy if you also have the Steam Workshop version.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-11-26T16:48:54Z",
+      12,
+      10,
+      0
+    ],
+    "changes": [
+      "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
+    ],
+    "steamOK": true,
+    "subs": 2247
+  },
+  {
+    "key": "oblivionremastered-cheatmenu",
+    "game": "The Elder Scrolls IV: Oblivion Remastered",
+    "title": "Cheat Menu",
+    "version": "1.5.4",
+    "date": "2026-12-05",
+    "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
+    "steam": "",
+    "repo": "",
+    "downloads": 773,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "2623190",
+    "shots": [
+      "32585916880577-0",
+      "32585916880577-1",
+      "32585916880577-2"
+    ],
+    "note": "The cheat menu. Needs UE4SS. Install with Vortex, or extract into OblivionRemastered\\Binaries\\Win64\\ue4ss\\Mods.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-05T12:26:12Z",
+      11,
+      6,
+      0
+    ],
+    "changes": [
+      "Fixed: No fall damage did nothing. It changed an old Oblivion setting that the remaster no longer uses for fall damage; it now changes the remaster's own setting.",
+      "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
+    ]
+  },
+  {
+    "key": "settlers4-cheatmenu",
+    "game": "The Settlers IV",
+    "title": "Cheat Menu",
+    "version": "1.1.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/thesettlers4/mods/6",
+    "steam": "",
+    "repo": "",
+    "downloads": 42,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "15436112461830-0",
+    "shots": [
+      "15436112461830-0",
+      "15436112461830-1",
+      "15436112461830-2"
+    ],
+    "note": "Install S4ModApi, then extract the ZIP next to S4_Main.exe. Settlers United deletes plugins on launch. Set Plugins\\S4CheatMenu.asi and Plugins\\S4CheatMenu.ini to read-only in Properties, or launch via Ubisoft Connect or S4_Main.exe.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T13:45:39Z",
+      6,
+      1,
+      0
+    ],
+    "changes": [
+      "New switch \"Keep cheats on after a restart\" (Settlers tab): god mode, \"Carriers never strike\" and the selection limit are set again at the next start. Off by default. The other switches start over with every map.",
+      "Fixed: at some menu sizes the text was slightly too big for its space."
+    ]
+  },
+  {
+    "key": "witcher3-15815",
+    "game": "The Witcher 3",
+    "title": "Cheat Menu",
+    "version": "2.1.0",
+    "date": "2026-12-15",
+    "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
+    "repo": "",
+    "downloads": 2812,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "292030",
+    "shots": [
+      "4088808881607-0",
+      "4088808881607-1",
+      "4088808881607-2"
+    ],
+    "note": "﻿For the current Remastered game version. Extract into the game folder (mods\\modCheatMenu), then open \"Cheat Menu\" from the in-game Pause Menu (or add the optional F8 lines to input.settings; Vortex adds them automatically).",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-19T09:28:57Z",
+      11,
+      7,
+      0
+    ],
+    "changes": [
+      "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
+    ],
+    "steamOK": true,
+    "subs": 1669
+  },
+  {
+    "key": "tww3-cheatmenu",
+    "game": "Total War: WARHAMMER III",
+    "title": "Cheat Menu",
+    "version": "2.0.3",
+    "date": "2026-12-19",
+    "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
+    "repo": "",
+    "downloads": 776,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1142710",
+    "shots": [
+      "20259360735656-0",
+      "20259360735656-1",
+      "20259360735656-2"
+    ],
+    "note": "The cheat menu pack. Extract into the game's data folder or install with Vortex, then enable it in the launcher.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-19T15:00:39Z",
+      18,
+      14,
+      0
+    ],
+    "changes": [
+      "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
+    ],
+    "steamOK": true,
+    "subs": 3018
+  },
+  {
+    "key": "underrail-cheatmenu",
+    "game": "Underrail",
+    "title": "Cheat Menu",
+    "version": "3.3.0",
+    "date": "2026-12-01",
+    "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
+    "steam": "",
+    "repo": "",
+    "downloads": 911,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "250520",
+    "shots": [
+      "12597139079209-0",
+      "12597139079209-1",
+      "12597139079209-2"
+    ],
+    "note": "Extract into the Underrail folder (next to underrail.exe), start the game with UnderrailCheats.exe, press F8 in game. Updating from 1.1.0 or older: delete the old 0Harmony.dll next to underrail.exe.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-01T17:54:08Z",
+      19,
+      2,
+      0
+    ],
+    "changes": [
+      "Item spawner: the Ability Boosters from the Boost Lab (Noxious hideout) are in the Consumables list, one per attribute. Each raises its attribute by 1 like the lab's, without a side effect."
+    ]
+  },
+  {
+    "key": "vampirecrawlers-cheatmenu",
+    "game": "Vampire Crawlers",
+    "title": "Cheat Menu",
+    "version": "1.2.0",
+    "date": "2026-12-13",
+    "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
+    "steam": "",
+    "repo": "",
+    "downloads": 199,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "3265700",
+    "shots": [
+      "39290360823821-0",
+      "39290360823821-1",
+      "39290360823821-2"
+    ],
+    "note": "Extract everything into the game folder, next to \"Vampire Crawlers.exe\". BepInEx 6 is included. The first start takes 1-3 minutes while BepInEx sets itself up.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-13T12:45:58Z",
+      13,
+      2,
+      0
+    ],
+    "changes": [
+      "New switch \"Keep cheats on\" (Run tab): cheats that are on when you close the game are on again at the next start. Off by default.",
+      "Fixed: with a large UiScale the menu could be bigger than the screen. It now stops growing at the screen size.",
+      "Fixed: a few texts and rows were slightly too big for their space."
+    ]
+  },
+  {
+    "key": "vampiresurvivors-cheatmenu",
+    "game": "Vampire Survivors",
+    "title": "Cheat Menu",
+    "version": "1.11.0",
+    "date": "2026-12-16",
+    "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
+    "steam": "",
+    "repo": "",
+    "downloads": 1817,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1794680",
+    "shots": [
+      "18893561135235-0",
+      "18893561135235-1",
+      "18893561135235-2"
+    ],
+    "note": "BepInEx 6 IL2CPP plus the cheat menu. Extract next to VampireSurvivors.exe. First start: a console window shows setup progress for 1-3 minutes before the game opens. Wait for it. Then press F1.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-16T15:42:54Z",
+      8,
+      2,
+      0
+    ],
+    "changes": [
+      "Player tab: weapon and passive slots can now be added +1, +10 or +100 at a time.",
+      "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
+    ]
+  },
+  {
+    "key": "taintedgrail-cheatmenu",
+    "game": "Tainted Grail: The Fall of Avalon",
+    "title": "Cheat Menu",
+    "version": "1.0.5",
+    "date": "2026-12-17",
+    "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
+    "steam": "",
+    "repo": "",
+    "downloads": 807,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1466060",
+    "shots": [
+      "25280177504676-0",
+      "25280177504676-1",
+      "25280177504676-2"
+    ],
+    "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T11:53:53Z",
+      9,
+      3,
+      0
+    ],
+    "changes": [
+      "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
+    ]
+  },
+  {
+    "key": "ds3-cheatmenu",
+    "game": "Dark Souls III",
+    "title": "Cheat Menu",
+    "version": "2.3.0",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
+    "steam": "",
+    "repo": "",
+    "downloads": 1432,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "374320",
+    "shots": [
+      "5978594478506-0",
+      "5978594478506-1",
+      "5978594478506-2"
+    ],
+    "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T18:43:06Z",
+      17,
+      2,
+      0
+    ],
+    "changes": [
+      "DS3 starts offline automatically while the menu is installed. Log In is hidden on the title screen. Steam can stay online and your saved Launch Setting stays as it was.",
+      "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
+    ]
+  },
+  {
+    "key": "ds2-cheatmenu",
+    "game": "Dark Souls II: Scholar of the First Sin",
+    "title": "Cheat Menu",
+    "version": "1.1.1",
+    "date": "2026-12-21",
+    "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
+    "steam": "",
+    "repo": "",
+    "downloads": 443,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "335300",
+    "shots": [
+      "2070174238528-0",
+      "2070174238528-1",
+      "2070174238528-2"
+    ],
+    "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-21T15:15:04Z",
+      10,
+      2,
+      0
+    ],
+    "changes": [
+      "DS2 now always starts offline with the menu installed. Steam can stay online.",
+      "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
+    ]
+  },
+  {
+    "key": "da2-communitypatch",
+    "game": "Dragon Age II",
+    "title": "Community Patch",
+    "version": "1.1.0",
+    "date": "2026-12-18",
+    "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
+    "steam": "",
+    "repo": "",
+    "downloads": 335,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "1238040",
+    "shots": [
+      "605590393516-0"
+    ],
+    "note": "Extract into <Dragon Age II folder>\\packages\\core\\override.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-18T12:53:26Z",
+      1,
+      1,
+      0
+    ],
+    "changes": [
+      "Tactics: \"Jump to: N\" continues at tactic N. It continued one row too early. If you set your jumps one higher to work around this, set them back.",
+      "The mabari keeps its name after loading a save.",
+      "Both were checked in-game against the unpatched game by script checks.",
+      "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
+    ]
+  },
+  {
+    "key": "da2-cheatmenu",
+    "game": "Dragon Age II",
+    "title": "Cheat Menu",
+    "version": "0.1.0",
+    "date": "2026-12-15",
+    "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
+    "steam": "",
+    "repo": "",
+    "downloads": 141,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1238040",
+    "shots": [
+      "605590393517-0",
+      "605590393517-1",
+      "605590393517-2"
+    ],
+    "note": "Right-click the ZIP, open Properties and tick Unblock if shown. Extract into the Dragon Age II game folder so you have bin_ship\\dinput8.dll and packages\\core\\override\\DA2 Cheat Menu. Load a save and press F8.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-15T16:11:09Z",
+      9,
+      1,
+      0
+    ],
+    "changes": [
+      "First release: Player, Combat, Balance, Party, Abilities and Items tabs, a search over all tabs, 7 languages."
+    ]
+  },
+  {
+    "key": "g1r-firstperson",
+    "game": "Gothic 1 Remake",
+    "title": "First Person",
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "nexus": "https://www.nexusmods.com/gothic1remake/mods/759",
+    "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856877668",
+    "repo": "",
+    "downloads": 28,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "1297900",
+    "shots": [
+      "31658203939575-0",
+      "31658203939575-1",
+      "31658203939575-2"
+    ],
+    "note": "A first-person view for Gothic 1 Remake. F4 switches between the hero's eyes and the game's camera. Extract into the game folder, tick it once in the Mod Management UI, then start the game as usual.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-16T11:44:57Z",
+      7,
+      1,
+      0
+    ],
+    "changes": [
+      "- Locked on an enemy (Tab), the view no longer swings to and fro.",
+      "- The hero's shadow has its head again."
+    ],
+    "steamOK": true,
+    "subs": 80
+  },
+  {
+    "key": "lotf2023-cheatmenu",
+    "game": "Lords of the Fallen (2023)",
+    "title": "Cheat Menu",
+    "version": "0.2.0",
+    "date": "2026-12-17",
+    "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
+    "steam": "",
+    "repo": "",
+    "downloads": 126,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "1501750",
+    "shots": [
+      "24923695218823-0",
+      "24923695218823-1",
+      "24923695218823-2"
+    ],
+    "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-17T22:13:02Z",
+      7,
+      1,
+      0
+    ],
+    "changes": [
+      "- The menu can now be driven by the K78 Cheat Hub, my free desktop app: switches, multipliers, stats, vigor and items from a separate window with hotkeys. Keep this mod enabled; the hub talks to it.",
+      "- The in-game menu itself is unchanged."
+    ]
+  },
+  {
+    "key": "da2-restored",
+    "game": "Dragon Age II",
+    "title": "Restored Content",
+    "version": "1.1.0",
+    "date": "2026-12-20",
+    "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
+    "steam": "",
+    "repo": "",
+    "downloads": 30,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "1238040",
+    "shots": [
+      "605590393522-0"
+    ],
+    "note": "Copy the \"DA2 Restored Content\" folder to packages\\core\\override inside your Dragon Age II install folder. Create \"override\" if it is missing. Requires Dragon Age II 1.04. No DLC or Community Patch required.",
+    "nexusStatus": "published",
+    "stamp": [
+      "2026-12-20T23:07:06Z",
+      1,
+      2,
+      0
+    ],
+    "changes": [
+      "Restored two exchanges with the walking elves in the Act 1 Alienage. The replies depend on whether Merrill and Fenris are in your party.",
+      "Restored the ambush leader's order to attack in Inside Job."
+    ]
+  }
+];
+const checked = "2026-12-21";
