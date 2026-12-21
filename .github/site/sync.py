@@ -11,6 +11,8 @@ root=Path(__file__).resolve().parents[1]
 source=root/'catalog.js'
 data=json.loads(source.read_text(encoding='utf8').split(' = ',1)[1].split(';\nconst checked')[0])
 today=datetime.now(timezone.utc).date().isoformat()
+if today not in json.loads((root/'history.json').read_text()):
+    os.environ['FULL_CHECK']='1'
 key=os.environ.pop('NEXUS_API_KEY')
 if not key:raise RuntimeError('Missing Nexus release reader secret')
 def get(path):
@@ -150,8 +152,12 @@ digest=hashlib.sha256(json.dumps(observed,sort_keys=True).encode()).hexdigest()
 prior=root/'.github/release-digest'
 changed=not prior.exists() or prior.read_text().strip()!=digest
 if os.getenv('MODE')=='poll' and not changed:
-    print('No release changes.')
-    raise SystemExit(0)
+    # A previous build can reach main before its Pages deployment fails.
+    live=requests.get('https://kandro78.github.io/catalog.js',params={'revision':os.getenv('GITHUB_SHA')},timeout=25)
+    if live.ok and live.content==source.read_bytes():
+        print('No release changes. Live catalog verified.')
+        raise SystemExit(0)
+    print('Live catalog differs. Retrying deployment.')
 prior.write_text(digest+'\n')
 history=root/'history.json'
 readings=json.loads(history.read_text()) if history.exists() else {}
