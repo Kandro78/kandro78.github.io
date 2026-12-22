@@ -1137,7 +1137,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1600,
+    "subs": 1599,
     "endorsements": 23,
     "favorites": 120,
     "uniqueDownloads": 1400,
@@ -1314,10 +1314,10 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10236,
+    "subs": 10237,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 700,
+    "favorites": 701,
     "uniqueDownloads": 5094,
     "features": [
       "God mode",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1186,
+    "subs": 1187,
     "endorsements": 11,
     "favorites": 152,
     "uniqueDownloads": 491,
@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9820,
+    "subs": 9821,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515,
@@ -1816,7 +1816,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 453,
+    "subs": 454,
     "endorsements": 9,
     "favorites": 60,
     "uniqueDownloads": 1100,
@@ -2067,7 +2067,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3053,
+    "subs": 3054,
     "endorsements": 10,
     "favorites": 118,
     "uniqueDownloads": 536,
