@@ -114,6 +114,7 @@ except requests.RequestException as exc:
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
 ids=sorted(set(steam)|set(profile))
 details=release_watch.details(ids)
+workshop=json.loads(os.getenv('WORKSHOP_INVENTORIES') or '{}')
 
 for item in details:
     uid=item['publishedfileid']
@@ -137,6 +138,14 @@ for item in details:
             m['date']=date
             m['version']='Workshop'
             m['reviewCompatibility']=True
+        uid=item['publishedfileid']
+        if not m.get('repo') and item.get('creator')==discovery.STEAM_OWNER:
+            package=signatures.workshop_package(item,workshop.get(uid))
+            if package:
+                version,rows=package
+                token=f"w:{m['key']}:{item['hcontent_file']}:{version}"
+                scan_jobs.append(['workshop',m['key'],version,token,rows])
+                m['version']=version
 try:
     for repo in discovery.github_candidates(data):
         r=discovery.github_get('https://api.github.com/repos/Kandro78/'+repo['name']+'/releases/latest')

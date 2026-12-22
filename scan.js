@@ -20,7 +20,7 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
  <button id="scan-restore" hidden>${t('Restore pre-scan backup','Letzte Sicherung wiederherstellen')}</button>
  <details id="scanHistory"></details>
  <details><summary>${t('How detection works','So funktioniert die Erkennung')}</summary><p>${t('For Steam choose steamapps/workshop. For MO2 choose the folder containing mods and profiles. Vortex deployment records are read in the game folder. Profile status does not verify what runs in game.','Für Steam steamapps/workshop wählen. Für MO2 den Ordner mit mods und profiles wählen. Vortex-Daten werden im Spielordner gelesen. Der Profilstatus bestätigt keine Aktivierung im Spiel.')}</p>
- <p>${t('Saved folders cache fingerprints by file size and modification date. Rescan all saved folders to spot removals. Package checks cover selected files only. The last 12 scans stay here.','Gespeicherte Ordner nutzen Größe und Änderungsdatum für den Cache. Alle Ordner erneut prüfen, um entfernte Mods zu finden. Nur ausgewählte Paketdateien werden geprüft. Die letzten 12 Prüfungen bleiben hier.')}</p><p>${t('The browser compares file fingerprints with published versions. An exact match means the identifying file is present. It cannot confirm that a mod is enabled or complete. Steam records show a Workshop revision date. Modified files and older versions may be missed. Scan the actual installation folder, not backups or downloads.','Der Browser vergleicht Datei-Prüfsummen mit veröffentlichten Versionen. Ein Treffer bestätigt die Erkennungsdatei, aber nicht, dass die Mod aktiv oder vollständig ist. Steam meldet das Workshop-Datum. Geänderte Dateien und ältere Versionen können fehlen. Nur den eigentlichen Installationsordner auswählen.')}</p>
+ <p>${t('Saved folders cache fingerprints by file size and modification date. Rescan all saved folders to spot removals. Each indexed release has a file list. Scan the full mod folder to check it. Settings and shared files are listed separately. Steam revision records alone cannot verify files. The last 12 scans stay here.','Gespeicherte Ordner nutzen Größe und Änderungsdatum für den Cache. Alle Ordner erneut prüfen, um entfernte Mods zu finden. Jede erfasste Version hat eine Dateiliste. Den ganzen Mod-Ordner prüfen. Einstellungen und gemeinsame Dateien werden separat angezeigt. Steam-Daten allein bestätigen keine Dateien. Die letzten 12 Prüfungen bleiben hier.')}</p><p>${t('The browser compares file fingerprints with published versions. An exact match means the identifying file is present. It cannot confirm that a mod is enabled or complete. Steam records show a Workshop revision date. Modified files and older versions may be missed. Scan the actual installation folder, not backups or downloads.','Der Browser vergleicht Datei-Prüfsummen mit veröffentlichten Versionen. Ein Treffer bestätigt die Erkennungsdatei, aber nicht, dass die Mod aktiv oder vollständig ist. Steam meldet das Workshop-Datum. Geänderte Dateien und ältere Versionen können fehlen. Nur den eigentlichen Installationsordner auswählen.')}</p>
  <p>${t('New exact matches are added automatically. Saved versions from other sources and missing mods are kept. Forgetting a folder stops automatic scans. You can also revoke access in browser settings.','Neue eindeutige Treffer werden automatisch hinzugefügt. Andere gespeicherte Versionen und fehlende Mods bleiben erhalten. Ordner vergessen beendet automatische Prüfungen. Zugriffsrechte lassen sich im Browser widerrufen.')}</p></details>`
  const node=(tag,parent,text,cls)=>{
    const el=document.createElement(tag)
@@ -113,14 +113,15 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
      if(!mods.has(k))continue
      for(const [v,files] of Object.entries(versions)){
        if(!safe(v))continue
-       for(const [name,size,hash,extras=[]] of files){
-        for(const [rel] of extras)secondary.add(rel.split("/").at(-1))
+       for(const [name,size,hash,extras=[],format] of files){
+        const variants=format==="packages"?extras:[["",extras]]
+        for(const [,rows] of variants)for(const [rel] of rows)secondary.add(rel.split("/").at(-1))
         if(!names.has(name))names.set(name,new Map())
         const sizes=names.get(name)
         if(!sizes.has(size))sizes.set(size,new Map())
         const hashes=sizes.get(size)
         if(!hashes.has(hash))hashes.set(hash,[])
-        hashes.get(hash).push({k,v,extras})
+        hashes.get(hash).push({k,v,variants})
        }
      }
    }
@@ -157,10 +158,12 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
    async function hash(f,root,path){
      const id=root.handle?await digest(new TextEncoder().encode(path)):null
      const stamp=f.size+':'+f.lastModified
+     const reuse=id&&nextCache.get(root)[id]
+     if(reuse?.stamp===stamp)return reuse.hash
      let value=root.cache?.[id]
      if(id&&f.lastModified&&value?.stamp===stamp&&!$('#deep').checked)cached++
      else{
-       if(f.size>67108864||(bytes+=f.size)>536870912)throw Error('size')
+       if(f.size>134217728||(bytes+=f.size)>1073741824)throw Error('size')
        value={stamp,hash:await digest(await f.arrayBuffer())}
 
      }
@@ -297,22 +300,71 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
        }
      }
      for(const record of unmatched)add(record.k,record)
-     for(const records of hits.values())for(const rec of records){
-       if(cancel)break
-       rec.notes=manager(rec.root,rec.path)
-       rec.missing=[];rec.edited=[];rec.checked=[];rec.sized=[]
-       if(rec.entries?.length!==1)continue
-       for(const [rel,size,expected] of rec.entries[0].extras){
-         const full=rec.path.slice(0,rec.path.lastIndexOf('/')+1)+rel
+     // A shared marker can be resolved by a second marker from the same package.
+     const checkedPackages=new Set()
+     const requests=new Map()
+     function resolve(rec,base,rel){
+       const folder=rec.path.split('/').slice(0,-1)
+       const expected=base.split('/')
+       const parts=rel.split('/')
+       while(parts[0]==='..'){
+         if(folder.length<2||folder.pop().toLowerCase()!==expected.pop())return null
+         parts.shift()
+       }
+       if(parts.includes('..'))return null
+       return folder.concat(parts).join('/')
+     }
+     async function compare(rec,base,files){
+       const result={checked:[],missing:[],edited:[],other:[],unknown:[],total:files.length+1}
+       for(const [rel,size,expected,optional] of files){
+         if(cancel)break
+         const full=resolve(rec,base,rel)
+         if(!full){result.unknown.push(rel);continue}
          const file=rec.root.files.get(full.toLowerCase())
-         if(!file){if(!skipped)rec.missing.push(full);continue}
+         if(!file){
+           if(skipped)result.unknown.push(full)
+           else if(optional)result.other.push(t('Absent · ','Nicht vorhanden · ')+full)
+           else result.missing.push(full)
+           continue
+         }
          try{
            const f=file.item.getFile?await file.item.getFile():file.item
-           if(f.size!==size)rec.edited.push(file.path)
-           else if(size>67108864)rec.sized.push(file.path)
-           else if(await hash(f,rec.root,file.path)!==expected)rec.edited.push(file.path)
-           else rec.checked.push(file.path)
-         }catch{skipped++}
+           if(f.size===size&&size>134217728){result.unknown.push(file.path);continue}
+           if(f.size===size&&!requests.has(file))requests.set(file,hash(f,rec.root,file.path))
+           if(f.size===size&&await requests.get(file)===expected)result.checked.push(file.path)
+           else if(optional)result.other.push(t('Changed · ','Geändert · ')+file.path)
+           else result.edited.push(file.path)
+         }catch{skipped++;result.unknown.push(file.path)}
+       }
+       return result
+     }
+     progress.removeAttribute('value')
+     for(const [key,records] of hits){
+       const matches=records.filter(r=>!r.steam&&!r.modified)
+       const versions=matches[0]?.versions.filter(v=>matches.every(r=>r.versions.includes(v)))||[]
+       for(const rec of records){
+         if(cancel)break
+         rec.notes=manager(rec.root,rec.path)
+         rec.missing=[];rec.edited=[];rec.checked=[];rec.other=[];rec.unknown=[]
+         if(!rec.entries)continue
+         const entries=rec.entries.filter(e=>e.k===key&&(versions.length===1?versions:rec.versions).includes(e.v))
+         if(entries.length!==1)continue
+         const {variants,v}=entries[0]
+         const id=roots.indexOf(rec.root)+'/'+key+'/'+v+'/'+rec.path.toLowerCase()
+         if(checkedPackages.has(id))continue
+         say(t('Checking package · ','Paket prüfen · ')+title(key))
+         const candidates=[]
+         for(const [base,files] of variants){
+           if(cancel)break
+           const result=await compare(rec,base,files)
+           candidates.push(result)
+           if(result.checked.length===files.length)break
+         }
+         if(!candidates.length)continue
+         // Prefer the layout with the most verified files, then the fewest differences.
+         candidates.sort((a,b)=>b.checked.length-a.checked.length||a.total-b.total)
+         Object.assign(rec,candidates[0])
+         for(const path of rec.checked)checkedPackages.add(roots.indexOf(rec.root)+'/'+key+'/'+v+'/'+path.toLowerCase())
        }
      }
      if(cancel){say(t('Stopped. No changes saved.','Gestoppt. Nichts gespeichert.'));return}
@@ -355,37 +407,52 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
        const duplicate=records.some((r,i)=>records.slice(0,i).some(other=>other.n===r.n||other.steam&&r.steam))
        const modified=records.some(r=>r.modified||r.edited.length)
        const incomplete=records.some(r=>r.missing.length)
+       const partial=records.some(r=>r.unknown.length)
+       const packages=records.filter(r=>r.total)
        const latest=v?.startsWith('Workshop ')?(m.steamUpdated?'Workshop '+m.steamUpdated:null):m.version
        const outdated=v&&latest&&latest!=='Workshop'&&latest.localeCompare(v,'en',{numeric:true})>0
        let category='review'
        if(missing.has(k)||incomplete)category='missing'
        else if(duplicate||(!v&&!modified))category='conflict'
+       else if(partial)category='review'
        else if(!modified&&outdated)category='update'
        else if(!modified&&v&&latest===v)category='current'
        totals[category]++
        const issues=[]
        if(missing.has(k))issues.push(t('No longer found','Nicht mehr gefunden'))
+       if(partial)issues.push(t('Partial check','Teilprüfung'))
        if(incomplete)issues.push(t('Missing package files','Paketdateien fehlen'))
        if(duplicate)issues.push(t('Multiple copies','Mehrere Kopien'))
        if(modified)issues.push(t('Modified or unknown build','Verändert oder unbekannte Version'))
        if(!v&&use.length)issues.push(t('Conflicting or shared files. Review manually.','Mehrdeutige Dateien. Bitte manuell prüfen.'))
        const desc=[v?readable(v):'',...issues,outdated||!issues.length?labels[category]:''].filter(Boolean).join(' · ')
        rememberResult(k,desc)
-       report.push(k+' | '+desc+' | '+records.length+' markers')
+       const stats=packages.map(r=>(r.checked.length+1)+'/'+r.total).join(', ')
+       report.push(k+' | '+desc+' | '+(stats||'unverified'))
        const row=node('details',box,null,'healthRow scan-'+category)
        const head=node('summary',row)
        node('span',head,title(k))
        node('span',head,desc)
        const body=node('div',row,null,'evidence')
+       if(!packages.length)node('p',body,t('No package verified. Scan the installed files to check this release.','Kein Paket geprüft. Installierte Dateien auswählen.'))
        for(const rec of records){
+         if(rec.total)node('p',body,(rec.checked.length+1)+' / '+rec.total+t(' package files match SHA-256',' Paketdateien stimmen mit SHA-256 überein'))
          node('code',body,rec.path)
          if(rec.versions.length)node('small',body,[...new Set(rec.versions)].map(readable).join(' / '))
          for(const msg of rec.notes)node('p',body,msg)
-         for(const path of [...rec.checked,...rec.paired||[]])node('code',body,path)
-         for(const path of rec.sized)node('code',body,t('Size only · ','Nur Größe · ')+path)
+         function paths(label,items){
+           if(!items.length)return
+           const section=node('details',body)
+           node('summary',section,label+' · '+items.length)
+           for(const path of items)node('code',section,path)
+         }
+         paths(t('Matching files','Übereinstimmende Dateien'),rec.checked)
+         paths(t('Settings, documentation or shared files differ','Abweichende Einstellungen, Dokumentation oder gemeinsame Dateien'),rec.other)
+         paths(t('Outside folder or unreadable','Außerhalb des Ordners oder nicht lesbar'),rec.unknown)
          for(const path of rec.missing)node('code',body,t('Missing · ','Fehlt · ')+path,'problem')
          for(const path of rec.edited)node('code',body,t('Changed · ','Geändert · ')+path,'problem')
        }
+       if(partial)node('p',body,t('Scan the parent mod folder. Files above 128 MiB or beyond the 1 GiB scan limit remain unverified.','Übergeordneten Mod-Ordner prüfen. Dateien über 128 MiB oder jenseits der Prüfgrenze von 1 GiB bleiben ungeprüft.'))
        if(incomplete)node('p',body,t('Reinstall the matching release with its folder structure intact. Check the missing paths above.','Die passende Version mit vollständiger Ordnerstruktur installieren. Fehlende Pfade oben prüfen.'))
        if(duplicate||!v&&use.length)node('p',body,t('Check which copy your profile loads. Keep one version active and rescan its folder.','Prüfe, welche Kopie das Profil lädt. Nur eine Version aktiv lassen und deren Ordner prüfen.'))
        if(modified)node('p',body,t('Back up your edits. Compare with the original download before replacing files.','Eigene Änderungen sichern. Vor dem Ersetzen mit dem Original vergleichen.'))

@@ -15,7 +15,13 @@ class ReleaseScanner(unittest.TestCase):
               ('Mods/Test/Data/optional.pak',100,'c'*64),('Other/Data/extra.pak',20,'d'*64)]
         key='kcd2-test'
         sig.add(self.db,key,'1.0',rows)
-        self.assertEqual(self.db[key]['1.0'][0][3],[['data/base.pak',90000000,'b'*64]])
+        base,files=self.db[key]['1.0'][0][3][0]
+        self.assertEqual(base,'mods/test')
+        self.assertIn(['data/base.pak',90000000,'b'*64],files)
+        self.assertIn(['../../other/data/extra.pak',20,'d'*64],files)
+        self.assertEqual(sig.inventory_coverage(self.db),(1,0))
+        sig.add(self.db,key,'1.0',rows[:1])
+        self.assertEqual(len(self.db[key]['1.0'][0][3]),2)
         mods=[dict(key=key,version='1.0')]
         self.assertEqual(sig.coverage(self.db,mods),[])
         sig.add(self.db,key,'2.0',rows)
@@ -59,15 +65,31 @@ class ReleaseScanner(unittest.TestCase):
         content=io.BytesIO()
         with zipfile.ZipFile(content,'w') as archive:
             archive.writestr('Data/FogLights.esp',b'a'*80)
-            archive.writestr('../outside.exe',b'c'*80)
+            archive.writestr('Data/FogLights.ini',b'custom')
+            archive.writestr('Data/empty.txt',b'')
             archive.writestr('BepInEx/core/Bogus.dll',b'd'*80)
         self.assertEqual(len(jobs()),1)
         sig.process(self.db,self.state,jobs(),lambda *args:sig.zip_rows(content))
-        self.assertEqual(self.db[m['key']]['2.0'],[['foglights.esp',80,hashlib.sha256(b'a'*80).hexdigest()]])
+        marker=self.db[m['key']]['2.0'][0]
+        self.assertEqual(marker[:3],['foglights.esp',80,hashlib.sha256(b'a'*80).hexdigest()])
+        self.assertEqual(len(marker[3][0][1]),3)
+        bad=io.BytesIO()
+        with zipfile.ZipFile(bad,'w') as archive:archive.writestr('../outside.exe',b'c'*80)
+        with self.assertRaises(ValueError):sig.zip_rows(bad)
         self.assertEqual(jobs(),[])
         release['assets'][0]['id']=46
         self.assertEqual(len(jobs()),1)
         with self.assertRaises(ValueError):sig.download_zip(None,dict(size=50,repo='test',url='https://example.com/abc.zip'))
+
+    def test_workshop_integrity(self):
+        item=dict(publishedfileid='3832015651',hcontent_file='44',time_updated=100,file_size='80')
+        record=dict(content='44',updated=100,version='1.3.0',files=[['kandro78-cheatmenu.zip',80,'a'*64]])
+        v,rows=sig.workshop_package(item,record)
+        sig.add(self.db,'brotato-cheatmenu',v,rows)
+        self.assertEqual(sig.inventory_coverage(self.db),(1,1))
+        self.assertIsNone(sig.workshop_package(item,dict(record,content='43')))
+        self.assertIsNone(sig.workshop_package(dict(item,file_size=81),record))
+        self.assertIsNone(sig.workshop_package(item,dict(record,updated=99)))
 
     def test_workshop_discovery(self):
         item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,

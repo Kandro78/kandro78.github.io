@@ -123,7 +123,7 @@ with sync_playwright() as pw:
     assert p.locator('#pickFolder').count()==1
     assert json.loads(Path('signatures.json').read_text())['kcd2-cheatmenu']
     content=b'K78 scanner positive fixture'
-    entry=['mod.manifest',len(content),hashlib.sha256(content).hexdigest(),[['data/base.pak',7,hashlib.sha256(b'correct').hexdigest()]]]
+    entry=['mod.manifest',len(content),hashlib.sha256(content).hexdigest(),[['mods/test',[['data/base.pak',7,hashlib.sha256(b'correct').hexdigest()]]]],'packages']
     p.evaluate("""db=>{
       const original=window.fetch
       window.fetch=(url,...args)=>url==='signatures.json'?Promise.resolve(new Response(JSON.stringify(db))):original(url,...args)
@@ -200,6 +200,7 @@ with sync_playwright() as pw:
       await document.querySelector('#findings>button').click()
     }""")
     assert p.locator('.healthRow.scan-update').count()==1
+    assert '2/2' in p.evaluate('window.report')
     assert 'Private' not in p.evaluate('window.report')
     assert p.evaluate("window.report.includes('kcd2-cheatmenu')")
     assert p.locator('.healthRow summary a').get_attribute('href').startswith('https://')

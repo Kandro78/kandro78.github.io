@@ -14,6 +14,7 @@ patterns={
     'cp2077-cheatmenu':r'cheatmenu\.reds|cheatmenupopup\.reds',
     'da2-restored':r'readme\.txt',
     'da2-communitypatch':r'readme\.txt',
+    'dao-cheatmenu':r'daocheatmenu\.dll|dinput8\.dll',
     'da2-cheatmenu':r'dinput8\.dll',
     'ds2-cheatmenu':r'dinput8\.dll',
     'ds3-cheatmenu':r'dinput8\.dll',
@@ -51,26 +52,47 @@ def entries(k,rows):
         row=[path.name,size,digest.lower()]
         if row not in out:out.append(row)
     return out[:6]
-def companions(key,marker,rows):
-    # Only check files relative to the identifying file in this exact package.
-    rules={'mod.manifest':r'data/[^/]+\.pak','gothicmod.json':r'script/[^/]+/[^/]+\.as',
-           'cheatmenu.reds':r'cheatmenupopup\.reds','main.lua':r'metadata\.xml'}
-    if marker[0] not in rules:return []
-    for path,_,digest in rows:
-        path=PurePosixPath(path.replace('\\','/').lower())
-        if path.name!=marker[0] or digest.lower()!=marker[2]:continue
-        checks=[]
-        for file,size,h in rows:
-            file=PurePosixPath(file.replace('\\','/').lower())
-            if not file.is_relative_to(path.parent):continue
-            rel=str(file.relative_to(path.parent))
-            if not re.fullmatch(rules[path.name],rel) or '..' in rel or 'optional' in rel:continue
-            if 0<size<=2**53-1 and re.fullmatch('[a-fA-F0-9]{64}',h):
-                checks.append([rel,size,h.lower()])
-        return sorted(checks)[:8]
-    return []
+def package_files(rows):
+    # Reject unsafe or ambiguous paths instead of publishing a partial inventory.
+    result={}
+    if not rows or len(rows)>12000:raise ValueError('inventory count')
+    for raw,size,digest in rows:
+        path=PurePosixPath(raw.replace('\\','/').lower())
+        if (path.is_absolute() or '..' in path.parts or not path.name or len(str(path))>512
+            or re.search(r'[:\x00-\x1f]',str(path)) or not isinstance(size,int)
+            or not 0<=size<=2**53-1 or not re.fullmatch('[a-fA-F0-9]{64}',digest)):
+            raise ValueError('invalid package entry')
+        row=[str(path),size,digest.lower()]
+        if result.setdefault(str(path),row)!=row:raise ValueError('duplicate file')
+    return list(result.values())
+
+def ancillary(path):
+    # Settings, documentation and shared runtimes may be omitted or customized.
+    name=path.name
+    return bool(re.search(r'(^|/)(optional[^/]*|bepinex/(core|interop|config|patchers))/',str(path))
+                or re.search(r'^(readme|license|changelog|preview\.|third.party|0harmony|winhttp\.|doorstop|\.doorstop|install\.|uninstall\.)',name)
+                or name.endswith(('.ini','.md','.pdb','.log')) or name in ('settings.json','config.json','enabled.txt'))
+
+def attach(marker,rows):
+    import posixpath
+    anchors=[path for path,size,h in rows if [PurePosixPath(path).name,size,h]==marker[:3]]
+    if not anchors:return False
+    # Keep alternate builds separate. The browser selects one coherent package.
+    variants=marker[3] if len(marker)==5 and marker[4]=='packages' else []
+    for anchor in anchors:
+        base=posixpath.dirname(anchor)
+        files=[]
+        for path,size,h in rows:
+            if path==anchor:continue
+            rel=posixpath.relpath(path,base)
+            files.append([rel,size,h]+([1] if ancillary(PurePosixPath(path)) else []))
+        variant=[base,sorted(files)]
+        if variant not in variants:variants.append(variant)
+    marker[3:]=[sorted(variants,key=lambda x:(len(x[1]),x),reverse=True),'packages']
+    return True
 
 def add(db,key,version,rows):
+    rows=package_files(rows)
     batch=entries(key,rows) or automatic(key,rows)
     if not batch:return False
     slot=db.setdefault(key,{}).setdefault(version,[])
@@ -79,12 +101,29 @@ def add(db,key,version,rows):
         if marker is None:
             marker=item
             slot.append(marker)
-        checks=companions(key,marker,rows)
-        if checks and len(marker)==3:marker.append(checks)
-        elif len(marker)==4 and marker[3]!=checks:
-            # Alternate builds sharing a marker must not invalidate each other.
-            marker[3]=[x for x in marker[3] if x in checks]
+        if not attach(marker,rows):raise ValueError('missing inventory anchor')
     return True
+
+def workshop_package(item,record):
+    uid=item['publishedfileid']
+    expected={'3832015651':{'kandro78-cheatmenu.zip'},'3824913360':{'mod.manifest','mod.cfg'}}
+    if uid not in expected or not record:return None
+    if str(item.get('hcontent_file'))!=record['content'] or item.get('time_updated')!=record['updated']:return None
+    rows=package_files(record['files'])
+    if {r[0] for r in rows}!=expected[uid] or sum(r[1] for r in rows)!=int(item['file_size']):return None
+    if not version_ok(record['version']):return None
+    return record['version'],rows
+
+def inventory_coverage(db):
+    total=single=0
+    for key,versions in db.items():
+        for version,markers in versions.items():
+            if not markers or any(len(m)!=5 or m[4]!='packages' or not m[3] for m in markers):
+                raise ValueError(f'No package inventory for {key} {version}')
+            total+=1
+            single+=all(not files for m in markers for _,files in m[3])
+    return total,single
+
 def save(db):
     index.write_text(json.dumps(db,sort_keys=True,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
 # Release URLs are short-lived. Persist public IDs only, and refresh URLs on retries.
@@ -191,33 +230,28 @@ def download_zip(session,source):
     raise ValueError('too many redirects')
 
 def zip_rows(stream):
-    # Read candidate files directly, without installing, executing or extracting the ZIP.
+    # Hash every file in place, without extracting or running any package content.
     rows=[]
     with zipfile.ZipFile(stream) as z:
         if len(z.infolist())>12000:raise ValueError('too many files')
-        candidates=[]
+        budget=768*1024*1024
         for info in z.infolist():
-            path=PurePosixPath(info.filename.lower().replace('\\','/'))
-            if info.is_dir() or info.flag_bits&1 or path.is_absolute() or '..' in path.parts:continue
-            if info.compress_type not in (zipfile.ZIP_STORED,zipfile.ZIP_DEFLATED):continue
-            if not 16<=info.file_size<=67108864:continue
-            priority=score(path)
-            if priority:candidates.append((priority,-len(path.parts),info))
-        budget=128*1024*1024
-        for _,_,info in sorted(candidates,key=lambda x:x[:2],reverse=True)[:30]:
-            if info.file_size>budget:continue
+            if info.is_dir():continue
+            if info.flag_bits&1 or info.compress_type not in (zipfile.ZIP_STORED,zipfile.ZIP_DEFLATED):
+                raise ValueError('unsupported ZIP entry')
+            if info.file_size>budget:raise ValueError('unpacked size limit')
             budget-=info.file_size
             with z.open(info) as f:digest=hashlib.file_digest(f,'sha256').hexdigest()
             rows.append((info.filename,info.file_size,digest))
-    return rows
+    return package_files(rows)
 
 def process(db,state,jobs,reader):
     completed=set(state['done'])
     retry=set()
-    counts={'nexus':0,'github':0}
+    counts={'nexus':0,'github':0,'workshop':0}
     for platform,k,v,token,source in jobs:
         if token in completed and v in db.get(k,{}):continue
-        if counts[platform]>={'github':6,'nexus':80}[platform]:
+        if counts[platform]>={'github':6,'nexus':80,'workshop':10}[platform]:
             retry.add(k)
             continue
         counts[platform]+=1
@@ -240,7 +274,10 @@ def coverage(db,catalog):
     gaps=[]
     for mod in catalog:
         key,v=mod['key'],mod['version']
-        if v=='Workshop' and mod.get('steam') and mod.get('steamUpdated'):continue
+        if v=='Workshop':
+            gaps.append(key)
+            print('::warning::Workshop revision only, package unavailable for '+key)
+            continue
         matches=[]
         for row in db.get(key,{}).get(v,[]):
             group=owners[tuple(row[:3])]
@@ -255,6 +292,7 @@ def update():
     db=json.loads(index.read_text(encoding='utf8'))
     session=requests.Session()
     def reader(platform,source):
+        if platform=='workshop':return source
         if platform=='github':return download_zip(session,source)
         if not source.startswith('https://mod-file-manifests.nexusmods.com/'):raise ValueError('manifest source')
         r=session.get(source,timeout=15,allow_redirects=False)
@@ -267,10 +305,13 @@ def update():
     import os
     catalog=json.JSONDecoder().raw_decode(Path('catalog.js').read_text(encoding='utf8').split(' = ',1)[1])[0]
     gaps=coverage(db,catalog)
+    total,single=inventory_coverage(db)
+    print(total,'version inventories checked,',single,'single-file packages')
     summary=os.getenv('GITHUB_STEP_SUMMARY')
     if summary:
         with open(summary,'a',encoding='utf8') as f:
             print('### Scanner coverage',file=f)
+            print(total,'version inventories checked,',single,'single-file packages.',file=f)
             print(len(catalog)-len(gaps),'of',len(catalog),'current listings identifiable.',file=f)
             for k in sorted(set(gaps+state['retry'])):print('* Check scanner files for',k,file=f)
     save(db)

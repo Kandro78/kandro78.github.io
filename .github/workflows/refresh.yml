@@ -5,6 +5,10 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      workshop:
+        type: string
+        description: Optional fingerprints from the Workshop release task
+        required: false
       poll:
         type: boolean
         description: Record a scheduled statistics reading
@@ -43,6 +47,7 @@ jobs:
         env:
           NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
           GH_TOKEN: ${{ github.token }}
+          WORKSHOP_INVENTORIES: ${{ inputs.workshop }}
           MODE: ${{ inputs.poll && 'poll' || 'refresh' }}
         run: python -u tools/sync.py
       - name: Build, test in Chrome and package
