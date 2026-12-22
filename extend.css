@@ -64,3 +64,16 @@ html:lang(en) span[lang=de],html:lang(de) span[lang=en],[hidden]{display:none!im
 @media(min-width:731px) and (max-width:1070px){.bar nav a:last-child{display:none}.bar .support{display:none}.bar .dock{margin-left:auto!important}}
 @media(max-width:345px){.bar .myLink{display:none}.bar .dock{margin-left:auto!important}}
 html:lang(en) .native{display:none}
+
+#detect{border:1px solid var(--edge);background:var(--surface);margin-top:22px;border-radius:12px;padding:clamp(16px,3vw,34px)}
+#detect h2{margin:0 0 10px}
+#detect p{max-width:76ch;line-height:1.55}
+.scanButtons,.matchRow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:15px 0}
+#detect button{padding:10px 15px;border-radius:6px;border:1px solid #535766;background:#11141c;font-weight:bold}
+#detect button:disabled{opacity:.55}
+#detect #pickFolder{background:var(--accent,var(--red));color:#0b0d12;border-color:transparent}
+#detect .opt{display:flex;gap:10px;align-items:center;font-size:14px;cursor:pointer}
+#detect .opt input{appearance:auto;width:17px;height:17px;flex:none;accent-color:var(--red)}
+#scanNote{color:#ffd289}
+#detect .matchRow{padding-top:12px;border-top:1px solid var(--edge);font-size:14px}
+.matchRow span{margin-left:auto;color:#acddc9}

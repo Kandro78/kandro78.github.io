@@ -118,6 +118,28 @@ with sync_playwright() as pw:
     assert p.locator('.deltaLink').count()==1
     p.locator('[data-do=remove]').click()
     assert p.locator('.deltaLink').count()==0
+    # Synthetic local files exercise the same detection path without game installs in CI.
+    import hashlib,tempfile
+    assert p.locator('#pickFolder').count()==1
+    assert json.loads(Path('signatures.json').read_text())['kcd2-cheatmenu']
+    with tempfile.TemporaryDirectory(dir=root) as scratch:
+        folder=Path(scratch)
+        filename=folder/'mod.manifest'
+        content=b'K78 scanner positive fixture'
+        filename.write_bytes(content)
+        entry=['mod.manifest',len(content),hashlib.sha256(content).hexdigest()]
+        p.evaluate("""db=>{
+          const original=window.fetch
+          window.fetch=(url,...args)=>url==='signatures.json'?Promise.resolve(new Response(JSON.stringify(db))):original(url,...args)
+        }""",{'kcd2-cheatmenu':{'0.1.0':[entry]}})
+        p.locator('#folderInput').set_input_files(folder)
+        p.locator('.matchRow').wait_for()
+        assert '0.1.0' in p.locator('#findings').inner_text()
+        assert p.locator('.deltaLink').count()==1
+        filename.write_bytes(b'X'*len(content))
+        p.locator('#folderInput').set_input_files(folder)
+        p.get_by_text('No exact match.',exact=False).wait_for()
+        assert p.locator('.deltaLink').count()==1
     assert not errors,errors[:4]
     print(len(pages),'pages and social cards, relative links, layout, galleries, demo, history, favorites, filters passed')
     browser.close()

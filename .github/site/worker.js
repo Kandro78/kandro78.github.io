@@ -6,7 +6,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 })()))
 self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url)
- if(req.method!=='GET'||u.origin!==location.origin||u.search||!(/\.(html|js|css|webmanifest|ttf|webp|png)$/.test(u.pathname)||u.pathname==='/'))return
+ if(req.method!=='GET'||u.origin!==location.origin||u.search||!(/\.(html|js|json|css|webmanifest|ttf|webp|png)$/.test(u.pathname)||u.pathname==='/'))return
  e.respondWith((async()=>{
   const cache=await caches.open(cacheName)
   try{

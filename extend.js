@@ -77,19 +77,23 @@ const list=typeof catalog==='undefined'?[]:catalog
 const map=new Map(list.map(m=>[m.key,m])),known=k=>map.has(k)
 const fav=()=>read('stars',[]).filter(known)
 const installs=read('installed',{})
-const rev=m=>m.version==='Workshop'?(m.steamUpdated?new Date(m.steamUpdated*1000).toISOString().slice(0,10):m.date):m.version
+const workshopRev=v=>/^Workshop \d{9,10}$/.test(v)
+const readable=v=>workshopRev(v)?'Workshop '+new Date(Number(v.split(' ')[1])*1000).toISOString().slice(0,10):v
+const clearDetection=k=>{const auto=read('detected',{});delete auto[k];write('detected',auto)}
+const rev=m=>workshopRev(installs[m.key])&&m.steamUpdated?'Workshop '+m.steamUpdated:m.version==='Workshop'?(m.steamUpdated?new Date(m.steamUpdated*1000).toISOString().slice(0,10):m.date):m.version
 const name=m=>esc(m===list[0]?m.title:m.game+' · '+m.title)
 const safe=v=>typeof v==='string'&&/^[\w. +()-]{1,60}$/.test(v)
 function status(m){
  const v=installs[m.key],latest=rev(m)
  if(!v)return ''
- if(v===latest)return t('Up to date','Aktuell')
+ if(workshopRev(v)&&!m.steamUpdated)return t('Workshop status unavailable','Workshop-Status unbekannt')
+ if(v===latest)return t('Up to date','Aktuell')+(workshopRev(v)?' · '+readable(v):'')
  const cmp=latest.localeCompare(v,'en',{numeric:true})
- return (cmp>0?t('Update available','Update verfügbar'):t('Version differs','Version abweichend'))+' · '+esc(v)+' → '+esc(latest)
+ return (cmp>0?t('Update available','Update verfügbar'):t('Version differs','Version abweichend'))+' · '+esc(readable(v))+' → '+esc(readable(latest))
 }
 function manager(m){
  const k=m.key,v=installs[k],saved=fav().includes(k)
- return `<form class="keeper" data-mod="${k}"><label>${t('Installed version','Installierte Version')}<input aria-label="Installed version" required maxlength="60" value="${esc(v||rev(m))}"></label>
+ return `<form class="keeper" data-mod="${k}"><label>${t('Installed version','Installierte Version')}<input aria-label="Installed version" required maxlength="60" value="${esc(readable(v||rev(m)))}"></label>
  <button>${v?t('Save version','Version speichern'):t('Mark installed','Installiert')}</button>
  ${v?`<button type="button" data-do="remove">${t('Remove','Entfernen')}</button>`:''}
  <button type="button" data-do="star" aria-pressed="${saved}">${saved?'★':'☆'} ${t('Favorite','Favorit')}</button>
@@ -103,7 +107,7 @@ function detail(){
  write('recent',[k,...recent().filter(x=>x!==k)].slice(0,12))
  manage.innerHTML=manager(m)
  const v=installs[k]
- if(v&&v!==rev(m)){
+ if(v&&v!==rev(m)&&!workshopRev(v)){
   const logs=all('#history [data-version]')
   const idx=logs.findIndex(el=>el.dataset.version===v||el.dataset.version==='Workshop '+v)
   const changes=idx>0?logs.slice(0,idx):[]
@@ -121,7 +125,7 @@ function library(){
  const installed=Object.keys(installs).filter(known)
  const updates=installed.filter(k=>installs[k]!==rev(map.get(k)))
  const shared=[...new Set(location.hash.slice(1).split(',').filter(known))]
- shelf.innerHTML=`<p>${t('Stored in this browser. Choose a mod and enter the version you installed. No files are scanned.','In diesem Browser gespeichert. Mod auswählen und installierte Version eintragen. Es werden keine Dateien durchsucht.')}</p>
+ shelf.innerHTML=`<p>${t('Your library stays in this browser. You can also enter a version manually on any mod page.','Die Bibliothek bleibt in diesem Browser. Versionen lassen sich auch auf der Mod-Seite manuell eintragen.')}</p>
  <div class="subnav"><a href="index.html#mods">${t('Browse mods','Mods entdecken')} ↗</a><button id="backup">${t('Export','Exportieren')}</button><label class="import">${t('Import','Importieren')}<input type="file" id="restore" accept=".json"></label><button id="share">${t('Share favorites','Favoriten teilen')}</button></div>
  <div id="copy" role="status"></div>
  ${shared.length?`<h2>${t('Shared collection','Geteilte Sammlung')}</h2><button class="addAll">${t('Add to favorites','Zu Favoriten hinzufügen')}</button>${cards(shared)}`:''}
@@ -143,6 +147,7 @@ function library(){
    const incoming=Object.entries(d.installed).filter(([k])=>known(k))
    if(!incoming.every(([k,v])=>safe(v)))throw Error()
    if(!confirm(t('Merge favorites and replace matching installed versions?','Favoriten zusammenführen und übereinstimmende Versionen ersetzen?')))return
+   for(const [k] of incoming)clearDetection(k)
    Object.assign(installs,Object.fromEntries(incoming))
    write('installed',installs);write('stars',[...new Set([...fav(),...d.favorites.filter(known)])]);library()
   }catch{$('#copy').textContent=t('Invalid backup.','Ungültige Sicherung.')}
@@ -160,16 +165,18 @@ document.addEventListener('submit',e=>{
  e.preventDefault()
  const v=form.querySelector('input').value.trim().replace(/^v(?=\d)/,'')
  if(!safe(v)){alert(t('Check the version number.','Versionsnummer prüfen.'));return}
- installs[form.dataset.mod]=v;write('installed',installs);refresh()
+ if(workshopRev(installs[form.dataset.mod])&&v===readable(installs[form.dataset.mod]))return
+ clearDetection(form.dataset.mod);installs[form.dataset.mod]=v;write('installed',installs);refresh()
 })
 document.addEventListener('click',e=>{
  const b=e.target.closest('.keeper [data-do]');if(!b)return
  const k=b.closest('form').dataset.mod
- if(b.dataset.do==='remove'){delete installs[k];write('installed',installs)}
+ if(b.dataset.do==='remove'){clearDetection(k);delete installs[k];write('installed',installs)}
  else write('stars',fav().includes(k)?fav().filter(x=>x!==k):[...fav(),k])
  refresh()
 })
 refresh()
+if(shelf&&typeof k78Scanner==='function')k78Scanner({list,installs,write,refresh,t,esc,safe})
 if(shelf)window.addEventListener('hashchange',library)
 if(shelf||manage){
  window.addEventListener('storage',e=>{if(['k78-installed','k78-stars'].includes(e.key))location.reload()})

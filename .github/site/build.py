@@ -117,7 +117,7 @@ for code,title,subtitle,content in [
  ('hub','Cheat Hub directory','Search cheats and game requirements',enrich.hubpage(mods)),
  ('help','Help & FAQ','Installation and troubleshooting',enrich.help_body()),
  ('community','Community','Reports, requests and upcoming releases',enrich.community()),
- ('library','My library','Your installed mods and saved collections','<div id="shelf"></div><script defer src="catalog.js"></script>'),
+ ('library','My library','Your installed mods and saved collections','<section id="detect"></section><div id="shelf"></div><script defer src="catalog.js"></script><script defer src="scan.js"></script>'),
  ('404','Lost at sea','Page not found','<p>404 · '+enrich.text('This page could not be found.','Diese Seite wurde nicht gefunden.')+'</p><a class="btn red" href="index.html#mods">Mod library ↗</a>')]:
     page(code,title,subtitle,hub,banner(hub,title,subtitle)+content,subtitle)
 page('demo','Cheat Hub demo','Try the K78 trainer controls in a simulated session.',hub,Path('tools/demo.html').read_text(encoding='utf8'),'Interactive preview')
