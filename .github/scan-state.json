@@ -1,13 +1,13 @@
 {
   "done": [
     "g:k78-cheathub:920155582:1.9.1",
+    "g:k78-cheathub:920546012:1.9.2",
     "g:poe1-treeoverlay:699835894:0.9.3",
+    "n:k78-cheathub:9856949958490:1.9.2",
     "n:kcd1-cheatmenu:9869834856968:1.18.1",
     "n:kcd2-cheatmenu:31293131739435:3.6.0"
   ],
-  "retry": [
-    "k78-cheathub"
-  ],
+  "retry": [],
   "since": {
     "k78-cheathub": "2026-12-22T07:13:59Z",
     "poe1-treeoverlay": "2026-11-01T23:28:08Z"

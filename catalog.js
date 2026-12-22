@@ -9,7 +9,7 @@ const catalog = [
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 311,
-    "scan": "unverified",
+    "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
     "shots": [
@@ -22,7 +22,7 @@ const catalog = [
       "2026-12-22T08:48:43Z",
       3,
       6,
-      4
+      5
     ],
     "changes": [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
@@ -987,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1806,
+    "downloads": 1807,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1008,7 +1008,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1530,
+    "uniqueDownloads": 1531,
     "features": [
       "Weapons",
       "Resources",
@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9821,
+    "subs": 9823,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515,
@@ -2068,7 +2068,7 @@ const catalog = [
     ],
     "steamOK": true,
     "subs": 3054,
-    "endorsements": 10,
+    "endorsements": 11,
     "favorites": 118,
     "uniqueDownloads": 536,
     "features": [
