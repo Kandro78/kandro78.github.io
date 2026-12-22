@@ -37,6 +37,26 @@ function draw(ms){
     glow(x+dx,y+dy,4,'#ffdea5')
   }
   ctx.save()
+  ctx.globalCompositeOperation='source-over'
+  ctx.lineCap='round'
+  for(let n=0;n<4;n++){
+    const side=n%2?1:-1,base=eyes[n%2][0]+side*height*(.13+.09*Math.floor(n/2))
+    let x=base,y=height*.84
+    for(let j=1;j<=48;j++){
+      const u=j/48,phase=t*.54+n*1.7-u*4
+      const nextX=base+side*height*(u*.15+.082*Math.sin(u*6)+.036*u*Math.sin(phase))
+      const nextY=height*(.84-u*(.26+.034*n)+.044*u*Math.cos(phase))
+      ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(nextX,nextY)
+      ctx.globalAlpha=Math.min(.76,u*3)
+      ctx.lineWidth=height*.038*(1-u)**1.25+1.4
+      ctx.strokeStyle='#07121a';ctx.stroke()
+      ctx.lineWidth=Math.max(.6,ctx.lineWidth*.32)
+      ctx.strokeStyle='#29505a66';ctx.stroke()
+      x=nextX;y=nextY
+    }
+  }
+  ctx.restore()
+  ctx.save()
   ctx.scale(1,.23)
   for(let i=0;i<5;i++)glow(width*(.2+i*.18+.08*Math.sin(t*.25+i)),height*3.23+50*Math.cos(i+t*.33),width*.2,'#83d8e51a')
   ctx.restore()

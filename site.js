@@ -28,10 +28,21 @@ const favorites=new Set()
 try{JSON.parse(localStorage.getItem('k78-stars')||'[]').forEach(k=>favorites.add(k))}catch{}
 let filter=categories[0]
 const clean=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
+const fields=['game','platform','state','age'].map(k=>$('#'+k))
+fields[0].add(new Option('All games',''))
+for(const game of [...new Set(mods.map(m=>m.game))].sort())fields[0].add(new Option(game,game))
+for(const el of fields)el.onchange=()=>render()
+$('#clearAll').onclick=()=>$('#reset').click()
+$('#random').onclick=()=>{
+ const cards=[...document.querySelectorAll('#list .card')]
+ if(cards.length)location.href=cards[Math.floor(Math.random()*cards.length)].href
+}
 function render(){
-  const data=mods.filter(m=>(filter===categories[0]||m.category===filter||filter==='Favorites'&&favorites.has(m.key))&&query.value.trim().split(/\s+/).every(t=>clean([m.game,m.title,m.key,m.category,m.steam?'steam workshop':'',m.nexus?'nexus':'',m.repo].join(' ')).includes(clean(t))))
+  const [game,platform,state,age]=fields.map(el=>el.value)
+  const data=mods.filter(m=>(!game||m.game===game)&&(!platform||m[platform])&&(!state||directory[m.key]?.status===state)&&(!age||Date.now()-Date.parse(m.date)<=age*86400000)&&(filter===categories[0]||m.category===filter||filter==='Favorites'&&favorites.has(m.key))&&query.value.trim().split(/\s+/).every(t=>clean([m.game,m.title,m.key,m.category,...(directory[m.key]?.words||[]),m.steam?'steam workshop':'',m.nexus?'nexus':'',m.repo].join(' ')).includes(clean(t))))
   data.sort([(a,b)=>rank(a)-rank(b),(a,b)=>b.downloads-a.downloads,newest,(a,b)=>a.game.localeCompare(b.game)][sort.selectedIndex])
   $('#total').textContent=data.length+' '+(data.length===1?'mod':'mods')+' · '+new Set(data.map(m=>m.game)).size+' '+(new Set(data.map(m=>m.game)).size===1?'game':'games')
+  $('#random').disabled=!data.length
   $('#empty').hidden=!!data.length
   $('#list').innerHTML=data.map((m,i)=>`<div class="tile"><a href="${m.key}.html" class="card">
    <div class="cover"><img loading="${i<4?'eager':'lazy'}" src="assets/${m.art}.webp" alt=""><span class="version">${m.version==='Workshop'?'Steam':'v'+esc(m.version)}</span></div>
@@ -66,7 +77,7 @@ for(const name of categories){
   $('#filters').append(b)
 }
 query.oninput=sort.onchange=render
-$('#reset').onclick=()=>{query.value='';filter=categories[0];render();query.focus()}
+$('#reset').onclick=()=>{fields.forEach(el=>el.selectedIndex=0);sort.selectedIndex=0;query.value='';filter=categories[0];render();query.focus()}
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&!dialog.open&&document.activeElement!==query&&!e.ctrlKey&&!e.metaKey){
     e.preventDefault();query.focus();query.scrollIntoView({block:'center'})

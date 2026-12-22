@@ -15,9 +15,14 @@ for m in data[1:]:
 for page in pages:
     text=page.read_text(encoding='utf8')
     for link in re.findall(r'(?:href|src)="([^"]+)"',text):
-        if not urlparse(link).scheme and not link.startswith('#'):assert Path(link.split('#')[0]).is_file(),(page,link)
+        if link!='/' and not urlparse(link).scheme and not link.startswith('#'):assert Path(link.split('#')[0]).is_file(),(page,link)
     assert 'og:image' in text
     assert Image.open(root/'social'/(page.stem+'.jpg')).size==(1200,630)
+import xml.etree.ElementTree as ET
+for path in [Path('feed.xml'),*Path('feeds').glob('*.xml')]:
+    assert ET.parse(path).findall('./channel/item'),path
+assert len(list(Path('feeds').glob('*.xml')))==len(set(m['game'] for m in data[1:]))
+assert len(json.loads(Path('app.webmanifest').read_text())['icons'])==2
 with sync_playwright() as pw:
     browser=pw.chromium.launch(channel='chrome')
     p=browser.new_page()
@@ -92,6 +97,27 @@ with sync_playwright() as pw:
         if p.locator('.gallery button').count():
             p.locator('.gallery button').last.click()
             p.locator('.gallery a img').evaluate('el=>el.decode()')
+    load('index.html',390)
+    p.locator('#query').fill('item editor')
+    assert p.locator('.card[href="dao-cheatmenu.html"]').count()==1
+    p.locator('#clearAll').click()
+    p.locator('#platform').select_option('steam')
+    assert 0<p.locator('.card').count()<len(data)
+    load('hub.html',390)
+    assert p.locator('.hubgame').count()==32
+    p.locator('#hubquery').fill('god mode')
+    assert 0<p.locator('.hubgame:visible').count()<32
+    load('kcd2-cheatmenu.html',390)
+    p.locator('.keeper input').fill('0.1.0')
+    p.locator('.keeper button').first.click()
+    assert 'Update available' in p.locator('.verdict').inner_text()
+    p.locator('.gallery a').click()
+    assert p.locator('.zoom').is_visible()
+    p.keyboard.press('Escape')
+    load('library.html',390)
+    assert p.locator('.deltaLink').count()==1
+    p.locator('[data-do=remove]').click()
+    assert p.locator('.deltaLink').count()==0
     assert not errors,errors[:4]
     print(len(pages),'pages and social cards, relative links, layout, galleries, demo, history, favorites, filters passed')
     browser.close()

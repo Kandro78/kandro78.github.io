@@ -6,7 +6,8 @@ from discovery import page_keys
 catalog=json.loads(Path('catalog.js').read_text().split(' = ',1)[1].split(';\nconst checked')[0])
 keys=page_keys(catalog)
 paths={f'{name}.html' for name in keys}|{f'social/{name}.jpg' for name in keys}
-paths.update('catalog.js series.js analysis.js insights.js dashboard.js dashboard.css history.json index.html robots.txt sitemap.xml style.css extra.css site.js stats.js motion.js page.js'.split())
+paths.update(f'feeds/{k}.xml' for k in keys if k.startswith('game-'))
+paths.update('app.webmanifest feed.xml sw.js directory.js extend.js extend.css catalog.js series.js analysis.js insights.js dashboard.js dashboard.css history.json index.html robots.txt sitemap.xml style.css extra.css site.js stats.js motion.js page.js'.split())
 for asset in Path('assets').iterdir():
     if not re.fullmatch(r'[\w.-]+\.(?:png|webp|jpg|ttf|txt)',asset.name):raise ValueError('Invalid asset')
     paths.add(str(asset))
@@ -19,5 +20,5 @@ for name in sorted(paths):
     dest=out/file
     dest.parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(file,dest)
-subprocess.run(['git','add','--','.github/readings','.github/release-notes.json',*sorted(paths)],check=True)
+subprocess.run(['git','add','--','.github/readings','.github/release-notes.json','.github/monitor.json',*sorted(paths)],check=True)
 print('Packaged',len(paths),'files')

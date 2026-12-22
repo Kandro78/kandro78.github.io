@@ -168,7 +168,7 @@ def add_github(data,repo,rel):
     print('Added GitHub listing',m['key'])
 
 def page_keys(data):
-    keys={'index','demo','stats'}
+    keys={'index','demo','stats','help','hub','community','library','404'}
     groups={}
     for i,m in enumerate(data):
         k=m['key']

@@ -1,0 +1,22 @@
+name: Suggest a feature
+description: Suggest a change to a mod, the Hub or the website.
+title: "[Feature] "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Game and project
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you like it to work?
+    validations:
+      required: true

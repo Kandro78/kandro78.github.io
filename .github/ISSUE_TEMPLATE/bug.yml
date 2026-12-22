@@ -1,0 +1,30 @@
+name: Report a bug
+description: Report a reproducible problem with a mod, Cheat Hub or the website.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Remove personal details, account identifiers and private paths.
+  - type: input
+    id: mod
+    attributes:
+      label: Game, mod and exact versions
+      description: Include the game build and where you installed the mod from.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Other mods, loader versions and relevant log excerpts
