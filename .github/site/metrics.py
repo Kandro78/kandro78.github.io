@@ -3,7 +3,7 @@ from pathlib import Path
 import json, re, datetime as dt
 
 ARCHIVE=Path('.github/readings')
-FIELDS=['downloads','githubDownloads','subs','endorsements','favorites']
+FIELDS=['downloads','githubDownloads','subs','endorsements','favorites','uniqueDownloads']
 def save(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(obj,separators=(',',':'),ensure_ascii=False)+'\n',encoding='utf8',newline='\n')
@@ -20,18 +20,27 @@ def record(mods,stamp,source,events=()):
         vals=[m.get(k) for k in FIELDS]
         if m.get('steamOK') is False: vals[2]=vals[4]=None
         if m.get('githubOK') is False: vals[1]=None
-        if m.get('nexusStatus')=='unlisted': vals[0]=vals[3]=None
+        if m.get('nexusStatus')=='unlisted': vals[0]=vals[3]=vals[5]=None
         assert all(v is None or (type(v)==int and v>=0) for v in vals)
         counts[m['key']]=vals
     rows[str(stamp)]=[source,counts]
     save(path,rows)
     path=ARCHIVE/'events.json'
     known={tuple(x) for x in read(path,[])}
+    times=ARCHIVE/'timestamps.json'
+    exact=read(times,{})
     for date,key,version,platform in events:
         if key not in counts or not date or not version:continue
+        when=date
         date=dt.date.fromisoformat(date[:10]).isoformat()
         if date<=day and re.fullmatch(r'[\w.+ -]{1,80}',version):
             known.add((date,key,version,platform))
+            if 'T' in when:
+                moment=dt.datetime.fromisoformat(when)
+                if moment.tzinfo and moment.timestamp()<=stamp:
+                    label='|'.join([date,key,version,platform])
+                    exact[label]=min(int(moment.timestamp()),exact.get(label,stamp))
+    save(times,dict(sorted(exact.items())))
     save(path,sorted(known))
 
 def export():
@@ -46,6 +55,6 @@ def export():
         for t,source,values in (day if day[-1][0]>=cutoff else day[-1:]):
             result.append([t,source,{k:v for k,v in values.items() if prev.get(k)!=v}])
             prev=values
-    payload={'samples':result,'events':read(ARCHIVE/'events.json',[])}
+    payload={'samples':result,'times':read(ARCHIVE/'timestamps.json',{}),'events':read(ARCHIVE/'events.json',[])}
     Path('series.js').write_text('const readings = '+json.dumps(payload,separators=(',',':'))+';\n',encoding='utf8',newline='\n')
     print(len(result),'readings and',len(payload['events']),'release entries')

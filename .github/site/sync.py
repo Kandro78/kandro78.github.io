@@ -50,6 +50,7 @@ def refresh(x,items):
     assert uid.isdigit()
     for m in items:
         m['downloads']=None if m['key'].endswith('-tweaks') else x['stats']['downloads']
+        m['uniqueDownloads']=None if m['key'].endswith('-tweaks') else x['stats'].get('unique_downloads')
         m['endorsements']=None if m['key'].endswith('-tweaks') else x['stats'].get('endorsements')
         m['nexusStatus']=x['mod']['status']
     if x['mod']['status']!='published':return
@@ -68,6 +69,7 @@ def refresh(x,items):
             m['nexusStatus']='check files'
             continue
         v=choices[0]
+        events.append((v['uploaded_at'],m['key'],v['version'],'Nexus'))
         if not opt:
             for old in versions:
                 if (old.get('file') or {}).get('id') and old['file']['id']==(v.get('file') or {}).get('id') and old['category'] in ('main','old','old_version','archived'):
@@ -117,7 +119,7 @@ for item in details:
     if m['steamOK']:
         for field in ('time_created','time_updated'):
             if item.get(field):
-                events.append((datetime.fromtimestamp(item[field],timezone.utc).date().isoformat(),m['key'],'Workshop','Steam'))
+                events.append((datetime.fromtimestamp(item[field],timezone.utc).isoformat(),m['key'],'Workshop','Steam'))
     if m['steamOK'] and not m['nexus']:
         date=datetime.fromtimestamp(item['time_updated'],timezone.utc).date().isoformat()
         if date>m['date']:
