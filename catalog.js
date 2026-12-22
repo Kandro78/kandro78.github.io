@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1267,
+    "subs": 1268,
     "endorsements": 37,
     "favorites": 62,
     "uniqueDownloads": 829,
