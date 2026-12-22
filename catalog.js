@@ -93,13 +93,13 @@ const catalog = [
     "key": "dao-cheatmenu",
     "game": "Dragon Age: Origins",
     "title": "Cheat Menu",
-    "version": "1.0.16",
-    "date": "2026-12-17",
+    "version": "1.0.17",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
     "downloads": 1975,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
     "shots": [
@@ -110,19 +110,18 @@ const catalog = [
     "note": "The standalone version: extract into the game folder so you get bin_ship\\dinput8.dll, then press F8 in a loaded game. Take this one unless you use DAO Lib. Install only one of the two main files.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-17T23:02:31Z",
+      "2026-12-22T06:00:18Z",
       10,
-      10,
+      12,
       0
     ],
     "changes": [
-      "- Abilities tab: Learn now puts a learned talent or spell on that character's quickbar, so spells from other classes can be used (they sit in no talent tree to drag from). Remove takes it off the bar again.",
-      "- Abilities tab: new \"Remove and refund\" button that also gives back the talent, spell or skill point.",
-      "- Combat tab: \"Unlock nearby locks\" opens locked doors and chests around you, as a successful lockpick would. Locks that need a key or that no rogue can pick stay locked.",
-      "- Combat tab: \"Learn all crafting recipes\" adds every herbalism, poison, trap and rune recipe to the crafting book.",
-      "- New texts in all 9 languages (AI translations; corrections welcome)."
+      "Party tab: new \"Unlimited ammunition only\" option. Arrows and bolts stay at a full stack; potions, poultices, grenades and crafting ingredients are used up as normal.",
+      "\"Unlimited potions and ammunition\" now also refills the arrows and bolts your companions have equipped.",
+      "New texts in all 9 languages (AI translations; corrections welcome)."
     ],
-    "endorsements": 30
+    "endorsements": 30,
+    "reviewCompatibility": true
   },
   {
     "key": "enderal-cheatmenu",
@@ -957,7 +956,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10211,
+    "subs": 10210,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 697
@@ -1106,7 +1105,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9806,
+    "subs": 9807,
     "endorsements": 88,
     "favorites": 561
   },
@@ -1166,7 +1165,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 962,
+    "subs": 963,
     "endorsements": 17,
     "favorites": 36
   },
