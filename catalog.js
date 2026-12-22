@@ -28,7 +28,7 @@ const catalog = [
       "Fixes for Vampire Survivors, Vampire Crawlers, Skyrim and Kingdom Come: Deliverance, plus new options for three games.\n\n**Vampire Survivors** (Cheat Menu 1.11.0)\n- Fixed: the Profile cheats (gold, unlocks, relics, bestiary) said \"Your save isn't loaded yet\" in the main menu\n- New Characters group: change a character's starting weapon, adept weapons, starting arcanas, Survarots, base stats and level-up bonus. Edits last until you close the game\n- Weapon and passive slots in steps of 1, 10 and 100, skip 1, 5 or 10 minutes, +100,000 gold for the run\n- Complete every adventure\n\n**Vampire Crawlers** (Cheat Menu 1.2.1)\n- Win every fight now works on every floor, including dungeons that switch the bomb off\n- The overkill coin multiplier no longer counts twice\n- Unlock everything tells you when a step failed\n\n**Mount & Blade II: Bannerlord** (Cheat Menu 2.1.0)\n- Boost Target: give skill XP, skills, levels and points to one companion or adult family member, or to all of them\n\n**Dragon Age: Origins** (Cheat Menu 1.0.17)\n- Unlimited ammunition without unlimited potions\n\n**Skyrim Special Edition**\n- The Black Book rewards of Epistolary Acumen and The Sallow Regent now work\n\n**Kingdom Come: Deliverance**\n- Cure everything also ends the invincibility from the Test Potion\n\n**Other changes**\n- Kenshi's Balance and saved spots texts are translated into all 11 languages\n- The hub and both injectors now show their name, version and publisher in the Windows file details\n\nSHA-256: 62bf2c579bc1fa64f25674c86250ba5c6c0f5f6857083608f3a58e1c8c18676a"
     ],
     "githubOK": true,
-    "githubDownloads": 375,
+    "githubDownloads": 377,
     "githubVersion": "1.9.1",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1978,
+    "downloads": 1979,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -474,7 +474,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 205,
+    "downloads": 206,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -496,7 +496,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 179,
+    "uniqueDownloads": 180,
     "features": [
       "Achievements"
     ]
@@ -780,7 +780,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3372,
+    "subs": 3373,
     "endorsements": 21,
     "favorites": 120,
     "uniqueDownloads": 1316,
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10237,
+    "subs": 10236,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 701,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10159,
+    "downloads": 10161,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9821,
+    "subs": 9822,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515,
@@ -1568,7 +1568,7 @@ const catalog = [
     ],
     "note": "See the setup guide on GitHub. Import your Path of Building build, then open the passive tree in game with P.",
     "githubOK": true,
-    "githubDownloads": 43,
+    "githubDownloads": 45,
     "githubVersion": "0.9.3",
     "changes": [
       "* The overlay tells you when a newer version is out: a note with the\n  download link in its window and a tray message. It asks GitHub once per\n  start; switch it off under Settings > Program.\n* Bug reports on GitHub use a form that asks for the version, resolution,\n  UI scale, display mode and log.txt.\n\nUnpack the zip anywhere and run `PoE Tree Overlay.exe` (to update: replace the old folder; settings and tree data in %APPDATA% stay). Windows SmartScreen may warn once (unsigned exe): More info -> Run anyway. See the [README](https://github.com/Kandro78/poe-tree-overlay#readme) for everything else."
@@ -1985,7 +1985,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2830,
+    "downloads": 2832,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2006,10 +2006,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1688,
+    "subs": 1690,
     "endorsements": 18,
     "favorites": 117,
-    "uniqueDownloads": 1832,
+    "uniqueDownloads": 1833,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2199,7 +2199,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1837,
+    "downloads": 1838,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2221,7 +2221,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1305,
+    "uniqueDownloads": 1306,
     "features": [
       "Unlimited health",
       "Weapons",
