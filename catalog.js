@@ -1137,7 +1137,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1600,
+    "subs": 1602,
     "endorsements": 23,
     "favorites": 120,
     "uniqueDownloads": 1400,
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10243,
+    "subs": 10245,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 702,
@@ -1839,7 +1839,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2430,
+    "downloads": 2431,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1863,7 +1863,7 @@ const catalog = [
     "subs": 2256,
     "endorsements": 11,
     "favorites": 90,
-    "uniqueDownloads": 2110,
+    "uniqueDownloads": 2111,
     "features": [
       "God mode",
       "Teleport",
