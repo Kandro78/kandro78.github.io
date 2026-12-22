@@ -137,6 +137,37 @@ def workshop_package(item,record):
     except (ValueError,TypeError,KeyError,AttributeError):return None
     return record['version'],rows
 
+def queue_workshop(m,item,local,remote,indexed,state,jobs,now):
+    from discovery import STEAM_OWNER
+    if item.get('creator')!=STEAM_OWNER or not m.get('steamOK'):return
+    uid=item['publishedfileid']
+    content=str(item.get('hcontent_file'))
+    key=m['key']
+    prefix=f'w:{key}:{content}:'
+    previous=next((x[len(prefix):] for x in state['done'] if x.startswith(prefix)),None)
+    versions=indexed.get(key,{})
+    standalone=not m.get('nexus') and not m.get('repo')
+    if standalone and previous in versions:m['version']=previous
+    if remote and remote.get('content')==content and remote.get('unavailable'):
+        state.setdefault('cloud',{})[uid]=dict(content=content,retry=int(now)+86400)
+    package=workshop_package(item,remote)
+    cloud=bool(package)
+    if not package:package=workshop_package(item,local)
+    if not package:return
+    v,rows=package
+    # Prefer the exact release already known for these files. Avoid creating a
+    # conflicting version when a Workshop package omits or reformats its version.
+    candidates=entries(key,rows) or automatic(key,rows)
+    known=[ver for ver,markers in versions.items()
+           if candidates and all(any(marker[:3]==c for marker in markers) for c in candidates)]
+    if previous in versions:v=previous
+    elif len(known)==1:v=known[0]
+    elif not standalone and v not in versions:v='Workshop '+str(item['time_updated'])
+    if cloud:
+        state.setdefault('cloud',{})[uid]=dict(content=content,token=prefix+v)
+    jobs.append(['workshop',key,v,prefix+v,rows])
+    if standalone:m['version']=v
+
 def inventory_coverage(db):
     total=single=0
     for key,versions in db.items():
@@ -273,8 +304,9 @@ def process(db,state,jobs,reader):
     retry=set()
     counts={'nexus':0,'github':0,'workshop':0}
     for platform,k,v,token,source in jobs:
-        if token in completed and v in db.get(k,{}):continue
-        if counts[platform]>={'github':6,'nexus':80,'workshop':10}[platform]:
+        fresh=platform=='workshop' and any(x.get('token')==token for x in state.get('cloud',{}).values())
+        if token in completed and v in db.get(k,{}) and not fresh:continue
+        if counts[platform]>={'github':6,'nexus':80,'workshop':32}[platform]:
             retry.add(k)
             continue
         counts[platform]+=1
@@ -286,6 +318,11 @@ def process(db,state,jobs,reader):
             retry.add(k)
         else:
             completed.add(token)
+            if fresh:
+                for info in state['cloud'].values():
+                    if info.get('token')==token:
+                        info.pop('token')
+                        info['verified']=True
             print('Scanner indexed',platform,k,v)
     state.update(done=sorted(completed),retry=sorted(retry))
 
@@ -324,6 +361,7 @@ def update():
     batch=json.loads(queue.read_text(encoding='utf8'))
     state=load_state()
     state['since']=batch['since']
+    state['cloud']=batch.get('cloud',{})
     process(db,state,batch['jobs'],reader)
     import os
     catalog=json.JSONDecoder().raw_decode(Path('catalog.js').read_text(encoding='utf8').split(' = ',1)[1])[0]
@@ -335,6 +373,9 @@ def update():
         with open(summary,'a',encoding='utf8') as f:
             print('### Scanner coverage',file=f)
             print(total,'version inventories checked,',single,'single-file packages.',file=f)
+            print(sum(bool(x.get('verified')) for x in state['cloud'].values()),'Workshop downloads verified on GitHub.',file=f)
+            for uid,info in state['cloud'].items():
+                if not info.get('verified'):print('* Steam download pending for Workshop item',uid,file=f)
             print(len(catalog)-len(gaps),'of',len(catalog),'current listings identifiable.',file=f)
             for k in sorted(set(gaps+state['retry'])):print('* Check scanner files for',k,file=f)
     save(db)

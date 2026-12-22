@@ -113,7 +113,8 @@ except requests.RequestException as exc:
     profile={}
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
 workshop=signatures.workshop_input(os.getenv('WORKSHOP_INVENTORIES'))
-ids=sorted(set(steam)|set(profile)|set(workshop))
+cloud=signatures.workshop_input(os.getenv('CLOUD_INVENTORIES'))
+ids=sorted(set(steam)|set(profile)|set(workshop)|set(cloud))
 details=release_watch.details(ids)
 
 for item in details:
@@ -141,18 +142,8 @@ for item in details:
             m['date']=date
             m['version']='Workshop'
             m['reviewCompatibility']=True
-        uid=item['publishedfileid']
-        if not m.get('repo') and item.get('creator')==discovery.STEAM_OWNER:
-            prefix=f"w:{m['key']}:{item.get('hcontent_file')}:"
-            previous=next((x[len(prefix):] for x in scan_state['done'] if x.startswith(prefix)),None)
-            if previous and previous in indexed.get(m['key'],{}):
-                m['version']=previous
-            package=signatures.workshop_package(item,workshop.get(uid))
-            if package:
-                version,rows=package
-                token=f"w:{m['key']}:{item['hcontent_file']}:{version}"
-                scan_jobs.append(['workshop',m['key'],version,token,rows])
-                m['version']=version
+    uid=item['publishedfileid']
+    signatures.queue_workshop(m,item,workshop.get(uid),cloud.get(uid),indexed,scan_state,scan_jobs,time.time())
 try:
     for repo in discovery.github_candidates(data):
         r=discovery.github_get('https://api.github.com/repos/Kandro78/'+repo['name']+'/releases/latest')
@@ -194,7 +185,7 @@ for m in data:
 for m in data:
     if m['nexus'] and m.get('nexusStatus')=='published':
         events.append((m['date'],m['key'],m['version'],'Nexus'))
-signatures.queue.write_text(json.dumps({'jobs':scan_jobs,'since':scan_state['since']}),encoding='utf8')
+signatures.queue.write_text(json.dumps({'jobs':scan_jobs,'since':scan_state['since'],'cloud':scan_state.get('cloud',{})}),encoding='utf8')
 listings.save()
 stamp=int(time.time())
 today=datetime.fromtimestamp(stamp,timezone.utc).date().isoformat()

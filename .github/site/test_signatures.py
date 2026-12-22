@@ -97,6 +97,44 @@ class ReleaseScanner(unittest.TestCase):
         invalid=dict(record,files=[['../outside.dat',80,'a'*64]])
         self.assertIsNone(sig.workshop_package(item,invalid))
 
+    def test_clean_runner_download(self):
+        import steam_cloud as cloud,tempfile
+        from pathlib import Path
+        item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
+                  consumer_app_id=65,hcontent_file='44',time_updated=1800000000)
+        body=b'{"version_number":"v2.5.0"}'
+        item['file_size']=len(body)
+        self.assertTrue(cloud.wanted(item,self.state,100))
+        for change in (dict(visibility=3),dict(creator='other'),dict(banned=True),dict(consumer_app_id='x')):
+            self.assertFalse(cloud.wanted(dict(item,**change),self.state,100))
+        with tempfile.TemporaryDirectory(dir='.') as tmp:
+            root=Path(tmp).resolve()
+            folder=root/'content/65/12345'
+            folder.mkdir(parents=True)
+            (folder/'manifest.json').write_bytes(body)
+            (root/'appworkshop_65.acf').write_text('"WorkshopItemsInstalled" { "12345" { "manifest" "44" "size" "'+str(len(body))+'" "timeupdated" "1800000000" } }')
+            entry=cloud.inventory(root,item)
+            self.assertEqual(entry['version'],'2.5.0')
+            with self.assertRaises(ValueError):cloud.inventory(root,dict(item,hcontent_file='55'))
+            (folder/'manifest.json').write_bytes(body[:-1])
+            with self.assertRaises(ValueError):cloud.inventory(root,item)
+        row=sig.workshop_input(cloud.encode({'12345':entry}))['12345']
+        mod=dict(key='s65-ws12345',steamOK=True,version='Workshop')
+        jobs=[]
+        sig.queue_workshop(mod,item,None,row,self.db,self.state,jobs,100)
+        sig.process(self.db,self.state,jobs,lambda _,r:r)
+        self.assertEqual(mod['version'],'2.5.0')
+        self.assertFalse(cloud.wanted(item,self.state,200))
+        newer=dict(item,hcontent_file='77')
+        self.assertTrue(cloud.wanted(newer,self.state,200))
+        jobs=[]
+        sig.queue_workshop(mod,newer,None,dict(content='77',unavailable=True),self.db,self.state,jobs,200)
+        self.assertFalse(jobs)
+        self.assertFalse(cloud.wanted(newer,self.state,201))
+        self.assertTrue(cloud.wanted(newer,self.state,90000))
+        sig.queue_workshop(mod,newer,dict(entry,content='77'),None,self.db,self.state,jobs,300)
+        self.assertEqual(len(jobs),1)
+
     def test_workshop_discovery(self):
         item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
                   title='Fog Lights',consumer_app_id=65,time_updated=1700000000)
