@@ -247,7 +247,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1138",
     "steam": "",
     "repo": "",
-    "downloads": 367,
+    "downloads": 368,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -264,7 +264,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 9,
-    "uniqueDownloads": 311,
+    "uniqueDownloads": 312,
     "features": [
       "Fast travel",
       "Map markers",
@@ -669,7 +669,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2282,
+    "downloads": 2283,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -1137,7 +1137,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1597,
+    "subs": 1600,
     "endorsements": 23,
     "favorites": 120,
     "uniqueDownloads": 1399,
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10235,
+    "subs": 10234,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 700,
@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9819,
+    "subs": 9820,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515,
