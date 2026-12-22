@@ -1,4 +1,4 @@
-const cacheName='k78-20a110d30fe8b1',files=["index.html", "help.html", "hub.html", "library.html", "style.css", "extra.css", "catalog.js", "directory.js", "site.js", "extend.js", "extend.css", "page.js", "motion.js", "stats.js", "assets/emblem.png", "assets/Anton-Regular.ttf", "assets/Manrope-Medium.ttf", "assets/Manrope-ExtraBold.ttf", "assets/cthulhu.webp", "app.webmanifest"]
+const cacheName='k78-c4bb1d6979d707',files=["index.html", "help.html", "hub.html", "library.html", "style.css", "extra.css", "catalog.js", "directory.js", "site.js", "extend.js", "extend.css", "page.js", "motion.js", "stats.js", "assets/emblem.png", "assets/Anton-Regular.ttf", "assets/Manrope-Medium.ttf", "assets/Manrope-ExtraBold.ttf", "assets/cthulhu.webp", "app.webmanifest"]
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(files)).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('k78-')&&key!==cacheName)await caches.delete(key)
