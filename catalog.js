@@ -863,7 +863,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1689,
+    "downloads": 1690,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -885,7 +885,7 @@ const catalog = [
     "subs": 1266,
     "endorsements": 37,
     "favorites": 62,
-    "uniqueDownloads": 826,
+    "uniqueDownloads": 827,
     "features": [
       "Reputation",
       "Followers",
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10236,
+    "subs": 10237,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 701,
