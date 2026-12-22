@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 312,
+    "downloads": 311,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
@@ -32,7 +32,7 @@ const catalog = [
     "githubVersion": "1.9.1",
     "endorsements": 3,
     "reviewCompatibility": true,
-    "uniqueDownloads": 262
+    "uniqueDownloads": 264
   },
   {
     "key": "brotato-cheatmenu",
@@ -527,7 +527,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 1938,
+    "downloads": 1936,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -550,7 +550,7 @@ const catalog = [
     "subs": null,
     "endorsements": 36,
     "favorites": null,
-    "uniqueDownloads": 1591
+    "uniqueDownloads": 1588
   },
   {
     "key": "g1r-cheatmenu",
@@ -561,7 +561,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 1975,
+    "downloads": 1973,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -585,7 +585,7 @@ const catalog = [
     "subs": 3372,
     "endorsements": 21,
     "favorites": 120,
-    "uniqueDownloads": 1317
+    "uniqueDownloads": 1316
   },
   {
     "key": "g1r-difficultymenu",
@@ -629,7 +629,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1681,
+    "downloads": 1689,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -651,7 +651,7 @@ const catalog = [
     "subs": 1266,
     "endorsements": 37,
     "favorites": 62,
-    "uniqueDownloads": 827
+    "uniqueDownloads": 826
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -758,7 +758,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1229,
+    "downloads": 1230,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -960,7 +960,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8229,
+    "downloads": 8212,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -989,7 +989,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 699,
-    "uniqueDownloads": 5102
+    "uniqueDownloads": 5091
   },
   {
     "key": "kcd2-skiplogos",
@@ -1048,7 +1048,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 704,
+    "downloads": 707,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1073,7 +1073,7 @@ const catalog = [
     "subs": 1184,
     "endorsements": 11,
     "favorites": 152,
-    "uniqueDownloads": 489
+    "uniqueDownloads": 491
   },
   {
     "key": "magicraft-cheatmenu",
@@ -1084,7 +1084,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 492,
+    "downloads": 488,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1105,7 +1105,7 @@ const catalog = [
       "Works on the December 17 game update (1.2.74), which rebuilt the game's time scale code: game speed and pausing while the menu is open work again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 377
+    "uniqueDownloads": 372
   },
   {
     "key": "bannerlord-cheatmenu",
@@ -1404,7 +1404,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 526
+    "uniqueDownloads": 527
   },
   {
     "key": "settlers4-cheatmenu",
@@ -1550,7 +1550,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 202,
+    "downloads": 199,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "3265700",
@@ -1575,7 +1575,7 @@ const catalog = [
     ],
     "endorsements": 2,
     "reviewCompatibility": true,
-    "uniqueDownloads": 165
+    "uniqueDownloads": 164
   },
   {
     "key": "vampiresurvivors-cheatmenu",
@@ -1782,7 +1782,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/759",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856877668",
     "repo": "",
-    "downloads": 28,
+    "downloads": 29,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -1807,7 +1807,7 @@ const catalog = [
     "subs": 89,
     "endorsements": 1,
     "favorites": 13,
-    "uniqueDownloads": 26
+    "uniqueDownloads": 27
   },
   {
     "key": "lotf2023-cheatmenu",
