@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6274,
+    "downloads": 6275,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1187,
+    "subs": 1186,
     "endorsements": 11,
     "favorites": 152,
     "uniqueDownloads": 491,
