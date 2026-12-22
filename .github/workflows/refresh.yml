@@ -92,5 +92,5 @@ jobs:
       - name: Verify published bytes
         run: |
           mkdir _site
-          cp index.html catalog.js history.json series.js stats.html dashboard.js dashboard.css demo.html sitemap.xml _site/
+          cp index.html catalog.js history.json series.js analysis.js insights.js stats.html dashboard.js dashboard.css demo.html sitemap.xml _site/
           python3 .github/site/verify.py

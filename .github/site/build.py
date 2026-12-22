@@ -62,7 +62,7 @@ for g,items in games.items():
     m=items[0]
     page(slug(m),g+' mods','Browse '+', '.join(a['title'] for a in items)+' for '+g,m,banner(m,g,'Game library')+''.join(map(row,items)),str(len(items))+' mod'+('s' if len(items)>1 else ''))
 def dashboard(key):
-    return f'<link rel="stylesheet" href="dashboard.css"><div class="metrics" data-key="{key}"></div><script defer src="catalog.js"></script><script defer src="series.js"></script><script defer src="dashboard.js"></script>'
+    return f'<link rel="stylesheet" href="dashboard.css"><div class="metrics" data-key="{key}"></div><script defer src="catalog.js"></script><script defer src="series.js"></script><script defer src="analysis.js"></script><script defer src="dashboard.js"></script><script defer src="insights.js"></script>'
 page('stats','K78 statistics','Follow downloads, Workshop subscriptions and release activity across the K78 library.',hub,dashboard(''),'Downloads and release activity')
 for m in mods:
     key=m['key']

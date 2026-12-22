@@ -43,6 +43,27 @@ def record(mods,stamp,source,events=()):
     save(times,dict(sorted(exact.items())))
     save(path,sorted(known))
 
+def windows(rows,times):
+    # Keep launch measurements after hourly samples leave the browser series.
+    from bisect import bisect_right
+    raw=[(t,v) for day in rows for t,source,v in day if not source.startswith('local:')]
+    stamps=[t for t,_ in raw]
+    result={}
+    for label,t in times.items():
+        _,key,_,platform=label.split('|')
+        field={'Nexus':0,'GitHub':1,'Steam':2}[platform]
+        def counter(at):
+            idx=bisect_right(stamps,at)-1
+            if idx<0 or at>stamps[-1] or at-stamps[idx]>3600:return None
+            values=raw[idx][1].get(key)
+            return values[field] if values else None
+        base=counter(t)
+        if base is None:continue
+        for n in [-1,1,7,30]:
+            end=counter(t+n*86400)
+            if end is not None:result.setdefault(label,{})[n]=(end-base)*(-1 if n<0 else 1)
+    return result
+
 def export():
     rows=[]
     for path in sorted(ARCHIVE.glob('????-??-??.json')):
@@ -56,5 +77,6 @@ def export():
             result.append([t,source,{k:v for k,v in values.items() if prev.get(k)!=v}])
             prev=values
     payload={'samples':result,'times':read(ARCHIVE/'timestamps.json',{}),'events':read(ARCHIVE/'events.json',[])}
+    payload['windows']=windows(rows,payload['times'])
     Path('series.js').write_text('const readings = '+json.dumps(payload,separators=(',',':'))+';\n',encoding='utf8',newline='\n')
     print(len(result),'readings and',len(payload['events']),'release entries')

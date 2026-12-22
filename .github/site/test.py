@@ -49,6 +49,21 @@ with sync_playwright() as pw:
         for w in [1440,390]:load(name,w)
     for w in [1440,768,390,320]:load('stats.html',w)
     assert p.locator('.heat button').count()>0
+    assert p.locator('.pick').count()==3
+    assert p.locator('#year canvas').evaluate("el=>getComputedStyle(el).position==='static'")
+    p.locator('[data-metric="6"]').click()
+    assert 'unique' in p.locator('#measure').inner_text()
+    p.locator('.pick').first.select_option('skyrimse-cheatmenu')
+    for mode in ('2','4','5','0'):
+        p.locator('#measure2').select_option(mode)
+        assert p.locator('#legend').inner_text()
+    p.locator('#period2').select_option('0')
+    p.locator('#overlay input').press('Home')
+    assert 'UTC' in p.locator('#legend').inner_text()
+    assert p.locator('.hours button,.hours i').count()==168
+    p.locator('#replay').click()
+    assert p.locator('#recapText').inner_text()
+    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
     p.locator('.heat button').last.click()
     assert p.locator('.daylist a').count()>0
     p.locator('[data-metric="3"]').click()

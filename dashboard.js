@@ -7,8 +7,8 @@ const sign=n=>(n>0?'+':'')+fmt(n)
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const iso=t=>new Date(t*1000).toISOString(),date=t=>iso(t).slice(0,10)
 const stamp=t=>iso(t).slice(0,16).replace('T',' ')+' UTC'
-const names=['Downloads','Nexus downloads','GitHub downloads','Steam subscriptions','Nexus endorsements','Steam favorites']
-const colors=['#ff5364','#ffa350','#b6a2ff','#64cafa','#edd46b','#55d7ae']
+const names=['Downloads','Nexus downloads','GitHub downloads','Steam subscriptions','Nexus endorsements','Steam favorites','Nexus unique downloads']
+const colors=['#ff5364','#ffa350','#b6a2ff','#64cafa','#edd46b','#55d7ae','#f3abdc']
 const sum=a=>a.some(Number.isFinite)?a.reduce((s,n)=>s+(n??0),0):null
 const value=(v,i)=>!v?null:i?v[i-1]:sum(v.slice(0,2))
 let state={}
@@ -34,7 +34,7 @@ root.innerHTML=(key?'<h2>History</h2><a href="stats.html">All K78 stats ↗</a>'
 `<div class="counters"></div><div class="graph">
 <div class="lineup"><strong id="measure"></strong><div class="periods">${periods.map((v,i)=>`<button data-period="${i}">${v}</button>`).join('')}</div></div>
 <div class="scope"></div><div class="curve"></div><p class="cursor" aria-live="polite"></p>
-</div>`+(key?'':`<p>Downloads include updates and repeat installs. Steam subscriptions are counted separately. Select a counter to change the chart.</p>
+</div>`+(key?'':`<p>Downloads include updates and repeat installs. Unique downloads are summed across Nexus listings, so one person can count on multiple mods. Steam subscriptions are counted separately. Select a counter to change the chart.</p>
 <div class="duo"><div><h2>Trending</h2><div class="lineup"><select aria-label="Trending metric" id="trendType">${options(['Downloads','Subscriptions'])}</select><select id="trendPeriod" aria-label="Trending period">${options(periods.slice(0,3))}</select></div><div class="trends"></div></div>
 <div><h2>Leaderboards</h2><div class="lineup"><select aria-label="Leaderboard group" id="group">${options(['Mods','Games'])}</select><select aria-label="Leaderboard metric" id="rankType">${options(names)}</select></div><div class="leaders"></div></div></div>
 <div class="duo"><div><h2>Next milestones</h2><div class="goals"></div></div><div><h2>Records</h2><div class="records"></div></div></div>`)+
