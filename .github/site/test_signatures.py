@@ -82,14 +82,20 @@ class ReleaseScanner(unittest.TestCase):
         with self.assertRaises(ValueError):sig.download_zip(None,dict(size=50,repo='test',url='https://example.com/abc.zip'))
 
     def test_workshop_integrity(self):
-        item=dict(publishedfileid='3832015651',hcontent_file='44',time_updated=100,file_size='80')
-        record=dict(content='44',updated=100,version='1.3.0',files=[['kandro78-cheatmenu.zip',80,'a'*64]])
+        item=dict(publishedfileid='3832015651',hcontent_file='44',time_updated=100,file_size='80',
+                  creator=discovery.STEAM_OWNER,result=1,visibility=0,consumer_app_id=65)
+        record=dict(app='65',content='44',updated=100,version='1.3.0',files=[['kandro78-cheatmenu.zip',80,'a'*64]])
         v,rows=sig.workshop_package(item,record)
         sig.add(self.db,'brotato-cheatmenu',v,rows)
         self.assertEqual(sig.inventory_coverage(self.db),(1,1))
         self.assertIsNone(sig.workshop_package(item,dict(record,content='43')))
         self.assertIsNone(sig.workshop_package(dict(item,file_size=81),record))
         self.assertIsNone(sig.workshop_package(item,dict(record,updated=99)))
+        self.assertIsNone(sig.workshop_package(item,dict(record,app='66')))
+        for change in (dict(visibility=2),dict(banned=True),dict(creator='other'),dict(result=9)):
+            self.assertIsNone(sig.workshop_package(dict(item,**change),record))
+        invalid=dict(record,files=[['../outside.dat',80,'a'*64]])
+        self.assertIsNone(sig.workshop_package(item,invalid))
 
     def test_workshop_discovery(self):
         item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
@@ -97,5 +103,18 @@ class ReleaseScanner(unittest.TestCase):
         discovery.add_steam(self.data,item,'Test Game')
         self.assertEqual(self.data[1]['steam'],discovery.STEAM_URL+'12345')
         self.assertEqual(self.data[1]['version'],'Workshop')
+        import json,zlib,base64
+        item.update(hcontent_file='501',time_updated=1234567890,file_size=150)
+        record=dict(app='65',content='501',updated=1234567890,version='Workshop 1234567890',
+                    files=[['custom/foo.weird',90,'a'*64],['custom/addon.weird',60,'b'*64]])
+        packed=base64.b64encode(zlib.compress(json.dumps({'12345':record}).encode())).decode()
+        version,rows=sig.workshop_package(item,sig.workshop_input('z:'+packed)['12345'])
+        key=self.data[1]['key']
+        jobs=[['workshop',key,version,'w:12345:501',rows]]
+        sig.process(self.db,self.state,jobs,lambda platform,r:r)
+        self.assertEqual(self.db[key][version][0][0],'foo.weird')
+        self.assertEqual(sig.inventory_coverage(self.db),(1,0))
+        sig.process(self.db,self.state,jobs,lambda *a:self.fail('duplicate'))
+        self.assertFalse(self.state['retry'])
 
 if __name__=='__main__':unittest.main()

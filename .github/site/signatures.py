@@ -94,6 +94,13 @@ def attach(marker,rows):
 def add(db,key,version,rows):
     rows=package_files(rows)
     batch=entries(key,rows) or automatic(key,rows)
+    if not batch and re.search(r'-ws\d+$',key):
+        # A game-specific extension may have no scoring rule yet.
+        candidates=[(size,PurePosixPath(path).name,h) for path,size,h in rows
+                    if 0<size<=134217728 and not ancillary(PurePosixPath(path))]
+        if candidates:
+            size,name,h=max(candidates)
+            batch=[[name,size,h]]
     if not batch:return False
     slot=db.setdefault(key,{}).setdefault(version,[])
     for item in batch:
@@ -104,14 +111,30 @@ def add(db,key,version,rows):
         if not attach(marker,rows):raise ValueError('missing inventory anchor')
     return True
 
+def workshop_input(value):
+    import base64
+    if not value:return {}
+    if value.startswith('z:'):
+        decoder=zlib.decompressobj()
+        value=decoder.decompress(base64.b64decode(value[2:],validate=True),4000001)
+        if not decoder.eof or decoder.unused_data or len(value)>4000000:raise ValueError('inventory limit')
+    records=json.loads(value)
+    if not isinstance(records,dict) or any(not re.fullmatch(r'\d{1,20}',u) for u in records):
+        raise ValueError('Workshop IDs')
+    return records
+
 def workshop_package(item,record):
-    uid=item['publishedfileid']
-    expected={'3832015651':{'kandro78-cheatmenu.zip'},'3824913360':{'mod.manifest','mod.cfg'}}
-    if uid not in expected or not record:return None
-    if str(item.get('hcontent_file'))!=record['content'] or item.get('time_updated')!=record['updated']:return None
-    rows=package_files(record['files'])
-    if {r[0] for r in rows}!=expected[uid] or sum(r[1] for r in rows)!=int(item['file_size']):return None
-    if not version_ok(record['version']):return None
+    from discovery import STEAM_OWNER
+    if not isinstance(record,dict) or item.get('creator')!=STEAM_OWNER or item.get('result')!=1:return None
+    if not str(item.get('hcontent_file','')).isdigit() or int(item['hcontent_file'])<=0:return None
+    if item.get('visibility')!=0 or item.get('banned'):return None
+    if str(item.get('consumer_app_id'))!=record.get('app'):return None
+    if str(item.get('hcontent_file'))!=record.get('content') or item.get('time_updated')!=record.get('updated'):return None
+    try:
+        rows=package_files(record['files'])
+        if len(rows)!=len(record['files']) or sum(r[1] for r in rows)!=int(item['file_size']):return None
+        if not version_ok(record['version']):return None
+    except (ValueError,TypeError,KeyError,AttributeError):return None
     return record['version'],rows
 
 def inventory_coverage(db):
@@ -179,7 +202,7 @@ def score(path):
     if any(p in ('..','__macosx','redist','runtimes','localization','translations','licenses','dependencies','node_modules') for p in path.parts):return 0
     if re.search(r'^(?:system\.|microsoft\.|mono\.|unity|0harmony|bepinex|winhttp\.|dinput8\.|version\.dll|dxgi\.|newtonsoft|steam_api|vcruntime|msvcp|mscorlib|gameassembly|ue4ss\.|installer|unins|setup\.|crashreport|injector|python\d|libcrypto|libssl|ffmpeg|icudtl|discord|clrjit|hostfxr|coreclr|hostpolicy|netstandard|libgcc|modloader|modorganizer|modmanager|skse64_|addresslibrary)',name):return 0
     if name in ('gothicmod.json','mod.manifest','manifest.json','submodule.xml','mod.info','metadata.xml','descriptor.mod','mod.json','modinfo.json','manifest.xml','module.xml','info.json','manifest.toml'):return 110
-    if path.suffix in ('.esp','.esm','.esl','.asi','.pak','.pack','.archive','.mod','.modinfo','.pck','.dll','.exe','.jar','.reds','.ws','.asi','.daimod','.erf','.s4mod','.bsa','.ba2','.ucas','.utoc','.bundle','.gamedatabundle'):return 95
+    if path.suffix in ('.zip','.civ5mod','.esp','.esm','.esl','.asi','.pak','.pack','.archive','.mod','.modinfo','.pck','.dll','.exe','.jar','.reds','.ws','.asi','.daimod','.erf','.s4mod','.bsa','.ba2','.ucas','.utoc','.bundle','.gamedatabundle'):return 95
     if path.suffix in ('.lua','.as','.pex','.gd','.ncs','.gda','.js','.py','.cs','.xml','.json','.toml','.cfg','.ini','.txt','.bin','.dat','.bytes','.tsv','.csv','.patch','.res','.uplugin','.plugin','.swf','.ini','.asset','.assets','.dds','.mesh'):
         if re.search(r'readme|credits|config|license|changelog|example|sample|settings|default|^data\.|^lang|uninstall|^install|version\.txt|notice|^log\.|^options',name):return 0
         return 80 if name in ('main.lua','init.lua','main.gd','main.js') else 55

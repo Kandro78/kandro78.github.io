@@ -112,13 +112,16 @@ except requests.RequestException as exc:
     print('Workshop discovery deferred:',type(exc).__name__)
     profile={}
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
-ids=sorted(set(steam)|set(profile))
+workshop=signatures.workshop_input(os.getenv('WORKSHOP_INVENTORIES'))
+ids=sorted(set(steam)|set(profile)|set(workshop))
 details=release_watch.details(ids)
-workshop=json.loads(os.getenv('WORKSHOP_INVENTORIES') or '{}')
 
 for item in details:
     uid=item['publishedfileid']
-    if uid not in steam:discovery.add_steam(data,item,profile.get(uid),root/'assets')
+    if uid not in steam:
+        game=discovery.game_match(data,'',app=str(item.get('consumer_app_id','')))
+        name=profile.get(uid) or (game and game['game'])
+        discovery.add_steam(data,item,name,root/'assets')
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
 for item in details:
     if item['publishedfileid'] not in steam:continue
@@ -140,6 +143,10 @@ for item in details:
             m['reviewCompatibility']=True
         uid=item['publishedfileid']
         if not m.get('repo') and item.get('creator')==discovery.STEAM_OWNER:
+            prefix=f"w:{m['key']}:{item.get('hcontent_file')}:"
+            previous=next((x[len(prefix):] for x in scan_state['done'] if x.startswith(prefix)),None)
+            if previous and previous in indexed.get(m['key'],{}):
+                m['version']=previous
             package=signatures.workshop_package(item,workshop.get(uid))
             if package:
                 version,rows=package
