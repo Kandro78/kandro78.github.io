@@ -527,7 +527,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 1936,
+    "downloads": 1937,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -648,7 +648,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1266,
+    "subs": 1265,
     "endorsements": 37,
     "favorites": 62,
     "uniqueDownloads": 826
@@ -853,7 +853,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1596,
+    "subs": 1597,
     "endorsements": 23,
     "favorites": 120,
     "uniqueDownloads": 1399
@@ -1070,7 +1070,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1184,
+    "subs": 1185,
     "endorsements": 11,
     "favorites": 152,
     "uniqueDownloads": 491
@@ -1469,7 +1469,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1685,
+    "subs": 1686,
     "endorsements": 18,
     "favorites": 117,
     "uniqueDownloads": 1831
@@ -1745,13 +1745,13 @@ const catalog = [
     "key": "da2-cheatmenu",
     "game": "Dragon Age II",
     "title": "Cheat Menu",
-    "version": "0.1.0",
-    "date": "2026-12-15",
+    "version": "0.2.0",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
     "downloads": 147,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
@@ -1759,19 +1759,22 @@ const catalog = [
       "gallery-605590393517-59495",
       "gallery-605590393517-59496"
     ],
-    "note": "Right-click the ZIP, open Properties and tick Unblock if shown. Extract into the Dragon Age II game folder so you have bin_ship\\dinput8.dll and packages\\core\\override\\DA2 Cheat Menu. Load a save and press F8.",
+    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over 0.1.0 if installed. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-15T16:11:09Z",
+      "2026-12-22T07:40:09Z",
       9,
-      1,
+      2,
       0
     ],
     "changes": [
-      "First release: Player, Combat, Balance, Party, Abilities and Items tabs, a search over all tabs, 7 languages."
+      "- New row \"Open Cheat Menu\" in the game's own settings, Options > Key Bindings, below \"Hide main interface\". Primary and secondary key, side mouse buttons and Ctrl combinations work, and a new key works at once.",
+      "- A key set with Key= in DA2CheatMenu.user.ini is taken over into that row.",
+      "- Works together with DA2Lib."
     ],
     "endorsements": 5,
-    "uniqueDownloads": 131
+    "uniqueDownloads": 131,
+    "reviewCompatibility": true
   },
   {
     "key": "g1r-firstperson",
