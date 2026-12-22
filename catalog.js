@@ -9,7 +9,7 @@ const catalog = [
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 312,
-    "scan": "unverified",
+    "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
     "shots": [
@@ -22,16 +22,17 @@ const catalog = [
       "2026-12-22T07:15:10Z",
       3,
       5,
-      3
+      4
     ],
     "changes": [
       "Fixes for Vampire Survivors, Vampire Crawlers, Skyrim and Kingdom Come: Deliverance, plus new options for three games.\n\n**Vampire Survivors** (Cheat Menu 1.11.0)\n- Fixed: the Profile cheats (gold, unlocks, relics, bestiary) said \"Your save isn't loaded yet\" in the main menu\n- New Characters group: change a character's starting weapon, adept weapons, starting arcanas, Survarots, base stats and level-up bonus. Edits last until you close the game\n- Weapon and passive slots in steps of 1, 10 and 100, skip 1, 5 or 10 minutes, +100,000 gold for the run\n- Complete every adventure\n\n**Vampire Crawlers** (Cheat Menu 1.2.1)\n- Win every fight now works on every floor, including dungeons that switch the bomb off\n- The overkill coin multiplier no longer counts twice\n- Unlock everything tells you when a step failed\n\n**Mount & Blade II: Bannerlord** (Cheat Menu 2.1.0)\n- Boost Target: give skill XP, skills, levels and points to one companion or adult family member, or to all of them\n\n**Dragon Age: Origins** (Cheat Menu 1.0.17)\n- Unlimited ammunition without unlimited potions\n\n**Skyrim Special Edition**\n- The Black Book rewards of Epistolary Acumen and The Sallow Regent now work\n\n**Kingdom Come: Deliverance**\n- Cure everything also ends the invincibility from the Test Potion\n\n**Other changes**\n- Kenshi's Balance and saved spots texts are translated into all 11 languages\n- The hub and both injectors now show their name, version and publisher in the Windows file details\n\nSHA-256: 62bf2c579bc1fa64f25674c86250ba5c6c0f5f6857083608f3a58e1c8c18676a"
     ],
     "githubOK": true,
-    "githubDownloads": 374,
+    "githubDownloads": 375,
     "githubVersion": "1.9.1",
     "endorsements": 3,
-    "reviewCompatibility": true
+    "reviewCompatibility": true,
+    "uniqueDownloads": 262
   },
   {
     "key": "brotato-cheatmenu",
@@ -56,7 +57,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2811,
+    "subs": 2813,
     "favorites": 128
   },
   {
@@ -68,7 +69,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 2943,
+    "downloads": 2944,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -88,7 +89,8 @@ const catalog = [
     "changes": [
       "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
     ],
-    "endorsements": 27
+    "endorsements": 27,
+    "uniqueDownloads": 2224
   },
   {
     "key": "dao-cheatmenu",
@@ -99,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1982,
+    "downloads": 1977,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -122,7 +124,8 @@ const catalog = [
       "New texts in all 9 languages (AI translations; corrections welcome)."
     ],
     "endorsements": 30,
-    "reviewCompatibility": true
+    "reviewCompatibility": true,
+    "uniqueDownloads": 1038
   },
   {
     "key": "enderal-cheatmenu",
@@ -133,7 +136,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
     "steam": "",
     "repo": "",
-    "downloads": 393,
+    "downloads": 396,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "976620",
@@ -153,7 +156,8 @@ const catalog = [
     "changes": [
       "The title above the item lists in the F8 menu no longer runs into the scroll-up arrow (all languages). The scroll arrows now sit at the right end of the list, and long titles shrink to fit."
     ],
-    "endorsements": 7
+    "endorsements": 7,
+    "uniqueDownloads": 303
   },
   {
     "key": "enderal-fasttravel",
@@ -164,7 +168,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1138",
     "steam": "",
     "repo": "",
-    "downloads": 366,
+    "downloads": 367,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -180,7 +184,8 @@ const catalog = [
       0
     ],
     "changes": [],
-    "endorsements": 9
+    "endorsements": 9,
+    "uniqueDownloads": 311
   },
   {
     "key": "enderal-lootgoblin",
@@ -191,7 +196,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1135",
     "steam": "",
     "repo": "",
-    "downloads": 100,
+    "downloads": 101,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -212,7 +217,8 @@ const catalog = [
       "New \"Gems\" switch for diamonds, rubies and other gemstones (they used to be under Other).",
       "New \"Jewelry\" switch for rings, necklaces and circlets (they used to be under Equipment)."
     ],
-    "endorsements": 2
+    "endorsements": 2,
+    "uniqueDownloads": 68
   },
   {
     "key": "enderal-passiveregen",
@@ -239,7 +245,8 @@ const catalog = [
       0
     ],
     "changes": [],
-    "endorsements": 8
+    "endorsements": 8,
+    "uniqueDownloads": 249
   },
   {
     "key": "enderal-plantvacuum",
@@ -250,7 +257,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1133",
     "steam": "",
     "repo": "",
-    "downloads": 135,
+    "downloads": 136,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -270,7 +277,8 @@ const catalog = [
     "changes": [
       "Coin purses have their own switch: Mod Configuration > Plant Vacuum > Coin purses (or IncludeCoinPurses in PlantVacuum.ini). Turning it off keeps purses out while herbs are still picked. Chests and other containers are never opened."
     ],
-    "endorsements": 5
+    "endorsements": 5,
+    "uniqueDownloads": 93
   },
   {
     "key": "enderal-sprintjump",
@@ -281,7 +289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1514,
+    "downloads": 1518,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -300,7 +308,8 @@ const catalog = [
       "Changes you make in the settings page are now saved in a separate file, Data\\SKSE\\Plugins\\SprintJump_User.ini, so updating the mod no longer resets them.",
       "Removed leftover debug logging."
     ],
-    "endorsements": 12
+    "endorsements": 12,
+    "uniqueDownloads": 1275
   },
   {
     "key": "enderal-weightless",
@@ -332,7 +341,8 @@ const catalog = [
       "Changes take effect immediately, cover items from other mods too and edit no records.",
       "The 1.0.0 plugin files remain available as classic optional files for setups without SKSE."
     ],
-    "endorsements": 8
+    "endorsements": 8,
+    "uniqueDownloads": 238
   },
   {
     "key": "eu4-achievement-enabler",
@@ -343,7 +353,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 204,
+    "downloads": 205,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -364,7 +374,8 @@ const catalog = [
       "The checksum patch no longer makes memory writable and executable at the same time.",
       "version.dll now carries version information."
     ],
-    "endorsements": 1
+    "endorsements": 1,
+    "uniqueDownloads": 179
   },
   {
     "key": "eu4-cheatmenu",
@@ -375,7 +386,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
     "repo": "",
-    "downloads": 179,
+    "downloads": 181,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "236850",
@@ -402,7 +413,8 @@ const catalog = [
     "steamOK": true,
     "subs": 282,
     "endorsements": 1,
-    "favorites": 10
+    "favorites": 10,
+    "uniqueDownloads": 152
   },
   {
     "key": "fo3-cheatmenu",
@@ -413,7 +425,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 960,
+    "downloads": 963,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -439,7 +451,8 @@ const catalog = [
       "Long item names are cut with \"...\" (full name in the info), duplicate names are numbered, and texts sit in the middle of their boxes.",
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
-    "endorsements": 19
+    "endorsements": 19,
+    "uniqueDownloads": 722
   },
   {
     "key": "fo4-cheatmenu",
@@ -450,7 +463,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3407,
+    "downloads": 3412,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -470,7 +483,8 @@ const catalog = [
     "changes": [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
-    "endorsements": 68
+    "endorsements": 68,
+    "uniqueDownloads": 1792
   },
   {
     "key": "fnv-cheatmenu",
@@ -481,7 +495,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2272,
+    "downloads": 2282,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -501,7 +515,8 @@ const catalog = [
     "changes": [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
-    "endorsements": 37
+    "endorsements": 37,
+    "uniqueDownloads": 1353
   },
   {
     "key": "g1r-achievementswithmods",
@@ -512,7 +527,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 1937,
+    "downloads": 1938,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -534,7 +549,8 @@ const catalog = [
     "steamOK": false,
     "subs": null,
     "endorsements": 36,
-    "favorites": null
+    "favorites": null,
+    "uniqueDownloads": 1591
   },
   {
     "key": "g1r-cheatmenu",
@@ -545,7 +561,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 1974,
+    "downloads": 1975,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -566,9 +582,10 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3371,
+    "subs": 3372,
     "endorsements": 21,
-    "favorites": 120
+    "favorites": 120,
+    "uniqueDownloads": 1317
   },
   {
     "key": "g1r-difficultymenu",
@@ -600,7 +617,8 @@ const catalog = [
     "steamOK": true,
     "subs": 152,
     "endorsements": 1,
-    "favorites": 6
+    "favorites": 6,
+    "uniqueDownloads": 115
   },
   {
     "key": "g1r-unofficialpatch",
@@ -611,7 +629,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1680,
+    "downloads": 1681,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -632,7 +650,8 @@ const catalog = [
     "steamOK": true,
     "subs": 1266,
     "endorsements": 37,
-    "favorites": 62
+    "favorites": 62,
+    "uniqueDownloads": 827
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -660,7 +679,8 @@ const catalog = [
     "steamOK": true,
     "subs": 236,
     "endorsements": null,
-    "favorites": 19
+    "favorites": 19,
+    "uniqueDownloads": null
   },
   {
     "key": "gk2-cheatmenu",
@@ -694,7 +714,8 @@ const catalog = [
     "steamOK": true,
     "subs": 717,
     "endorsements": 14,
-    "favorites": 39
+    "favorites": 39,
+    "uniqueDownloads": 1030
   },
   {
     "key": "hades-cheatmenu",
@@ -705,7 +726,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1802,
+    "downloads": 1805,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -725,7 +746,8 @@ const catalog = [
     "changes": [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
-    "endorsements": 8
+    "endorsements": 8,
+    "uniqueDownloads": 1529
   },
   {
     "key": "hades2-cheatmenu",
@@ -736,7 +758,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1228,
+    "downloads": 1229,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -757,7 +779,8 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, endless Magick, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default.",
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
-    "endorsements": 15
+    "endorsements": 15,
+    "uniqueDownloads": 1049
   },
   {
     "key": "standsurvivors-cheatmenu",
@@ -786,7 +809,8 @@ const catalog = [
     "changes": [
       "New switch \"Keep cheats on after a restart\" at the bottom of the menu: god mode, one-hit kills, damage, game speed and pickup range are set again at the next start. Off by default."
     ],
-    "endorsements": 0
+    "endorsements": 0,
+    "uniqueDownloads": 28
   },
   {
     "key": "kenshi-2270",
@@ -797,7 +821,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 1962,
+    "downloads": 1966,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -829,9 +853,10 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1595,
+    "subs": 1596,
     "endorsements": 23,
-    "favorites": 120
+    "favorites": 120,
+    "uniqueDownloads": 1399
   },
   {
     "key": "kcd1-cheatmenu",
@@ -842,7 +867,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6275,
+    "downloads": 6273,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
@@ -863,7 +888,8 @@ const catalog = [
       "Cure Everything on the Henry tab now removes the lasting effect of Test Potion: Invincible. Load the affected save, press F8 and click Cure Everything once."
     ],
     "reviewCompatibility": true,
-    "endorsements": 77
+    "endorsements": 77,
+    "uniqueDownloads": 4206
   },
   {
     "key": "kcd1-skiplogos",
@@ -874,7 +900,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 415,
+    "downloads": 417,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -890,7 +916,8 @@ const catalog = [
       0
     ],
     "changes": [],
-    "endorsements": 12
+    "endorsements": 12,
+    "uniqueDownloads": 379
   },
   {
     "key": "kcd1-thirdperson",
@@ -901,7 +928,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 411,
+    "downloads": 406,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -921,7 +948,8 @@ const catalog = [
     "changes": [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
-    "endorsements": 11
+    "endorsements": 11,
+    "uniqueDownloads": 335
   },
   {
     "key": "kcd2-cheatmenu",
@@ -957,10 +985,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10225,
+    "subs": 10228,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 698
+    "favorites": 699,
+    "uniqueDownloads": 5102
   },
   {
     "key": "kcd2-skiplogos",
@@ -1007,7 +1036,8 @@ const catalog = [
       0
     ],
     "changes": [],
-    "endorsements": 3
+    "endorsements": 3,
+    "uniqueDownloads": 105
   },
   {
     "key": "kcd2-thirdperson",
@@ -1040,9 +1070,10 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1183,
+    "subs": 1184,
     "endorsements": 11,
-    "favorites": 152
+    "favorites": 152,
+    "uniqueDownloads": 489
   },
   {
     "key": "magicraft-cheatmenu",
@@ -1053,7 +1084,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 491,
+    "downloads": 492,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1073,7 +1104,8 @@ const catalog = [
     "changes": [
       "Works on the December 17 game update (1.2.74), which rebuilt the game's time scale code: game speed and pausing while the menu is open work again."
     ],
-    "endorsements": 4
+    "endorsements": 4,
+    "uniqueDownloads": 377
   },
   {
     "key": "bannerlord-cheatmenu",
@@ -1084,7 +1116,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10167,
+    "downloads": 10157,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1106,9 +1138,10 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9815,
+    "subs": 9816,
     "endorsements": 88,
-    "favorites": 561
+    "favorites": 561,
+    "uniqueDownloads": 5515
   },
   {
     "key": "poe1-treeoverlay",
@@ -1144,7 +1177,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2720,
+    "downloads": 2722,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1166,9 +1199,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 966,
+    "subs": 967,
     "endorsements": 17,
-    "favorites": 36
+    "favorites": 36,
+    "uniqueDownloads": 2283
   },
   {
     "key": "civ5-cheatmenu",
@@ -1199,7 +1233,8 @@ const catalog = [
     "changes": [
       "First release."
     ],
-    "endorsements": 1
+    "endorsements": 1,
+    "uniqueDownloads": 86
   },
   {
     "key": "skyrimse-cheatmenu",
@@ -1210,7 +1245,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9249,
+    "downloads": 9256,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1233,7 +1268,8 @@ const catalog = [
       "Fixed a perk being lost after you turned it off and on again on the Perks page without closing the menu."
     ],
     "endorsements": 134,
-    "reviewCompatibility": true
+    "reviewCompatibility": true,
+    "uniqueDownloads": 3430
   },
   {
     "key": "skyrimse-sprintjump",
@@ -1244,7 +1280,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 634,
+    "downloads": 632,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1263,7 +1299,8 @@ const catalog = [
       "Changes you make in the settings page are now saved in a separate file, Data\\SKSE\\Plugins\\SprintJump_User.ini, so updating the mod no longer resets them.",
       "Removed leftover debug logging."
     ],
-    "endorsements": 11
+    "endorsements": 11,
+    "uniqueDownloads": 554
   },
   {
     "key": "sts2-cheatmenu",
@@ -1298,7 +1335,8 @@ const catalog = [
     "steamOK": true,
     "subs": 452,
     "endorsements": 9,
-    "favorites": 60
+    "favorites": 60,
+    "uniqueDownloads": 1099
   },
   {
     "key": "isaac-cheatmenu",
@@ -1309,7 +1347,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2437,
+    "downloads": 2430,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1330,9 +1368,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2259,
+    "subs": 2258,
     "endorsements": 11,
-    "favorites": 90
+    "favorites": 90,
+    "uniqueDownloads": 2110
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1364,7 +1403,8 @@ const catalog = [
       "Fixed: No fall damage did nothing. It changed an old Oblivion setting that the remaster no longer uses for fall damage; it now changes the remaster's own setting.",
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
-    "endorsements": 16
+    "endorsements": 16,
+    "uniqueDownloads": 526
   },
   {
     "key": "settlers4-cheatmenu",
@@ -1396,7 +1436,8 @@ const catalog = [
       "New switch \"Keep cheats on after a restart\" (Settlers tab): god mode, \"Carriers never strike\" and the selection limit are set again at the next start. Off by default. The other switches start over with every map.",
       "Fixed: at some menu sizes the text was slightly too big for its space."
     ],
-    "endorsements": 0
+    "endorsements": 0,
+    "uniqueDownloads": 38
   },
   {
     "key": "witcher3-15815",
@@ -1407,7 +1448,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2825,
+    "downloads": 2828,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1428,9 +1469,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1684,
+    "subs": 1685,
     "endorsements": 18,
-    "favorites": 117
+    "favorites": 117,
+    "uniqueDownloads": 1831
   },
   {
     "key": "tww3-cheatmenu",
@@ -1441,7 +1483,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 782,
+    "downloads": 779,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -1462,9 +1504,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3049,
+    "subs": 3050,
     "endorsements": 10,
-    "favorites": 118
+    "favorites": 118,
+    "uniqueDownloads": 536
   },
   {
     "key": "underrail-cheatmenu",
@@ -1475,7 +1518,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 913,
+    "downloads": 919,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -1495,7 +1538,8 @@ const catalog = [
     "changes": [
       "Item spawner: the Ability Boosters from the Boost Lab (Noxious hideout) are in the Consumables list, one per attribute. Each raises its attribute by 1 like the lab's, without a side effect."
     ],
-    "endorsements": 27
+    "endorsements": 27,
+    "uniqueDownloads": 401
   },
   {
     "key": "vampirecrawlers-cheatmenu",
@@ -1506,7 +1550,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 201,
+    "downloads": 202,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "3265700",
@@ -1530,7 +1574,8 @@ const catalog = [
       "\"Unlock everything\" now says so if one of its steps failed."
     ],
     "endorsements": 2,
-    "reviewCompatibility": true
+    "reviewCompatibility": true,
+    "uniqueDownloads": 165
   },
   {
     "key": "vampiresurvivors-cheatmenu",
@@ -1541,7 +1586,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1830,
+    "downloads": 1837,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -1562,7 +1607,8 @@ const catalog = [
       "Player tab: weapon and passive slots can now be added +1, +10 or +100 at a time.",
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
-    "endorsements": 12
+    "endorsements": 12,
+    "uniqueDownloads": 1305
   },
   {
     "key": "taintedgrail-cheatmenu",
@@ -1573,7 +1619,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 816,
+    "downloads": 831,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -1593,7 +1639,8 @@ const catalog = [
     "changes": [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
-    "endorsements": 9
+    "endorsements": 9,
+    "uniqueDownloads": 516
   },
   {
     "key": "ds3-cheatmenu",
@@ -1604,7 +1651,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1462,
+    "downloads": 1474,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -1625,7 +1672,8 @@ const catalog = [
       "DS3 starts offline automatically while the menu is installed. Log In is hidden on the title screen. Steam can stay online and your saved Launch Setting stays as it was.",
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
-    "endorsements": 12
+    "endorsements": 12,
+    "uniqueDownloads": 1126
   },
   {
     "key": "ds2-cheatmenu",
@@ -1636,7 +1684,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 459,
+    "downloads": 456,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -1657,7 +1705,8 @@ const catalog = [
       "DS2 now always starts offline with the menu installed. Steam can stay online.",
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
-    "endorsements": 3
+    "endorsements": 3,
+    "uniqueDownloads": 401
   },
   {
     "key": "da2-communitypatch",
@@ -1668,7 +1717,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 343,
+    "downloads": 342,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -1689,7 +1738,8 @@ const catalog = [
       "Both were checked in-game against the unpatched game by script checks.",
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
-    "endorsements": 8
+    "endorsements": 8,
+    "uniqueDownloads": 257
   },
   {
     "key": "da2-cheatmenu",
@@ -1700,7 +1750,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 148,
+    "downloads": 147,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -1720,7 +1770,8 @@ const catalog = [
     "changes": [
       "First release: Player, Combat, Balance, Party, Abilities and Items tabs, a search over all tabs, 7 languages."
     ],
-    "endorsements": 5
+    "endorsements": 5,
+    "uniqueDownloads": 131
   },
   {
     "key": "g1r-firstperson",
@@ -1755,7 +1806,8 @@ const catalog = [
     "steamOK": true,
     "subs": 89,
     "endorsements": 1,
-    "favorites": 13
+    "favorites": 13,
+    "uniqueDownloads": 26
   },
   {
     "key": "lotf2023-cheatmenu",
@@ -1766,7 +1818,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 137,
+    "downloads": 139,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -1787,7 +1839,8 @@ const catalog = [
       "- The menu can now be driven by the K78 Cheat Hub, my free desktop app: switches, multipliers, stats, vigor and items from a separate window with hotkeys. Keep this mod enabled; the hub talks to it.",
       "- The in-game menu itself is unchanged."
     ],
-    "endorsements": 2
+    "endorsements": 2,
+    "uniqueDownloads": 121
   },
   {
     "key": "da2-restored",
@@ -1798,7 +1851,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 38,
+    "downloads": 41,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -1817,7 +1870,8 @@ const catalog = [
       "Restored two exchanges with the walking elves in the Act 1 Alienage. The replies depend on whether Merrill and Fenris are in your party.",
       "Restored the ambush leader's order to attack in Inside Job."
     ],
-    "endorsements": 0
+    "endorsements": 0,
+    "uniqueDownloads": 39
   }
 ];
 const checked = "2026-12-22";
