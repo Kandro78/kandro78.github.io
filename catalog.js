@@ -1314,10 +1314,10 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10238,
+    "subs": 10239,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 701,
+    "favorites": 702,
     "uniqueDownloads": 5095,
     "features": [
       "God mode",
