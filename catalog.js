@@ -98,7 +98,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1975,
+    "downloads": 1979,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -480,7 +480,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2271,
+    "downloads": 2272,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -565,7 +565,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3369,
+    "subs": 3370,
     "endorsements": 21,
     "favorites": 120
   },
@@ -597,7 +597,7 @@ const catalog = [
       "Fixed: F8 and the menu's other keys could stop working after the game let go of the hero and took him over again."
     ],
     "steamOK": true,
-    "subs": 153,
+    "subs": 152,
     "endorsements": 1,
     "favorites": 6
   },
@@ -631,7 +631,7 @@ const catalog = [
     "steamOK": true,
     "subs": 1265,
     "endorsements": 37,
-    "favorites": 61
+    "favorites": 62
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -659,7 +659,7 @@ const catalog = [
     "steamOK": true,
     "subs": 236,
     "endorsements": null,
-    "favorites": 18
+    "favorites": 19
   },
   {
     "key": "gk2-cheatmenu",
@@ -1105,7 +1105,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9809,
+    "subs": 9811,
     "endorsements": 88,
     "favorites": 561
   },
@@ -1165,7 +1165,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 963,
+    "subs": 964,
     "endorsements": 17,
     "favorites": 36
   },
@@ -1204,13 +1204,13 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.0",
-    "date": "2026-12-21",
+    "version": "2.5.1",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
     "downloads": 9223,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1221,17 +1221,18 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T13:47:25Z",
+      "2026-12-22T06:24:03Z",
       12,
-      50,
+      52,
       0
     ],
     "changes": [
-      "Added Settings > VR Menu Size in Skyrim VR. Move either thumbstick left or right to adjust the size from 80% to 150%. Press X on Quest to reset it to 100%.",
-      "You can also set VRMenuScale=120 under [General] in Data\\SKSE\\Plugins\\SkyrimCheatMenu_User.ini before starting the game. The default is 100%. This changes the panel size while the cheat menu is open and leaves the viewing distance alone.",
-      "Tested with simulated VR controls in Skyrim Special Edition. The size change still needs confirmation on a headset."
+      "Fixed Black Book rewards that did nothing when added in the menu: Dragonborn Force, Dragonborn Flame and Dragonborn Frost (Epistolary Acumen) and Seeker of Might, Seeker of Sorcery and Seeker of Shadows (The Sallow Regent).",
+      "They now work together, also with a reward you chose in the book itself. Rewards you added with an earlier version start working after the update.",
+      "Fixed a perk being lost after you turned it off and on again on the Perks page without closing the menu."
     ],
-    "endorsements": 133
+    "endorsements": 133,
+    "reviewCompatibility": true
   },
   {
     "key": "skyrimse-sprintjump",
@@ -1426,7 +1427,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1682,
+    "subs": 1683,
     "endorsements": 18,
     "favorites": 117
   },
@@ -1460,7 +1461,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3045,
+    "subs": 3046,
     "endorsements": 10,
     "favorites": 118
   },
@@ -1602,7 +1603,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1459,
+    "downloads": 1462,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
