@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2834,
+    "subs": 2835,
     "favorites": 130,
     "steamUpdated": 1797166004,
     "features": [
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2005,
+    "downloads": 2007,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -780,7 +780,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3386,
+    "subs": 3387,
     "endorsements": 21,
     "favorites": 120,
     "uniqueDownloads": 1322,
@@ -863,7 +863,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1700,
+    "downloads": 1701,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1280,
+    "subs": 1281,
     "endorsements": 38,
     "favorites": 62,
     "uniqueDownloads": 831,
@@ -935,7 +935,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1376,
+    "downloads": 1377,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -987,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1809,
+    "downloads": 1811,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1008,7 +1008,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1533,
+    "uniqueDownloads": 1534,
     "features": [
       "Weapons",
       "Resources",
@@ -1137,8 +1137,8 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1605,
-    "endorsements": 23,
+    "subs": 1607,
+    "endorsements": 24,
     "favorites": 120,
     "uniqueDownloads": 1404,
     "features": [
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6304,
+    "downloads": 6305,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1193,7 +1193,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 77,
-    "uniqueDownloads": 4224,
+    "uniqueDownloads": 4225,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8260,
+    "downloads": 8266,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10321,
+    "subs": 10328,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 706,
-    "uniqueDownloads": 5117,
+    "uniqueDownloads": 5120,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10219,
+    "downloads": 10221,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9851,
+    "subs": 9859,
     "endorsements": 88,
     "favorites": 562,
     "uniqueDownloads": 5535,
@@ -1684,7 +1684,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9367,
+    "downloads": 9375,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1708,7 +1708,7 @@ const catalog = [
     ],
     "endorsements": 134,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3442,
+    "uniqueDownloads": 3444,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1839,7 +1839,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2434,
+    "downloads": 2435,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1860,10 +1860,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2261,
+    "subs": 2265,
     "endorsements": 11,
     "favorites": 90,
-    "uniqueDownloads": 2114,
+    "uniqueDownloads": 2115,
     "features": [
       "God mode",
       "Teleport",
@@ -1888,7 +1888,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 784,
+    "downloads": 785,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1910,7 +1910,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 531,
+    "uniqueDownloads": 532,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2006,7 +2006,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1700,
+    "subs": 1702,
     "endorsements": 18,
     "favorites": 118,
     "uniqueDownloads": 1842,
@@ -2067,7 +2067,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3071,
+    "subs": 3073,
     "endorsements": 11,
     "favorites": 118,
     "uniqueDownloads": 537,
@@ -2246,7 +2246,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 856,
+    "downloads": 859,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2267,7 +2267,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 530,
+    "uniqueDownloads": 532,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2305,7 +2305,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1510,
+    "downloads": 1513,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2327,7 +2327,7 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1150,
+    "uniqueDownloads": 1152,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2401,7 +2401,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 347,
+    "downloads": 348,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2423,7 +2423,7 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 260,
+    "uniqueDownloads": 261,
     "features": [
       "Inventory",
       "Armor",
@@ -2442,7 +2442,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 161,
+    "downloads": 163,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2465,7 +2465,7 @@ const catalog = [
       "- Works together with DA2Lib."
     ],
     "endorsements": 5,
-    "uniqueDownloads": 139,
+    "uniqueDownloads": 141,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2512,7 +2512,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 95,
+    "subs": 96,
     "endorsements": 1,
     "favorites": 13,
     "uniqueDownloads": 27,
@@ -2581,7 +2581,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 46,
+    "downloads": 47,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2601,7 +2601,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 44,
+    "uniqueDownloads": 45,
     "features": [
       "Companions",
       "Restored content"
