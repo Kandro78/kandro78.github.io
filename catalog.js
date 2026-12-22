@@ -54,7 +54,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2807
+    "subs": 2808
   },
   {
     "key": "cp2077-cheatmenu",
@@ -95,7 +95,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1974,
+    "downloads": 1975,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -272,7 +272,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1513,
+    "downloads": 1514,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -465,7 +465,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2269,
+    "downloads": 2271,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -495,7 +495,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 1934,
+    "downloads": 1937,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -526,7 +526,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 1973,
+    "downloads": 1974,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -588,7 +588,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1679,
+    "downloads": 1680,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -644,7 +644,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1371,
+    "downloads": 1372,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -665,7 +665,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 716
+    "subs": 717
   },
   {
     "key": "hades-cheatmenu",
@@ -676,7 +676,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1798,
+    "downloads": 1800,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -797,7 +797,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1587
+    "subs": 1590
   },
   {
     "key": "kcd1-cheatmenu",
@@ -808,7 +808,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6265,
+    "downloads": 6270,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
@@ -865,7 +865,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 407,
+    "downloads": 409,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -895,7 +895,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8208,
+    "downloads": 8213,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -920,7 +920,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10204,
+    "subs": 10212,
     "reviewCompatibility": true
   },
   {
@@ -977,7 +977,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 703,
+    "downloads": 704,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1040,7 +1040,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10153,
+    "downloads": 10164,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1062,7 +1062,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9801
+    "subs": 9804
   },
   {
     "key": "poe1-treeoverlay",
@@ -1098,7 +1098,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2716,
+    "downloads": 2719,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1120,7 +1120,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 961
+    "subs": 962
   },
   {
     "key": "civ5-cheatmenu",
@@ -1161,7 +1161,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9214,
+    "downloads": 9221,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1222,7 +1222,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1326,
+    "downloads": 1327,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1255,7 +1255,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2429,
+    "downloads": 2434,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1276,7 +1276,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2253
+    "subs": 2257
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1349,7 +1349,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2823,
+    "downloads": 2824,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1370,7 +1370,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1680
+    "subs": 1681
   },
   {
     "key": "tww3-cheatmenu",
@@ -1402,7 +1402,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3039
+    "subs": 3045
   },
   {
     "key": "underrail-cheatmenu",
@@ -1475,7 +1475,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1827,
+    "downloads": 1829,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 812,
+    "downloads": 815,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -1536,7 +1536,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1456,
+    "downloads": 1458,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -1567,7 +1567,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 455,
+    "downloads": 458,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -1598,7 +1598,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 341,
+    "downloads": 342,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -1681,7 +1681,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 88
+    "subs": 89
   },
   {
     "key": "lotf2023-cheatmenu",
@@ -1723,7 +1723,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 37,
+    "downloads": 38,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
