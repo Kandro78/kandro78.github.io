@@ -69,7 +69,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 2944,
+    "downloads": 2945,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -289,7 +289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1518,
+    "downloads": 1519,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -758,7 +758,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1230,
+    "downloads": 1231,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -780,7 +780,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1049
+    "uniqueDownloads": 1050
   },
   {
     "key": "standsurvivors-cheatmenu",
@@ -960,7 +960,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8212,
+    "downloads": 8213,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -985,7 +985,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10228,
+    "subs": 10229,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 699,
@@ -1138,7 +1138,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9816,
+    "subs": 9817,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515
@@ -1177,7 +1177,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2722,
+    "downloads": 2723,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1199,10 +1199,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 967,
+    "subs": 968,
     "endorsements": 17,
     "favorites": 36,
-    "uniqueDownloads": 2283
+    "uniqueDownloads": 2284
   },
   {
     "key": "civ5-cheatmenu",
@@ -1245,7 +1245,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9256,
+    "downloads": 9260,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1448,7 +1448,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2828,
+    "downloads": 2829,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1469,7 +1469,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1686,
+    "subs": 1685,
     "endorsements": 18,
     "favorites": 117,
     "uniqueDownloads": 1831
@@ -1504,7 +1504,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3050,
+    "subs": 3051,
     "endorsements": 10,
     "favorites": 118,
     "uniqueDownloads": 536
@@ -1619,7 +1619,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 831,
+    "downloads": 832,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -1640,7 +1640,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 516
+    "uniqueDownloads": 517
   },
   {
     "key": "ds3-cheatmenu",
@@ -1751,7 +1751,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 147,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
@@ -1763,7 +1763,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-22T07:40:09Z",
-      9,
+      10,
       2,
       0
     ],
