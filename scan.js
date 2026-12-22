@@ -72,7 +72,7 @@ function k78Scanner({list,installs,write,refresh,t,esc,safe}){
   $('#findings').replaceChildren()
   say(t('Checking local files…','Lokale Dateien werden geprüft…'))
   let seen=0,skipped=0,bytes=0
-  const hits=new Map(),steam=new Map()
+  const hits=new Map(),steam=new Map(),sprint=new Map()
   try{
    const names=await database()
    const found=(k,versions)=>{
@@ -101,7 +101,13 @@ function k78Scanner({list,installs,write,refresh,t,esc,safe}){
       if(bytes>536870912||f.size>67108864){skipped++;return}
       const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('')
       const entries=byHash.get(hash)||[],unique=new Set(entries.map(o=>o.k))
-      if(unique.size===1)found(entries[0].k,entries.map(o=>o.v))
+      if(entries.length&&['sprintjump.dll','sprint jump mcm.esp','enderal - sprint jump mcm.esp'].includes(n)){
+       const folder=path.toLowerCase().replace(/\/skse\/plugins$/,'')
+       if(!sprint.has(folder))sprint.set(folder,{games:new Set(),dll:[]})
+       const group=sprint.get(folder)
+       if(n==='sprintjump.dll')group.dll=entries
+       else for(const entry of entries)group.games.add(entry.k)
+      }else if(unique.size===1)found(entries[0].k,entries.map(o=>o.v))
      }catch{skipped++}
    }
    const tick=()=>{
@@ -127,6 +133,10 @@ function k78Scanner({list,installs,write,refresh,t,esc,safe}){
    }
    if(cancel){say(t('Stopped. No changes saved.','Gestoppt. Nichts gespeichert.'));return}
    if(seen>max){say(t('Folder too large. Choose a smaller mod folder.','Ordner zu groß. Bitte einen kleineren Mod-Ordner wählen.'));return}
+   for(const {games,dll} of sprint.values()){
+    // Both editions can ship byte-identical DLLs. Only pair within the same Data folder.
+    for(const k of games)found(k,games.size===1?dll.filter(o=>o.k===k).map(o=>o.v):[])
+   }
    const tracked=JSON.parse(localStorage.getItem('k78-detected')||'{}')
    let changed=0
    function apply(k,v){

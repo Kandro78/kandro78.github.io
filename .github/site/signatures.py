@@ -7,6 +7,8 @@ import requests
 queue=Path('tools/scan-queue.json')
 index=Path('signatures.json')
 patterns={
+    'enderal-sprintjump':r'sprintjump\.dll|enderal - sprint jump mcm\.esp',
+    'skyrimse-sprintjump':r'sprintjump\.dll|sprint jump mcm\.esp',
     'k78-cheathub':r'k78cheathub\.dll',
     'civ5-cheatmenu':r'civ5 cheat menu.*\.modinfo|cheatmenurows\.lua',
     'cp2077-cheatmenu':r'cheatmenu\.reds|cheatmenupopup\.reds',
