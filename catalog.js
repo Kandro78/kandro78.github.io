@@ -55,7 +55,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2808,
+    "subs": 2809,
     "favorites": 128
   },
   {
@@ -828,7 +828,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1590,
+    "subs": 1591,
     "endorsements": 23,
     "favorites": 120
   },
@@ -1143,7 +1143,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2719,
+    "downloads": 2720,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1560,7 +1560,7 @@ const catalog = [
       "Player tab: weapon and passive slots can now be added +1, +10 or +100 at a time.",
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
-    "endorsements": 11
+    "endorsements": 12
   },
   {
     "key": "taintedgrail-cheatmenu",
