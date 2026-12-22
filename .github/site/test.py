@@ -123,7 +123,7 @@ with sync_playwright() as pw:
     assert p.locator('#pickFolder').count()==1
     assert json.loads(Path('signatures.json').read_text())['kcd2-cheatmenu']
     content=b'K78 scanner positive fixture'
-    entry=['mod.manifest',len(content),hashlib.sha256(content).hexdigest()]
+    entry=['mod.manifest',len(content),hashlib.sha256(content).hexdigest(),[['data/base.pak',7,hashlib.sha256(b'correct').hexdigest()]]]
     p.evaluate("""db=>{
       const original=window.fetch
       window.fetch=(url,...args)=>url==='signatures.json'?Promise.resolve(new Response(JSON.stringify(db))):original(url,...args)
@@ -149,6 +149,87 @@ with sync_playwright() as pw:
     choose(acf.encode(),'appworkshop_123.acf')
     assert 'Workshop' in p.locator('#findings').inner_text()
     assert p.evaluate("k=>JSON.parse(localStorage['k78-installed'])[k]",steam['key'])=='Workshop '+str(steam['steamUpdated'])
+    # Use a secure test origin for origin-private directories, with local assets only.
+    import mimetypes
+    def asset(route):
+        path=root/urlparse(route.request.url).path.lstrip('/')
+        if path.is_file() and path.parent==root and path.name!='sw.js':
+            route.fulfill(path=path,content_type=mimetypes.guess_type(path)[0] or 'application/octet-stream')
+        else:route.abort()
+    p.route('https://scanner.test/**',asset)
+    p.goto('https://scanner.test/library.html')
+    p.evaluate("""db=>{
+      const original=window.fetch
+      window.fetch=(url,...args)=>url==='signatures.json'?Promise.resolve(new Response(JSON.stringify(db))):original(url,...args)
+    }""",{'kcd2-cheatmenu':{'0.1.0':[entry]}})
+    # Keep test folders in the browser's isolated origin storage.
+    p.evaluate("""async body=>{
+      const fs=await navigator.storage.getDirectory()
+      window.dir=async (root,name)=>root.getDirectoryHandle(name,{create:true})
+      window.put=async (dir,name,text)=>{
+        const h=await dir.getFileHandle(name,{create:true}),w=await h.createWritable()
+        await w.write(text);await w.close()
+      }
+      window.firstRoot=await dir(fs,'PrivateName')
+      window.secondRoot=await dir(fs,'OtherMods')
+      window.mod=await dir(await dir(firstRoot,'mods'),'TestMod')
+      await put(mod,'mod.manifest',body)
+      await put(await dir(await dir(firstRoot,'profiles'),'PrivateProfile'),'modlist.txt','-TestMod')
+      await put(firstRoot,'vortex.deployment.json',JSON.stringify({files:[{relPath:'mods/TestMod/mod.manifest'}]}))
+      window.showDirectoryPicker=async()=>firstRoot
+    }""",content.decode())
+    p.locator('#remember').check()
+    p.evaluate("()=>document.querySelector('#pickFolder').onclick()")
+    assert 'Missing package files' in p.locator('#findings').inner_text()
+    p.locator('.healthRow summary').click()
+    assert 'Disabled' in p.locator('#findings').inner_text()
+    assert 'Vortex' in p.locator('#findings').inner_text()
+    p.evaluate("""async ()=>{
+      await put(await dir(mod,'Data'),'base.pak','changed contents')
+      await document.querySelector('#dropZone').ondrop({preventDefault(){},dataTransfer:{items:[{kind:'file',getAsFileSystemHandle:async()=>secondRoot}]}})
+      window.rescan=()=>document.querySelector('#again').onclick()
+      await rescan()
+    }""")
+    assert p.locator('.savedLine').count()==2
+    assert 'Modified' in p.locator('#findings').inner_text()
+    assert '1 cached' in p.locator('#scanNote').inner_text()
+    p.evaluate("""async ()=>{
+      await put(await dir(mod,'Data'),'base.pak','correct')
+      await rescan()
+      Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>window.report=text}})
+      await document.querySelector('#findings>button').click()
+    }""")
+    assert p.locator('.healthRow.scan-update').count()==1
+    assert 'Private' not in p.evaluate('window.report')
+    assert p.evaluate("window.report.includes('kcd2-cheatmenu')")
+    assert p.locator('.healthRow summary a').get_attribute('href').startswith('https://')
+    p.evaluate("""async body=>{await put(secondRoot,'mod.manifest',body);await rescan()}""",content.decode())
+    assert 'Multiple copies' in p.locator('#findings').inner_text()
+    p.evaluate("""async ()=>{
+      await secondRoot.removeEntry('mod.manifest')
+      await put(mod,'mod.manifest','edited')
+      await rescan()
+    }""")
+    assert 'Modified' in p.locator('#findings').inner_text()
+    p.evaluate("""async ()=>{
+      await mod.removeEntry('mod.manifest')
+      window.perm=secondRoot.queryPermission
+      secondRoot.queryPermission=async()=>'denied'
+      await rescan()
+    }""")
+    assert 'Partial scan' in p.locator('#scanNote').inner_text()
+    assert not p.locator('.healthRow').count()
+    p.evaluate("async()=>{secondRoot.queryPermission=perm;await rescan()}")
+    assert 'No longer found' in p.locator('#findings').inner_text()
+    p.locator('.healthRow summary').click()
+    p.once('dialog',lambda d:d.accept())
+    p.locator('.healthRow button').click()
+    assert 'kcd2-cheatmenu' not in p.evaluate("JSON.parse(localStorage['k78-installed'])")
+    assert 'kcd2-cheatmenu' in p.evaluate("JSON.parse(localStorage['k78-scan-backup']).installed")
+    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    p.once('dialog',lambda d:d.accept())
+    p.locator('#scan-restore').click()
+    p.wait_for_function("JSON.parse(localStorage['k78-installed'])['kcd2-cheatmenu']==='0.1.0'")
     assert not errors,errors[:4]
     print(len(pages),'pages and social cards, relative links, layout, galleries, demo, history, favorites, filters passed')
     browser.close()

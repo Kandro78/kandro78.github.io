@@ -176,7 +176,7 @@ document.addEventListener('click',e=>{
  refresh()
 })
 refresh()
-if(shelf&&typeof k78Scanner==='function')k78Scanner({list,installs,write,refresh,t,esc,safe})
+if(shelf&&typeof k78Scanner==='function')k78Scanner({list,installs,write,refresh,t,read,readable,safe})
 if(shelf)window.addEventListener('hashchange',library)
 if(shelf||manage){
  window.addEventListener('storage',e=>{if(['k78-installed','k78-stars'].includes(e.key))location.reload()})

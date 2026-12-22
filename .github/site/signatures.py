@@ -51,12 +51,39 @@ def entries(k,rows):
         row=[path.name,size,digest.lower()]
         if row not in out:out.append(row)
     return out[:6]
+def companions(key,marker,rows):
+    # Only check files relative to the identifying file in this exact package.
+    rules={'mod.manifest':r'data/[^/]+\.pak','gothicmod.json':r'script/[^/]+/[^/]+\.as',
+           'cheatmenu.reds':r'cheatmenupopup\.reds','main.lua':r'metadata\.xml'}
+    if marker[0] not in rules:return []
+    for path,_,digest in rows:
+        path=PurePosixPath(path.replace('\\','/').lower())
+        if path.name!=marker[0] or digest.lower()!=marker[2]:continue
+        checks=[]
+        for file,size,h in rows:
+            file=PurePosixPath(file.replace('\\','/').lower())
+            if not file.is_relative_to(path.parent):continue
+            rel=str(file.relative_to(path.parent))
+            if not re.fullmatch(rules[path.name],rel) or '..' in rel or 'optional' in rel:continue
+            if 0<size<=67108864 and re.fullmatch('[a-fA-F0-9]{64}',h):
+                checks.append([rel,size,h.lower()])
+        return sorted(checks)[:8]
+    return []
+
 def add(db,key,version,rows):
     batch=entries(key,rows) or automatic(key,rows)
     if not batch:return False
     slot=db.setdefault(key,{}).setdefault(version,[])
     for item in batch:
-        if item not in slot:slot.append(item)
+        marker=next((x for x in slot if x[:3]==item),None)
+        if marker is None:
+            marker=item
+            slot.append(marker)
+        checks=companions(key,marker,rows)
+        if checks and len(marker)==3:marker.append(checks)
+        elif len(marker)==4 and marker[3]!=checks:
+            # Alternate builds sharing a marker must not invalidate each other.
+            marker[3]=[x for x in marker[3] if x in checks]
     return True
 def save(db):
     index.write_text(json.dumps(db,sort_keys=True,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
@@ -205,6 +232,25 @@ def process(db,state,jobs,reader):
             print('Scanner indexed',platform,k,v)
     state.update(done=sorted(completed),retry=sorted(retry))
 
+def coverage(db,catalog):
+    owners={}
+    for key,versions in db.items():
+        for version,files in versions.items():
+            for row in files:owners.setdefault(tuple(row[:3]),set()).add((key,version))
+    gaps=[]
+    for mod in catalog:
+        key,v=mod['key'],mod['version']
+        if v=='Workshop' and mod.get('steam') and mod.get('steamUpdated'):continue
+        matches=[]
+        for row in db.get(key,{}).get(v,[]):
+            group=owners[tuple(row[:3])]
+            if {k for k,_ in group}=={key}:matches.append(group)
+            elif row[0]=='sprintjump.dll':matches.append({pair for pair in group if pair[0]==key})
+        if not matches or len(set.intersection(*matches))!=1:
+            gaps.append(key)
+            print('::warning::Scanner cannot uniquely identify the latest release of '+key+'. Check release markers.')
+    return gaps
+
 def update():
     db=json.loads(index.read_text(encoding='utf8'))
     session=requests.Session()
@@ -218,6 +264,15 @@ def update():
     state=load_state()
     state['since']=batch['since']
     process(db,state,batch['jobs'],reader)
+    import os
+    catalog=json.JSONDecoder().raw_decode(Path('catalog.js').read_text(encoding='utf8').split(' = ',1)[1])[0]
+    gaps=coverage(db,catalog)
+    summary=os.getenv('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary,'a',encoding='utf8') as f:
+            print('### Scanner coverage',file=f)
+            print(len(catalog)-len(gaps),'of',len(catalog),'current listings identifiable.',file=f)
+            for k in sorted(set(gaps+state['retry'])):print('* Check scanner files for',k,file=f)
     save(db)
     ledger.write_text(json.dumps(state,sort_keys=True,indent=2)+'\n',encoding='utf8',newline='\n')
     print(len(db),'indexed listings,',len(state['retry']),'pending')
