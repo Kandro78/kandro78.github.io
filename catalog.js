@@ -28,7 +28,7 @@ const catalog = [
       "Press Play in the Hub to start Dark Souls III offline, even with Auto-connect off. Steam can stay online. Your saved Launch Setting stays the same.\n\nCheck for Offline on the title screen. If the Hub can't confirm it, you'll see a warning and Auto-connect will skip that session.\n\nConnecting to an already running game leaves its login options unchanged. To play online again, close DS3 and launch it outside the Hub without the standalone Cheat Menu.\n\nFixed an error that could appear when the Play button regained focus after closing a game.\r\n\r\nSHA-256: e2a0e2c1c07e330a10a4cd05c6373f65b31b0295a81476e62fdec6af84b48d4c"
     ],
     "githubOK": true,
-    "githubDownloads": 373,
+    "githubDownloads": 374,
     "githubVersion": "1.9.0",
     "endorsements": 3
   },
@@ -55,7 +55,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2809,
+    "subs": 2810,
     "favorites": 128
   },
   {
@@ -828,7 +828,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1591,
+    "subs": 1593,
     "endorsements": 23,
     "favorites": 120
   },
@@ -841,7 +841,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6273,
+    "downloads": 6274,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
@@ -931,7 +931,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8218,
+    "downloads": 8220,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -956,7 +956,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10210,
+    "subs": 10213,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 697
@@ -1083,7 +1083,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10165,
+    "downloads": 10166,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1105,7 +1105,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9811,
+    "subs": 9813,
     "endorsements": 88,
     "favorites": 561
   },
@@ -1128,7 +1128,7 @@ const catalog = [
     ],
     "note": "See the setup guide on GitHub. Import your Path of Building build, then open the passive tree in game with P.",
     "githubOK": true,
-    "githubDownloads": 41,
+    "githubDownloads": 43,
     "githubVersion": "0.9.3",
     "changes": [
       "* The overlay tells you when a newer version is out: a note with the\n  download link in its window and a tray message. It asks GitHub once per\n  start; switch it off under Settings > Program.\n* Bug reports on GitHub use a form that asks for the version, resolution,\n  UI scale, display mode and log.txt.\n\nUnpack the zip anywhere and run `PoE Tree Overlay.exe` (to update: replace the old folder; settings and tree data in %APPDATA% stay). Windows SmartScreen may warn once (unsigned exe): More info -> Run anyway. See the [README](https://github.com/Kandro78/poe-tree-overlay#readme) for everything else."
@@ -1165,7 +1165,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 964,
+    "subs": 966,
     "endorsements": 17,
     "favorites": 36
   },
@@ -1209,7 +1209,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9223,
+    "downloads": 9227,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1308,7 +1308,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2436,
+    "downloads": 2437,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1329,7 +1329,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2257,
+    "subs": 2258,
     "endorsements": 11,
     "favorites": 90
   },
@@ -1342,7 +1342,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 779,
+    "downloads": 780,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1406,7 +1406,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2824,
+    "downloads": 2825,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1427,7 +1427,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1683,
+    "subs": 1684,
     "endorsements": 18,
     "favorites": 117
   },
@@ -1461,7 +1461,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3047,
+    "subs": 3048,
     "endorsements": 10,
     "favorites": 118
   },
@@ -1505,7 +1505,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 199,
+    "downloads": 201,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "3265700",
@@ -1540,7 +1540,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1829,
+    "downloads": 1830,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -1635,7 +1635,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 458,
+    "downloads": 459,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
