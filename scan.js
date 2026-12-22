@@ -300,7 +300,7 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
      for(const records of hits.values())for(const rec of records){
        if(cancel)break
        rec.notes=manager(rec.root,rec.path)
-       rec.missing=[];rec.edited=[];rec.checked=[]
+       rec.missing=[];rec.edited=[];rec.checked=[];rec.sized=[]
        if(rec.entries?.length!==1)continue
        for(const [rel,size,expected] of rec.entries[0].extras){
          const full=rec.path.slice(0,rec.path.lastIndexOf('/')+1)+rel
@@ -308,7 +308,9 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
          if(!file){if(!skipped)rec.missing.push(full);continue}
          try{
            const f=file.item.getFile?await file.item.getFile():file.item
-           if(f.size!==size||await hash(f,rec.root,file.path)!==expected)rec.edited.push(file.path)
+           if(f.size!==size)rec.edited.push(file.path)
+           else if(size>67108864)rec.sized.push(file.path)
+           else if(await hash(f,rec.root,file.path)!==expected)rec.edited.push(file.path)
            else rec.checked.push(file.path)
          }catch{skipped++}
        }
@@ -380,6 +382,7 @@ function k78Scanner({list,installs,write,refresh,t,read,readable,safe}){
          if(rec.versions.length)node('small',body,[...new Set(rec.versions)].map(readable).join(' / '))
          for(const msg of rec.notes)node('p',body,msg)
          for(const path of [...rec.checked,...rec.paired||[]])node('code',body,path)
+         for(const path of rec.sized)node('code',body,t('Size only · ','Nur Größe · ')+path)
          for(const path of rec.missing)node('code',body,t('Missing · ','Fehlt · ')+path,'problem')
          for(const path of rec.edited)node('code',body,t('Changed · ','Geändert · ')+path,'problem')
        }

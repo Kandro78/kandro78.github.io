@@ -65,7 +65,7 @@ def companions(key,marker,rows):
             if not file.is_relative_to(path.parent):continue
             rel=str(file.relative_to(path.parent))
             if not re.fullmatch(rules[path.name],rel) or '..' in rel or 'optional' in rel:continue
-            if 0<size<=67108864 and re.fullmatch('[a-fA-F0-9]{64}',h):
+            if 0<size<=2**53-1 and re.fullmatch('[a-fA-F0-9]{64}',h):
                 checks.append([rel,size,h.lower()])
         return sorted(checks)[:8]
     return []

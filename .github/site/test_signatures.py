@@ -11,11 +11,11 @@ class ReleaseScanner(unittest.TestCase):
                    ('BepInEx/core/Loader.dll',734,'c'*64),('README.txt',84,'d'*64)]
 
     def test_package_checks_and_coverage(self):
-        rows=[('Mods/Test/mod.manifest',80,'a'*64),('Mods/Test/Data/base.pak',90,'b'*64),
+        rows=[('Mods/Test/mod.manifest',80,'a'*64),('Mods/Test/Data/base.pak',90000000,'b'*64),
               ('Mods/Test/Data/optional.pak',100,'c'*64),('Other/Data/extra.pak',20,'d'*64)]
         key='kcd2-test'
         sig.add(self.db,key,'1.0',rows)
-        self.assertEqual(self.db[key]['1.0'][0][3],[['data/base.pak',90,'b'*64]])
+        self.assertEqual(self.db[key]['1.0'][0][3],[['data/base.pak',90000000,'b'*64]])
         mods=[dict(key=key,version='1.0')]
         self.assertEqual(sig.coverage(self.db,mods),[])
         sig.add(self.db,key,'2.0',rows)
