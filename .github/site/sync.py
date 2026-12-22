@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 import requests
-import discovery,release_watch,metrics
+import discovery,release_watch,metrics,listings
 events=[]
 from PIL import Image
 
@@ -12,7 +12,7 @@ root=Path(__file__).resolve().parents[1]
 source=root/'catalog.js'
 data=json.loads(source.read_text(encoding='utf8').split(' = ',1)[1].split(';\nconst checked')[0])
 today=datetime.now(timezone.utc).date().isoformat()
-if today not in json.loads((root/'history.json').read_text()):
+if not listings.path.exists() or today not in json.loads((root/'history.json').read_text()):
     os.environ['FULL_CHECK']='1'
 key=os.environ.pop('NEXUS_API_KEY')
 if not key:raise RuntimeError('Missing Nexus release reader secret')
@@ -61,6 +61,7 @@ def refresh(x,items):
     for f in files:
         versions.extend(get('/mod-files/'+f['id']+'/versions')['versions'])
     logs=get('/mods/'+uid+'/changelogs')
+    public=get('/mods/'+uid)
     for m in items:
         opt=m['key'].endswith('-tweaks')
         choices=[v for v in versions if v['category']==('optional' if opt else 'main') and (not opt or 'Optional Tweaks' in v['name'])]
@@ -75,8 +76,12 @@ def refresh(x,items):
                 if (old.get('file') or {}).get('id') and old['file']['id']==(v.get('file') or {}).get('id') and old['category'] in ('main','old','old_version','archived'):
                     events.append((old['uploaded_at'],m['key'],old['version'],'Nexus'))
         if m['repo']!='K78CheatHub' and v['description']:m['note']=clean(v['description'])
+        if not opt:
+            m['features']=listings.features(public.get('description'))
+            for log in logs:
+                listings.add(m['key'],log.get('version'),'Nexus',[clean(s) for s in log['entries']])
         if not opt and (m.get('stamp') or m['version']!=v['version']):
-            m['shots']=gallery(get('/mods/'+uid),uid) or m['shots']
+            m['shots']=gallery(public,uid) or m['shots']
         if m['version']!=v['version']:m['reviewCompatibility']=True
         m.update(stamp=stamp,scan=v['security_scan_status'],version=v['version'],date=v['uploaded_at'][:10])
         m['changes']=next(([clean(s) for s in log['entries']] for log in logs if log['version']==m['version']),[])
@@ -117,6 +122,8 @@ for item in details:
     m['subs']=item.get('subscriptions') if m['steamOK'] else None
     m['favorites']=item.get('favorited') if m['steamOK'] else None
     if m['steamOK']:
+        m['steamUpdated']=item.get('time_updated')
+        if not m.get('nexus'):m['features']=listings.features(item.get('description'))
         for field in ('time_created','time_updated'):
             if item.get(field):
                 events.append((datetime.fromtimestamp(item[field],timezone.utc).isoformat(),m['key'],'Workshop','Steam'))
@@ -150,6 +157,7 @@ for m in data:
     m['githubDownloads']=sum(a['download_count'] for rel in releases for a in packages(rel))
     for rel in releases:
         if not rel['draft'] and not rel['prerelease'] and packages(rel):
+            listings.add(m['key'],rel['tag_name'].lstrip('v'),'GitHub',[clean(rel.get('body'))])
             events.append((rel['published_at'],m['key'],rel['tag_name'].lstrip('v'),'GitHub'))
     latest=next((v for v in releases if not v['prerelease'] and packages(v)),None)
     if not latest:m['githubOK']=False
@@ -165,6 +173,7 @@ for m in data:
 for m in data:
     if m['nexus'] and m.get('nexusStatus')=='published':
         events.append((m['date'],m['key'],m['version'],'Nexus'))
+listings.save()
 stamp=int(time.time())
 today=datetime.fromtimestamp(stamp,timezone.utc).date().isoformat()
 metrics.record(data,stamp,'poll' if os.getenv('MODE')=='poll' else 'refresh',events)
