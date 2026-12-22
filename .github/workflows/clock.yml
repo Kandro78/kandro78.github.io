@@ -1,0 +1,68 @@
+name: K78 release clock
+run-name: ${{ github.event_name == 'schedule' && 'Check K78 clock health' || 'Next K78 release check' }}
+on:
+  workflow_dispatch:
+    inputs:
+      first:
+        type: boolean
+        description: Start with a one-minute check
+        default: false
+      due:
+        type: string
+        description: Next UTC timestamp in seconds (set automatically)
+        default: '0'
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  actions: write
+  contents: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  timer:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.K78_CLOUD == 'enabled' && vars.K78_CLOCK == 'enabled'
+    concurrency: k78-clock-single
+    environment: ${{ inputs.first && 'k78-clock-test' || 'k78-clock' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Confirm the delay and align to the half-hour interval
+        id: tick
+        env:
+          FIRST: ${{ inputs.first }}
+          DUE: ${{ inputs.due }}
+        run: |
+          set -euo pipefail
+          created=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          now=$(date +%s)
+          elapsed=$((now - $(date -d "$created" +%s)))
+          minimum=1680
+          if [[ "$FIRST" == true ]]; then minimum=45; fi
+          if (( elapsed < minimum )); then echo '::error::Missing environment delay. Clock stopped.'; exit 1; fi
+          [[ "$DUE" =~ ^[0-9]{1,10}$ ]]
+          if (( DUE == 0 || DUE < now-120 || DUE > now+65 )); then DUE=$now; fi
+          if (( DUE > now )); then sleep "$((DUE-now))"; fi
+          echo "next=$((DUE+1800))" >> "$GITHUB_OUTPUT"
+      - name: Reserve the next check before starting the current one
+        env:
+          NEXT: ${{ steps.tick.outputs.next }}
+        run: gh workflow run clock.yml --ref main -f due="$NEXT"
+      - name: Check public releases
+        if: always() && steps.tick.outcome == 'success'
+        run: gh workflow run refresh.yml --ref main -f poll=true
+  recover:
+    if: github.event_name == 'schedule' && vars.K78_CLOUD == 'enabled' && vars.K78_CLOCK == 'enabled'
+    concurrency: k78-clock-recovery
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Restart only if no recent timer exists
+        run: |
+          set -euo pipefail
+          runs=$(gh api "repos/$GH_REPO/actions/workflows/clock.yml/runs?event=workflow_dispatch&branch=main&per_page=10")
+          if jq -e 'any(.workflow_runs[]; .status != "completed" and (.created_at | fromdateiso8601) > now-2400)' <<< "$runs" >/dev/null; then
+            echo 'Next check already reserved.'
+            exit 0
+          fi
+          gh workflow run clock.yml --ref main -f first=true

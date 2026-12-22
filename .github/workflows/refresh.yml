@@ -1,15 +1,18 @@
 name: Refresh K78 Mods
+run-name: ${{ inputs.poll && 'Check K78 releases' || 'Refresh K78 Mods' }}
 on:
   push:
     branches: [main]
   workflow_dispatch:
     inputs:
+      poll:
+        type: boolean
+        description: Check for release changes before building
+        default: false
       preview:
         type: boolean
         description: Test without saving or deploying
         default: false
-  schedule:
-    - cron: '3-58/5 * * * *'
 permissions: {}
 concurrency:
   group: k78-pages
@@ -40,7 +43,7 @@ jobs:
         env:
           NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
           GH_TOKEN: ${{ github.token }}
-          MODE: ${{ github.event_name == 'schedule' && 'poll' || 'refresh' }}
+          MODE: ${{ inputs.poll && 'poll' || 'refresh' }}
         run: python -u tools/sync.py
       - name: Build, test in Chrome and package
         if: steps.sync.outputs.build == 'true'
