@@ -3,13 +3,13 @@ const catalog = [
     "key": "k78-cheathub",
     "game": "Windows 10 and 11",
     "title": "K78 Cheat Hub",
-    "version": "1.9.1",
+    "version": "1.9.2",
     "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 311,
-    "scan": "quarantined",
+    "scan": "unverified",
     "category": "Trainer",
     "art": "0",
     "shots": [
@@ -19,17 +19,17 @@ const catalog = [
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-22T07:15:10Z",
+      "2026-12-22T08:48:43Z",
       3,
-      5,
+      6,
       4
     ],
     "changes": [
-      "Fixes for Vampire Survivors, Vampire Crawlers, Skyrim and Kingdom Come: Deliverance, plus new options for three games.\n\n**Vampire Survivors** (Cheat Menu 1.11.0)\n- Fixed: the Profile cheats (gold, unlocks, relics, bestiary) said \"Your save isn't loaded yet\" in the main menu\n- New Characters group: change a character's starting weapon, adept weapons, starting arcanas, Survarots, base stats and level-up bonus. Edits last until you close the game\n- Weapon and passive slots in steps of 1, 10 and 100, skip 1, 5 or 10 minutes, +100,000 gold for the run\n- Complete every adventure\n\n**Vampire Crawlers** (Cheat Menu 1.2.1)\n- Win every fight now works on every floor, including dungeons that switch the bomb off\n- The overkill coin multiplier no longer counts twice\n- Unlock everything tells you when a step failed\n\n**Mount & Blade II: Bannerlord** (Cheat Menu 2.1.0)\n- Boost Target: give skill XP, skills, levels and points to one companion or adult family member, or to all of them\n\n**Dragon Age: Origins** (Cheat Menu 1.0.17)\n- Unlimited ammunition without unlimited potions\n\n**Skyrim Special Edition**\n- The Black Book rewards of Epistolary Acumen and The Sallow Regent now work\n\n**Kingdom Come: Deliverance**\n- Cure everything also ends the invincibility from the Test Potion\n\n**Other changes**\n- Kenshi's Balance and saved spots texts are translated into all 11 languages\n- The hub and both injectors now show their name, version and publisher in the Windows file details\n\nSHA-256: 62bf2c579bc1fa64f25674c86250ba5c6c0f5f6857083608f3a58e1c8c18676a"
+      "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
     "githubDownloads": 377,
-    "githubVersion": "1.9.1",
+    "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
     "uniqueDownloads": 264,
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8220,
+    "downloads": 8223,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10237,
+    "subs": 10238,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 701,
-    "uniqueDownloads": 5094,
+    "uniqueDownloads": 5095,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1187,
+    "subs": 1188,
     "endorsements": 11,
     "favorites": 152,
     "uniqueDownloads": 491,
@@ -1684,7 +1684,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9270,
+    "downloads": 9280,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -2006,7 +2006,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1690,
+    "subs": 1691,
     "endorsements": 18,
     "favorites": 117,
     "uniqueDownloads": 1833,
