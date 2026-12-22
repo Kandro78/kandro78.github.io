@@ -8,13 +8,13 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 308,
+    "downloads": 310,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
     "shots": [
-      "hub0",
-      "hub1"
+      "gallery-9856949946989-8395",
+      "gallery-9856949946989-8396"
     ],
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
@@ -28,7 +28,7 @@ const catalog = [
       "Press Play in the Hub to start Dark Souls III offline, even with Auto-connect off. Steam can stay online. Your saved Launch Setting stays the same.\n\nCheck for Offline on the title screen. If the Hub can't confirm it, you'll see a warning and Auto-connect will skip that session.\n\nConnecting to an already running game leaves its login options unchanged. To play online again, close DS3 and launch it outside the Hub without the standalone Cheat Menu.\n\nFixed an error that could appear when the Play button regained focus after closing a game.\r\n\r\nSHA-256: e2a0e2c1c07e330a10a4cd05c6373f65b31b0295a81476e62fdec6af84b48d4c"
     ],
     "githubOK": true,
-    "githubDownloads": 364,
+    "githubDownloads": 369,
     "githubVersion": "1.9.0"
   },
   {
@@ -54,7 +54,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2797
+    "subs": 2806
   },
   {
     "key": "cp2077-cheatmenu",
@@ -65,14 +65,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 2936,
+    "downloads": 2940,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
     "shots": [
-      "14315126037644-0",
-      "14315126037644-1",
-      "14315126037644-2"
+      "gallery-14315126037644-599330",
+      "gallery-14315126037644-599331",
+      "gallery-14315126037644-599332"
     ],
     "note": "Install with Vortex or extract into the game folder (r6\\scripts\\CheatMenu). For 2.5 and 2.51. Needs RED4ext, redscript 0.5.32 (not 1.0), Codeware and TweakXL. For 2.51 use the December 14 or newer versions.",
     "nexusStatus": "published",
@@ -95,14 +95,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1957,
+    "downloads": 1970,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
     "shots": [
-      "601295428573-0",
-      "601295428573-1",
-      "601295428573-2"
+      "gallery-601295428573-90994",
+      "gallery-601295428573-90995",
+      "gallery-601295428573-90996"
     ],
     "note": "The standalone version: extract into the game folder so you get bin_ship\\dinput8.dll, then press F8 in a loaded game. Take this one unless you use DAO Lib. Install only one of the two main files.",
     "nexusStatus": "published",
@@ -134,9 +134,9 @@ const catalog = [
     "category": "Cheat menus",
     "art": "976620",
     "shots": [
-      "15826954486911-0",
-      "15826954486911-1",
-      "15826954486911-2"
+      "gallery-15826954486911-10744",
+      "gallery-15826954486911-10745",
+      "gallery-15826954486911-10746"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable EnderalCheatMenu.esp.",
     "nexusStatus": "published",
@@ -164,7 +164,7 @@ const catalog = [
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486898-0"
+      "gallery-15826954486898-10613"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Fast Travel MCM.esp.",
     "nexusStatus": "published",
@@ -190,8 +190,8 @@ const catalog = [
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486895-0",
-      "15826954486895-1"
+      "gallery-15826954486895-10609",
+      "gallery-15826954486895-10706"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Loot Goblin MCM.esp.",
     "nexusStatus": "published",
@@ -221,7 +221,7 @@ const catalog = [
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486897-0"
+      "gallery-15826954486897-10614"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Passive Regen MCM.esp.",
     "nexusStatus": "published",
@@ -247,9 +247,9 @@ const catalog = [
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486893-0",
-      "15826954486893-1",
-      "15826954486893-2"
+      "gallery-15826954486893-10605",
+      "gallery-15826954486893-10611",
+      "gallery-15826954486893-10704"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Plant Vacuum MCM.esp.",
     "nexusStatus": "published",
@@ -272,12 +272,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1506,
+    "downloads": 1511,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486896-0"
+      "gallery-15826954486896-10705"
     ],
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Sprint Jump MCM.esp.",
     "nexusStatus": "published",
@@ -306,8 +306,8 @@ const catalog = [
     "category": "Gameplay",
     "art": "976620",
     "shots": [
-      "15826954486894-0",
-      "15826954486894-1"
+      "gallery-15826954486894-10608",
+      "gallery-15826954486894-10616"
     ],
     "note": "Remove any classic Weightless plugins first. Install with your mod manager, or extract into Enderal SE's Data folder and enable Enderal - Weightless MCM.esp. Switch tabs in Mod Configuration > Weightless. Covers items from other mods.",
     "nexusStatus": "published",
@@ -332,12 +332,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 202,
+    "downloads": 204,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
     "shots": [
-      "6554120093735-0"
+      "gallery-6554120093735-303"
     ],
     "note": "Download manually. If another mod already uses version.dll, rename that DLL to version_chain.dll first. Extract this version.dll next to eu4.exe in the game folder, outside the mod folder. Start the game normally.",
     "nexusStatus": "published",
@@ -363,14 +363,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
     "repo": "",
-    "downloads": 178,
+    "downloads": 179,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "236850",
     "shots": [
-      "6554120093734-0",
-      "6554120093734-1",
-      "6554120093734-2"
+      "gallery-6554120093734-203",
+      "gallery-6554120093734-204",
+      "gallery-6554120093734-205"
     ],
     "note": "Install with Vortex or extract dtuner.mod and the dtuner folder into Documents\\Paradox Interactive\\Europa Universalis IV\\mod. Add EU4 Cheat Menu to your active playset in the Paradox launcher. Install over 2.0.0 if updating.",
     "nexusStatus": "published",
@@ -399,14 +399,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 956,
+    "downloads": 959,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
     "shots": [
-      "515396103308-0",
-      "515396103308-1",
-      "515396103308-2"
+      "gallery-515396103308-253297",
+      "gallery-515396103308-253299",
+      "gallery-515396103308-253300"
     ],
     "note": "Install with Vortex or MO2. Needs FOSE 1.2 beta 2 on Fallout 3 1.7.0.3 (Steam 1.7.0.4: Anniversary Patcher first).",
     "nexusStatus": "published",
@@ -435,14 +435,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3399,
+    "downloads": 3406,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
     "shots": [
-      "4943507468609-0",
-      "4943507468609-1",
-      "4943507468609-2"
+      "gallery-4943507468609-1139643",
+      "gallery-4943507468609-1138527",
+      "gallery-4943507468609-1138528"
     ],
     "note": "F4SE plugin for Fallout 4 1.11.240 (F4SE 0.7.9). For 1.10.163 use the 1.10.163 file. Install with your mod manager or extract into the Data folder.",
     "nexusStatus": "published",
@@ -465,14 +465,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2264,
+    "downloads": 2266,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
     "shots": [
-      "558345848831-0",
-      "558345848831-1",
-      "558345848831-2"
+      "gallery-558345848831-624728",
+      "gallery-558345848831-624730",
+      "gallery-558345848831-624732"
     ],
     "note": "Install with Vortex or MO2. Needs xNVSE.",
     "nexusStatus": "published",
@@ -495,12 +495,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 1920,
+    "downloads": 1934,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
     "shots": [
-      "31658203939494-0"
+      "gallery-31658203939494-3948"
     ],
     "note": "Extract into the game folder (creates G1R\\Mods\\Kandro78-AchievementsWithMods), then tick the mod in the Mod Management UI.",
     "nexusStatus": "published",
@@ -531,9 +531,9 @@ const catalog = [
     "category": "Cheat menus",
     "art": "1297900",
     "shots": [
-      "31658203939477-0",
-      "31658203939477-1",
-      "31658203939477-2"
+      "gallery-31658203939477-4171",
+      "gallery-31658203939477-4172",
+      "gallery-31658203939477-4173"
     ],
     "note": "For Gothic 1 Remake 1.1 or later, without UE4SS. Extract into the game folder containing G1R so you get G1R\\Mods\\Kandro78-G1RCheatMenu. In Steam, open the Mod Management UI, tick G1R Cheat Menu and click Start Game.",
     "nexusStatus": "published",
@@ -547,7 +547,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3363
+    "subs": 3369
   },
   {
     "key": "g1r-difficultymenu",
@@ -558,12 +558,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/714",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836299905",
     "repo": "",
-    "downloads": 125,
+    "downloads": 127,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
     "shots": [
-      "31658203939530-0"
+      "gallery-31658203939530-3562"
     ],
     "note": "Change the difficulty during a run with F8. Extract into the game folder, then enable it in the game's Mod Management UI.",
     "nexusStatus": "published",
@@ -577,7 +577,7 @@ const catalog = [
       "Fixed: F8 and the menu's other keys could stop working after the game let go of the hero and took him over again."
     ],
     "steamOK": true,
-    "subs": 151
+    "subs": 153
   },
   {
     "key": "g1r-unofficialpatch",
@@ -588,12 +588,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1675,
+    "downloads": 1679,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
     "shots": [
-      "31658203939516-0"
+      "gallery-31658203939516-3563"
     ],
     "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
     "nexusStatus": "published",
@@ -607,7 +607,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1259
+    "subs": 1264
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -644,14 +644,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1368,
+    "downloads": 1369,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
     "shots": [
-      "43843026157985-0",
-      "43843026157985-1",
-      "43843026157985-2"
+      "gallery-43843026157985-2368",
+      "gallery-43843026157985-2367",
+      "gallery-43843026157985-2369"
     ],
     "note": "Extract into the game folder. Needs game version 1.011 or newer (the game ships BepInEx).",
     "nexusStatus": "published",
@@ -665,7 +665,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 714
+    "subs": 715
   },
   {
     "key": "hades-cheatmenu",
@@ -676,14 +676,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1795,
+    "downloads": 1798,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
     "shots": [
-      "11458972745979-0",
-      "11458972745979-1",
-      "11458972745979-2"
+      "gallery-11458972745979-842",
+      "gallery-11458972745979-843",
+      "gallery-11458972745979-844"
     ],
     "note": "Extract into the Hades Content folder, then run modimporter.exe. Requires ModImporter.",
     "nexusStatus": "published",
@@ -706,14 +706,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1216,
+    "downloads": 1226,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
     "shots": [
-      "27290222198929-0",
-      "27290222198929-1",
-      "27290222198929-2"
+      "gallery-27290222198929-476",
+      "gallery-27290222198929-477",
+      "gallery-27290222198929-478"
     ],
     "note": "Extract into the Hades II game folder. Requires Hell2Modding.",
     "nexusStatus": "published",
@@ -742,7 +742,7 @@ const catalog = [
     "category": "Cheat menus",
     "art": "3109580",
     "shots": [
-      "41064182317061-0"
+      "gallery-41064182317061-22"
     ],
     "note": "Extract into the game folder, close the game and run CheatMenu\\Install.bat. Run it again after every game update. Tested with game #2.1.0d.",
     "nexusStatus": "published",
@@ -765,14 +765,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 1957,
+    "downloads": 1961,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
     "shots": [
-      "3161095932126-0",
-      "3161095932126-1",
-      "3161095932126-2"
+      "gallery-3161095932126-13515",
+      "gallery-3161095932126-13517",
+      "gallery-3161095932126-13518"
     ],
     "note": "Extract into the Kenshi\\mods folder (ends up in mods\\CheatMenu), then tick CheatMenu in the launcher's Mods tab. Requires RE_Kenshi.",
     "nexusStatus": "published",
@@ -797,7 +797,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1580
+    "subs": 1584
   },
   {
     "key": "kcd1-cheatmenu",
@@ -808,14 +808,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6244,
+    "downloads": 6256,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
     "shots": [
-      "9869834848630-0",
-      "9869834848630-1",
-      "9869834848630-2"
+      "gallery-9869834848630-15610",
+      "gallery-9869834848630-15477",
+      "gallery-9869834848630-15478"
     ],
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
     "nexusStatus": "published",
@@ -843,7 +843,7 @@ const catalog = [
     "category": "Utilities",
     "art": "379430",
     "shots": [
-      "9869834848631-0"
+      "gallery-9869834848631-15377"
     ],
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\skip_intro\\mod.manifest. Create Mods if missing. If Mods\\mod_order.txt exists, add skip_intro on its own line.",
     "nexusStatus": "published",
@@ -864,14 +864,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 395,
+    "downloads": 404,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
     "shots": [
-      "9869834848717-0",
-      "9869834848717-1",
-      "9869834848717-2"
+      "gallery-9869834848717-15656",
+      "gallery-9869834848717-15658",
+      "gallery-9869834848717-15659"
     ],
     "note": "Install with Vortex or extract into the game's Mods folder (Mods\\third_person\\mod.manifest). If Mods\\mod_order.txt exists, add third_person on its own line. F9 requires -devmode in Steam > Properties > General > Launch Options.",
     "nexusStatus": "published",
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8170,
+    "downloads": 8204,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -919,7 +919,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10159,
+    "subs": 10187,
     "reviewCompatibility": true
   },
   {
@@ -954,8 +954,8 @@ const catalog = [
     "category": "Gameplay",
     "art": "1771300",
     "shots": [
-      "31293131722569-0",
-      "31293131722569-1"
+      "gallery-31293131722569-25248",
+      "gallery-31293131722569-25249"
     ],
     "note": "First release. Unpack into the game's Mods folder (Mods/stack_merger/mod.manifest) or install with Vortex. Add stack_merger to Mods/mod_order.txt if you have that file.",
     "nexusStatus": "published",
@@ -981,9 +981,9 @@ const catalog = [
     "category": "Gameplay",
     "art": "1771300",
     "shots": [
-      "31293131722632-0",
-      "31293131722632-1",
-      "31293131722632-2"
+      "gallery-31293131722632-25782",
+      "gallery-31293131722632-25783",
+      "gallery-31293131722632-25784"
     ],
     "note": "Install with Vortex or extract into the game's Mods folder (Mods\\third_person\\mod.manifest). If Mods\\mod_order.txt exists, add third_person on its own line. F9 requires -devmode in Steam > Properties > General > Launch Options.",
     "nexusStatus": "published",
@@ -998,7 +998,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1174
+    "subs": 1180
   },
   {
     "key": "magicraft-cheatmenu",
@@ -1009,14 +1009,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 483,
+    "downloads": 488,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
     "shots": [
-      "42606075576323-0",
-      "42606075576323-1",
-      "42606075576323-2"
+      "gallery-42606075576323-12",
+      "gallery-42606075576323-13",
+      "gallery-42606075576323-14"
     ],
     "note": "Everything you need: BepInEx 5.4.23.5 plus the cheat menu. Extract into the Magicraft game folder (next to Magicraft.exe) and press F1 in game.",
     "nexusStatus": "published",
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10092,
+    "downloads": 10146,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1061,7 +1061,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9762
+    "subs": 9797
   },
   {
     "key": "poe1-treeoverlay",
@@ -1097,14 +1097,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2710,
+    "downloads": 2715,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
     "shots": [
-      "2503965934045-0",
-      "2503965934045-1",
-      "2503965934045-2"
+      "gallery-2503965934045-1660",
+      "gallery-2503965934045-1661",
+      "gallery-2503965934045-1662"
     ],
     "note": "Extract into C:\\Users\\<you>\\Zomboid\\mods (ends up in mods\\PZCheatMenu), enable it in the Mods menu, press F8 in game. Build 42.",
     "nexusStatus": "published",
@@ -1119,7 +1119,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 955
+    "subs": 962
   },
   {
     "key": "civ5-cheatmenu",
@@ -1130,14 +1130,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 95,
+    "downloads": 96,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "8930",
     "shots": [
-      "5205500362791-0",
-      "5205500362791-1",
-      "5205500362791-2"
+      "gallery-5205500362791-296",
+      "gallery-5205500362791-298",
+      "gallery-5205500362791-299"
     ],
     "note": "Extract into Documents\\My Games\\Sid Meier's Civilization 5\\MODS. Open MODS in the game, tick Civ5 Cheat Menu, click Next and start or load your game from there.",
     "nexusStatus": "published",
@@ -1160,14 +1160,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9167,
+    "downloads": 9210,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
-      "7318624469664-0",
-      "7318624469664-1",
-      "7318624469664-2"
+      "gallery-7318624469664-2013997",
+      "gallery-7318624469664-1973315",
+      "gallery-7318624469664-2023863"
     ],
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
@@ -1192,12 +1192,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 630,
+    "downloads": 632,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
     "shots": [
-      "7318624468923-0"
+      "gallery-7318624468923-1971220"
     ],
     "note": "Install with your mod manager, or extract into Skyrim Special Edition\\Data and enable Sprint Jump MCM.esp. Requires SKSE64 and Address Library. SkyUI is optional for the settings menu.",
     "nexusStatus": "published",
@@ -1221,14 +1221,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1325,
+    "downloads": 1326,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
     "shots": [
-      "38293928412704-0",
-      "38293928412704-1",
-      "38293928412704-2"
+      "gallery-38293928412704-5843",
+      "gallery-38293928412704-5844",
+      "gallery-38293928412704-5845"
     ],
     "note": "Extract into the game folder (or use Vortex). Press F8 in game.",
     "nexusStatus": "published",
@@ -1243,7 +1243,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 449
+    "subs": 451
   },
   {
     "key": "isaac-cheatmenu",
@@ -1254,14 +1254,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2425,
+    "downloads": 2427,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
     "shots": [
-      "5553392713871-0",
-      "5553392713871-1",
-      "5553392713871-2"
+      "gallery-5553392713871-530",
+      "gallery-5553392713871-529",
+      "gallery-5553392713871-531"
     ],
     "note": "Extract into The Binding of Isaac Rebirth\\mods so you have mods\\cheatmenu\\main.lua. Turn on Cheat Menu in the Mods menu. Enable only one copy if you also have the Steam Workshop version.",
     "nexusStatus": "published",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2248
+    "subs": 2253
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1286,14 +1286,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 773,
+    "downloads": 779,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
     "shots": [
-      "32585916880577-0",
-      "32585916880577-1",
-      "32585916880577-2"
+      "gallery-32585916880577-44858",
+      "gallery-32585916880577-44859",
+      "gallery-32585916880577-44860"
     ],
     "note": "The cheat menu. Needs UE4SS. Install with Vortex, or extract into OblivionRemastered\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
@@ -1322,9 +1322,9 @@ const catalog = [
     "category": "Cheat menus",
     "art": "15436112461830-0",
     "shots": [
-      "15436112461830-0",
-      "15436112461830-1",
-      "15436112461830-2"
+      "gallery-15436112461830-6",
+      "gallery-15436112461830-7",
+      "gallery-15436112461830-8"
     ],
     "note": "Install S4ModApi, then extract the ZIP next to S4_Main.exe. Settlers United deletes plugins on launch. Set Plugins\\S4CheatMenu.asi and Plugins\\S4CheatMenu.ini to read-only in Properties, or launch via Ubisoft Connect or S4_Main.exe.",
     "nexusStatus": "published",
@@ -1348,14 +1348,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2814,
+    "downloads": 2822,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
     "shots": [
-      "4088808881607-0",
-      "4088808881607-1",
-      "4088808881607-2"
+      "gallery-4088808881607-175404",
+      "gallery-4088808881607-175405",
+      "gallery-4088808881607-175406"
     ],
     "note": "﻿For the current Remastered game version. Extract into the game folder (mods\\modCheatMenu), then open \"Cheat Menu\" from the in-game Pause Menu (or add the optional F8 lines to input.settings; Vortex adds them automatically).",
     "nexusStatus": "published",
@@ -1369,7 +1369,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1669
+    "subs": 1677
   },
   {
     "key": "tww3-cheatmenu",
@@ -1380,14 +1380,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 776,
+    "downloads": 780,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
     "shots": [
-      "20259360735656-0",
-      "20259360735656-1",
-      "20259360735656-2"
+      "gallery-20259360735656-5051",
+      "gallery-20259360735656-5052",
+      "gallery-20259360735656-5053"
     ],
     "note": "The cheat menu pack. Extract into the game's data folder or install with Vortex, then enable it in the launcher.",
     "nexusStatus": "published",
@@ -1401,7 +1401,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3020
+    "subs": 3036
   },
   {
     "key": "underrail-cheatmenu",
@@ -1417,9 +1417,9 @@ const catalog = [
     "category": "Cheat menus",
     "art": "250520",
     "shots": [
-      "12597139079209-0",
-      "12597139079209-1",
-      "12597139079209-2"
+      "gallery-12597139079209-372",
+      "gallery-12597139079209-403",
+      "gallery-12597139079209-406"
     ],
     "note": "Extract into the Underrail folder (next to underrail.exe), start the game with UnderrailCheats.exe, press F8 in game. Updating from 1.1.0 or older: delete the old 0Harmony.dll next to underrail.exe.",
     "nexusStatus": "published",
@@ -1447,9 +1447,9 @@ const catalog = [
     "category": "Cheat menus",
     "art": "3265700",
     "shots": [
-      "39290360823821-0",
-      "39290360823821-1",
-      "39290360823821-2"
+      "gallery-39290360823821-62",
+      "gallery-39290360823821-60",
+      "gallery-39290360823821-61"
     ],
     "note": "Extract everything into the game folder, next to \"Vampire Crawlers.exe\". BepInEx 6 is included. The first start takes 1-3 minutes while BepInEx sets itself up.",
     "nexusStatus": "published",
@@ -1474,14 +1474,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1817,
+    "downloads": 1827,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
     "shots": [
-      "18893561135235-0",
-      "18893561135235-1",
-      "18893561135235-2"
+      "gallery-18893561135235-669",
+      "gallery-18893561135235-670",
+      "gallery-18893561135235-671"
     ],
     "note": "BepInEx 6 IL2CPP plus the cheat menu. Extract next to VampireSurvivors.exe. First start: a console window shows setup progress for 1-3 minutes before the game opens. Wait for it. Then press F1.",
     "nexusStatus": "published",
@@ -1505,14 +1505,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 807,
+    "downloads": 811,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
     "shots": [
-      "25280177504676-0",
-      "25280177504676-1",
-      "25280177504676-2"
+      "gallery-25280177504676-2531",
+      "gallery-25280177504676-2533",
+      "gallery-25280177504676-2534"
     ],
     "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
     "nexusStatus": "published",
@@ -1535,14 +1535,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1433,
+    "downloads": 1453,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
-      "5978594478506-0",
-      "5978594478506-1",
-      "5978594478506-2"
+      "gallery-5978594478506-18007",
+      "gallery-5978594478506-18008",
+      "gallery-5978594478506-18015"
     ],
     "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
     "nexusStatus": "published",
@@ -1566,14 +1566,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 445,
+    "downloads": 455,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
     "shots": [
-      "2070174238528-0",
-      "2070174238528-1",
-      "2070174238528-2"
+      "gallery-2070174238528-13220",
+      "gallery-2070174238528-13221",
+      "gallery-2070174238528-13222"
     ],
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
@@ -1597,12 +1597,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 335,
+    "downloads": 340,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
     "shots": [
-      "605590393516-0"
+      "gallery-605590393516-59492"
     ],
     "note": "Extract into <Dragon Age II folder>\\packages\\core\\override.",
     "nexusStatus": "published",
@@ -1628,14 +1628,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 141,
+    "downloads": 147,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
-      "605590393517-0",
-      "605590393517-1",
-      "605590393517-2"
+      "gallery-605590393517-59494",
+      "gallery-605590393517-59495",
+      "gallery-605590393517-59496"
     ],
     "note": "Right-click the ZIP, open Properties and tick Unblock if shown. Extract into the Dragon Age II game folder so you have bin_ship\\dinput8.dll and packages\\core\\override\\DA2 Cheat Menu. Load a save and press F8.",
     "nexusStatus": "published",
@@ -1663,9 +1663,9 @@ const catalog = [
     "category": "Gameplay",
     "art": "1297900",
     "shots": [
-      "31658203939575-0",
-      "31658203939575-1",
-      "31658203939575-2"
+      "gallery-31658203939575-4201",
+      "gallery-31658203939575-4202",
+      "gallery-31658203939575-4203"
     ],
     "note": "A first-person view for Gothic 1 Remake. F4 switches between the hero's eyes and the game's camera. Extract into the game folder, tick it once in the Mod Management UI, then start the game as usual.",
     "nexusStatus": "published",
@@ -1680,7 +1680,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 80
+    "subs": 88
   },
   {
     "key": "lotf2023-cheatmenu",
@@ -1691,14 +1691,14 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 126,
+    "downloads": 135,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
-      "24923695218823-0",
-      "24923695218823-1",
-      "24923695218823-2"
+      "gallery-24923695218823-773",
+      "gallery-24923695218823-774",
+      "gallery-24923695218823-775"
     ],
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
@@ -1722,12 +1722,12 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 30,
+    "downloads": 37,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
     "shots": [
-      "605590393522-0"
+      "gallery-605590393522-59525"
     ],
     "note": "Copy the \"DA2 Restored Content\" folder to packages\\core\\override inside your Dragon Age II install folder. Create \"override\" if it is missing. Requires Dragon Age II 1.04. No DLC or Community Patch required.",
     "nexusStatus": "published",
@@ -1743,4 +1743,4 @@ const catalog = [
     ]
   }
 ];
-const checked = "2026-12-21";
+const checked = "2026-12-22";
