@@ -3,13 +3,13 @@ const catalog = [
     "key": "k78-cheathub",
     "game": "Windows 10 and 11",
     "title": "K78 Cheat Hub",
-    "version": "1.9.0",
-    "date": "2026-12-20",
+    "version": "1.9.1",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 312,
-    "scan": "quarantined",
+    "scan": "unverified",
     "category": "Trainer",
     "art": "0",
     "shots": [
@@ -19,18 +19,19 @@ const catalog = [
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-20T19:25:17Z",
+      "2026-12-22T07:15:10Z",
       3,
-      4,
+      5,
       3
     ],
     "changes": [
-      "Press Play in the Hub to start Dark Souls III offline, even with Auto-connect off. Steam can stay online. Your saved Launch Setting stays the same.\n\nCheck for Offline on the title screen. If the Hub can't confirm it, you'll see a warning and Auto-connect will skip that session.\n\nConnecting to an already running game leaves its login options unchanged. To play online again, close DS3 and launch it outside the Hub without the standalone Cheat Menu.\n\nFixed an error that could appear when the Play button regained focus after closing a game.\r\n\r\nSHA-256: e2a0e2c1c07e330a10a4cd05c6373f65b31b0295a81476e62fdec6af84b48d4c"
+      "Fixes for Vampire Survivors, Vampire Crawlers, Skyrim and Kingdom Come: Deliverance, plus new options for three games.\n\n**Vampire Survivors** (Cheat Menu 1.11.0)\n- Fixed: the Profile cheats (gold, unlocks, relics, bestiary) said \"Your save isn't loaded yet\" in the main menu\n- New Characters group: change a character's starting weapon, adept weapons, starting arcanas, Survarots, base stats and level-up bonus. Edits last until you close the game\n- Weapon and passive slots in steps of 1, 10 and 100, skip 1, 5 or 10 minutes, +100,000 gold for the run\n- Complete every adventure\n\n**Vampire Crawlers** (Cheat Menu 1.2.1)\n- Win every fight now works on every floor, including dungeons that switch the bomb off\n- The overkill coin multiplier no longer counts twice\n- Unlock everything tells you when a step failed\n\n**Mount & Blade II: Bannerlord** (Cheat Menu 2.1.0)\n- Boost Target: give skill XP, skills, levels and points to one companion or adult family member, or to all of them\n\n**Dragon Age: Origins** (Cheat Menu 1.0.17)\n- Unlimited ammunition without unlimited potions\n\n**Skyrim Special Edition**\n- The Black Book rewards of Epistolary Acumen and The Sallow Regent now work\n\n**Kingdom Come: Deliverance**\n- Cure everything also ends the invincibility from the Test Potion\n\n**Other changes**\n- Kenshi's Balance and saved spots texts are translated into all 11 languages\n- The hub and both injectors now show their name, version and publisher in the Windows file details\n\nSHA-256: 62bf2c579bc1fa64f25674c86250ba5c6c0f5f6857083608f3a58e1c8c18676a"
     ],
     "githubOK": true,
     "githubDownloads": 374,
-    "githubVersion": "1.9.0",
-    "endorsements": 3
+    "githubVersion": "1.9.1",
+    "endorsements": 3,
+    "reviewCompatibility": true
   },
   {
     "key": "brotato-cheatmenu",
@@ -55,7 +56,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2810,
+    "subs": 2811,
     "favorites": 128
   },
   {
@@ -67,7 +68,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 2942,
+    "downloads": 2943,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -98,7 +99,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1979,
+    "downloads": 1982,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -469,7 +470,7 @@ const catalog = [
     "changes": [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
-    "endorsements": 67
+    "endorsements": 68
   },
   {
     "key": "fnv-cheatmenu",
@@ -565,7 +566,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3370,
+    "subs": 3371,
     "endorsements": 21,
     "favorites": 120
   },
@@ -629,7 +630,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1265,
+    "subs": 1266,
     "endorsements": 37,
     "favorites": 62
   },
@@ -704,7 +705,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1800,
+    "downloads": 1802,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -796,7 +797,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 1961,
+    "downloads": 1962,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -828,7 +829,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1593,
+    "subs": 1594,
     "endorsements": 23,
     "favorites": 120
   },
@@ -841,7 +842,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6274,
+    "downloads": 6275,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
@@ -900,7 +901,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 410,
+    "downloads": 411,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -931,7 +932,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8220,
+    "downloads": 8229,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -956,10 +957,10 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10213,
+    "subs": 10225,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 697
+    "favorites": 698
   },
   {
     "key": "kcd2-skiplogos",
@@ -1039,7 +1040,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1182,
+    "subs": 1183,
     "endorsements": 11,
     "favorites": 152
   },
@@ -1083,7 +1084,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10166,
+    "downloads": 10167,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1105,7 +1106,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9813,
+    "subs": 9815,
     "endorsements": 88,
     "favorites": 561
   },
@@ -1209,7 +1210,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9227,
+    "downloads": 9249,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1231,7 +1232,7 @@ const catalog = [
       "They now work together, also with a reward you chose in the book itself. Rewards you added with an earlier version start working after the update.",
       "Fixed a perk being lost after you turned it off and on again on the Perks page without closing the menu."
     ],
-    "endorsements": 133,
+    "endorsements": 134,
     "reviewCompatibility": true
   },
   {
@@ -1329,7 +1330,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2258,
+    "subs": 2259,
     "endorsements": 11,
     "favorites": 90
   },
@@ -1461,7 +1462,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3048,
+    "subs": 3049,
     "endorsements": 10,
     "favorites": 118
   },
@@ -1474,7 +1475,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 912,
+    "downloads": 913,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -1572,7 +1573,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 815,
+    "downloads": 816,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -1765,7 +1766,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 135,
+    "downloads": 137,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
