@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 310,
+    "downloads": 312,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
@@ -28,7 +28,7 @@ const catalog = [
       "Press Play in the Hub to start Dark Souls III offline, even with Auto-connect off. Steam can stay online. Your saved Launch Setting stays the same.\n\nCheck for Offline on the title screen. If the Hub can't confirm it, you'll see a warning and Auto-connect will skip that session.\n\nConnecting to an already running game leaves its login options unchanged. To play online again, close DS3 and launch it outside the Hub without the standalone Cheat Menu.\n\nFixed an error that could appear when the Play button regained focus after closing a game.\r\n\r\nSHA-256: e2a0e2c1c07e330a10a4cd05c6373f65b31b0295a81476e62fdec6af84b48d4c"
     ],
     "githubOK": true,
-    "githubDownloads": 369,
+    "githubDownloads": 373,
     "githubVersion": "1.9.0"
   },
   {
@@ -54,7 +54,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2806
+    "subs": 2807
   },
   {
     "key": "cp2077-cheatmenu",
@@ -95,7 +95,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 1970,
+    "downloads": 1974,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -159,7 +159,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1138",
     "steam": "",
     "repo": "",
-    "downloads": 365,
+    "downloads": 366,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -272,7 +272,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1511,
+    "downloads": 1513,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -399,7 +399,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 959,
+    "downloads": 960,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -435,7 +435,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3406,
+    "downloads": 3407,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -465,7 +465,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2266,
+    "downloads": 2269,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -547,7 +547,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3369
+    "subs": 3370
   },
   {
     "key": "g1r-difficultymenu",
@@ -607,7 +607,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1264
+    "subs": 1265
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -633,7 +633,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 235
+    "subs": 236
   },
   {
     "key": "gk2-cheatmenu",
@@ -644,7 +644,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1369,
+    "downloads": 1371,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -665,7 +665,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 715
+    "subs": 716
   },
   {
     "key": "hades-cheatmenu",
@@ -706,7 +706,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1226,
+    "downloads": 1227,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -797,19 +797,19 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1584
+    "subs": 1587
   },
   {
     "key": "kcd1-cheatmenu",
     "game": "Kingdom Come: Deliverance",
     "title": "Cheat Menu",
-    "version": "1.18.0",
-    "date": "2026-12-20",
+    "version": "1.18.1",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6256,
-    "scan": "cleared",
+    "downloads": 6265,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
     "shots": [
@@ -820,14 +820,15 @@ const catalog = [
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-20T14:10:47Z",
+      "2026-12-22T04:45:20Z",
       8,
-      9,
+      10,
       0
     ],
     "changes": [
-      "Added Weather to the World tab. Click to cycle through Auto, Rain and Clear. Clear stops the rain even when the sky stays cloudy. Auto hands control back to the game."
-    ]
+      "Cure Everything on the Henry tab now removes the lasting effect of Test Potion: Invincible. Load the affected save, press F8 and click Cure Everything once."
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "kcd1-skiplogos",
@@ -864,7 +865,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 404,
+    "downloads": 407,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -894,7 +895,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8204,
+    "downloads": 8208,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -919,7 +920,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10187,
+    "subs": 10204,
     "reviewCompatibility": true
   },
   {
@@ -998,7 +999,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1180
+    "subs": 1182
   },
   {
     "key": "magicraft-cheatmenu",
@@ -1009,7 +1010,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 488,
+    "downloads": 489,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1039,7 +1040,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10146,
+    "downloads": 10153,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1061,7 +1062,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9797
+    "subs": 9801
   },
   {
     "key": "poe1-treeoverlay",
@@ -1097,7 +1098,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2715,
+    "downloads": 2716,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1119,7 +1120,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 962
+    "subs": 961
   },
   {
     "key": "civ5-cheatmenu",
@@ -1160,7 +1161,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9210,
+    "downloads": 9214,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1192,7 +1193,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 632,
+    "downloads": 633,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1243,7 +1244,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 451
+    "subs": 452
   },
   {
     "key": "isaac-cheatmenu",
@@ -1254,7 +1255,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2427,
+    "downloads": 2429,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1348,7 +1349,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2822,
+    "downloads": 2823,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -1369,7 +1370,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1677
+    "subs": 1680
   },
   {
     "key": "tww3-cheatmenu",
@@ -1380,7 +1381,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 780,
+    "downloads": 781,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -1401,7 +1402,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3036
+    "subs": 3039
   },
   {
     "key": "underrail-cheatmenu",
@@ -1505,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 811,
+    "downloads": 812,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -1535,7 +1536,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1453,
+    "downloads": 1456,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -1597,7 +1598,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 340,
+    "downloads": 341,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
