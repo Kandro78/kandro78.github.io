@@ -829,7 +829,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1594,
+    "subs": 1595,
     "endorsements": 23,
     "favorites": 120
   },
