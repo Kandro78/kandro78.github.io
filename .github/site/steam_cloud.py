@@ -78,16 +78,62 @@ def encode(records):
     if len(raw)>4000000:raise ValueError('Inventory too large')
     return 'z:'+base64.b64encode(zlib.compress(raw,9)).decode()
 
-def run():
-    data=json.JSONDecoder().raw_decode(Path('catalog.js').read_text(encoding='utf8').split(' = ',1)[1])[0]
-    ids={m['steam'].split('=')[-1] for m in data if m.get('steam')}
-    try:ids.update(discovery.workshop_profile())
-    except requests.RequestException:pass
-    items=release_watch.details(sorted(ids))
-    state=signatures.load_state()
-    now=int(time.time())
-    pending=[i for i in items if wanted(i,state,now)]
-    pending.sort(key=lambda i:i['publishedfileid'] in state.get('cloud',{}))
+def install(client):
+    subprocess.run(['bash','-ec', '''set -o pipefail
+sudo apt-get -qq update > /dev/null
+sudo apt-get install -qq -y lib32gcc-s1 lib32stdc++6 > /dev/null
+curl -fsSL --retry 2 --max-time 60 https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar -xz'''],cwd=client,timeout=140,check=True)
+
+def signed_client():
+    return Path(os.environ['RUNNER_TEMP'])/'workshop-client'
+
+def requested_items(value):
+    items=json.loads(value)
+    if not isinstance(items,dict) or not 1<=len(items)<=24:raise ValueError('Invalid Workshop request')
+    if not all(isinstance(n,str) and re.fullmatch(r'[1-9][0-9]{0,19}',n)
+               for pair in items.items() for n in pair):raise ValueError('Invalid Workshop IDs')
+    return items
+
+def download(client,selected,session=None):
+    account='anonymous'
+    config=client/'config'/'config.vdf'
+    if session:
+        account,encoded=session
+        if not re.fullmatch(r'[a-zA-Z0-9_]{2,64}',account) or not encoded:
+            raise ValueError('SteamCMD sign-in is not configured')
+        config.parent.mkdir(exist_ok=True)
+    env={k:os.environ[k] for k in ('PATH','LANG','LC_ALL') if k in os.environ}
+    env['HOME']=str(client)
+    try:
+        if session:
+            with config.open('xb') as f:
+                config.chmod(0o600)
+                f.write(base64.b64decode(encoded,validate=True))
+        args=['timeout','210','./steamcmd.sh','+force_install_dir',str(client/'content'),'+login',account]
+        for item in selected:
+            args.extend(['+workshop_download_item',str(item['consumer_app_id']),item['publishedfileid'],'validate'])
+        subprocess.run([*args,'+quit'],cwd=client,env=env,stdin=subprocess.DEVNULL,
+                       stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=225)
+    finally:
+        if session:config.unlink(missing_ok=True)
+
+def run(signed=False):
+    session=None
+    if signed:
+        session=(os.environ.pop('STEAM_ACCOUNT',''),os.environ.pop('STEAM_CONFIG',''))
+        requested=requested_items(os.environ['REQUESTED_ITEMS'])
+        pending=[i for i in release_watch.details(sorted(requested))
+                 if wanted(i,{},0) and requested.get(i['publishedfileid'])==str(i['hcontent_file'])]
+    else:
+        data=json.JSONDecoder().raw_decode(Path('catalog.js').read_text(encoding='utf8').split(' = ',1)[1])[0]
+        ids={m['steam'].split('=')[-1] for m in data if m.get('steam')}
+        try:ids.update(discovery.workshop_profile())
+        except requests.RequestException:pass
+        items=release_watch.details(sorted(ids))
+        state=signatures.load_state()
+        now=float('inf') if os.getenv('RETRY_WORKSHOP')=='true' else int(time.time())
+        pending=[i for i in items if wanted(i,state,now)]
+        pending.sort(key=lambda i:i['publishedfileid'] in state.get('cloud',{}))
     if not pending:
         print('No Workshop downloads due')
         return
@@ -99,15 +145,9 @@ def run():
             budget-=int(item['file_size'])
     records={}
     with tempfile.TemporaryDirectory() as tmp:
-        client=Path(tmp)
-        subprocess.run(['bash','-ec', '''set -o pipefail
-sudo apt-get -qq update > /dev/null
-sudo apt-get install -qq -y lib32gcc-s1 lib32stdc++6 > /dev/null
-curl -fsSL --retry 2 --max-time 60 https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz | tar -xz'''],cwd=tmp,timeout=140,check=True)
-        args=['./steamcmd.sh','+force_install_dir',str(client/'content'),'+login','anonymous']
-        for item in selected:
-            args.extend(['+workshop_download_item',str(item['consumer_app_id']),item['publishedfileid'],'validate'])
-        subprocess.run(['timeout','210',*args,'+quit'],cwd=tmp,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT,timeout=225)
+        client=signed_client() if signed else Path(tmp)
+        if not signed:install(client)
+        download(client,selected,session)
         for item in selected:
             uid=item['publishedfileid']
             try:
@@ -118,6 +158,25 @@ curl -fsSL --retry 2 --max-time 60 https://steamcdn-a.akamaihd.net/client/instal
                 print('Workshop download unavailable',uid,type(err).__name__)
                 result=dict(content=str(item['hcontent_file']),unavailable=True)
             records[uid]=result
-    with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('records='+encode(records),file=f)
+    unavailable={uid:r['content'] for uid,r in records.items() if r.get('unavailable')}
+    with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+        print('records='+encode(records),file=f)
+        if unavailable and not signed:print('unavailable='+json.dumps(unavailable,separators=(',',':')),file=f)
+    if signed and unavailable:
+        print('::warning::Some Steam items remain unavailable. Check account access and SteamCMD login validity.')
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import sys,shutil
+    if '--install' in sys.argv:
+        client=signed_client()
+        client.mkdir(mode=0o700)
+        install(client)
+    elif '--signed' in sys.argv:
+        try:
+            run(True)
+        except Exception:
+            print('::error::SteamCMD retry failed. Check sign-in and item permissions.')
+            sys.exit(1)
+        finally:
+            shutil.rmtree(signed_client(),ignore_errors=True)
+    else:run()

@@ -5,6 +5,10 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      retry_workshop:
+        type: boolean
+        description: Recheck pending public Steam content before the next daily retry
+        default: false
       workshop:
         type: string
         description: Optional fingerprints from the Workshop release task
@@ -30,6 +34,7 @@ jobs:
     timeout-minutes: 8
     outputs:
       records: ${{ steps.reader.outputs.records }}
+      unavailable: ${{ steps.reader.outputs.unavailable }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -40,11 +45,41 @@ jobs:
           python-version: '3.13'
       - name: Verify public Steam Workshop files
         id: reader
+        env:
+          RETRY_WORKSHOP: ${{ inputs.retry_workshop }}
         run: |
           pip install --disable-pip-version-check -q requests==2.34.2 pillow==13.0.0
           python -u .github/site/steam_cloud.py
-  build:
+  signed_workshop:
     needs: workshop
+    if: github.ref == 'refs/heads/main' && vars.K78_STEAM_ENABLED == 'true' && needs.workshop.outputs.unavailable != ''
+    environment: steam-workshop
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 8
+    outputs:
+      records: ${{ steps.reader.outputs.records }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Prepare isolated SteamCMD
+        run: |
+          pip install --disable-pip-version-check -q requests==2.34.2 pillow==13.0.0
+          python .github/site/steam_cloud.py --install
+      - name: Retry unavailable public Workshop items
+        id: reader
+        env:
+          REQUESTED_ITEMS: ${{ needs.workshop.outputs.unavailable }}
+          STEAM_ACCOUNT: ${{ secrets.STEAM_ACCOUNT }}
+          STEAM_CONFIG: ${{ secrets.STEAM_CONFIG }}
+        run: python .github/site/steam_cloud.py --signed
+  build:
+    needs: [workshop, signed_workshop]
     if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.K78_CLOUD == 'enabled') }}
     runs-on: ubuntu-latest
     timeout-minutes: 18
@@ -71,6 +106,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           WORKSHOP_INVENTORIES: ${{ inputs.workshop }}
           CLOUD_INVENTORIES: ${{ needs.workshop.outputs.records }}
+          SIGNED_INVENTORIES: ${{ needs.signed_workshop.outputs.records }}
           MODE: ${{ inputs.poll && 'poll' || 'refresh' }}
         run: python -u tools/sync.py
       - name: Build, test in Chrome and package
@@ -102,7 +138,7 @@ jobs:
           git push origin HEAD:main
   deploy:
     needs: build
-    if: needs.build.outputs.deploy == 'true' && !inputs.preview
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.build.outputs.deploy == 'true' && !inputs.preview }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:

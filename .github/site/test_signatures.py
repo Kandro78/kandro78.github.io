@@ -135,6 +135,34 @@ class ReleaseScanner(unittest.TestCase):
         sig.queue_workshop(mod,newer,dict(entry,content='77'),None,self.db,self.state,jobs,300)
         self.assertEqual(len(jobs),1)
 
+    def test_signed_workshop_isolation(self):
+        import steam_cloud as cloud,base64,os,tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        from subprocess import DEVNULL
+        item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
+                  consumer_app_id=65,hcontent_file='44',time_updated=1800000000,file_size=50)
+        with tempfile.TemporaryDirectory(dir='.') as tmp:
+            path=Path(tmp).resolve()
+            config=path/'config/config.vdf'
+            fake=base64.b64encode(b'test fixture').decode()
+            def execute(args,**kw):
+                self.assertEqual(config.read_bytes(),b'test fixture')
+                self.assertNotIn(fake,args)
+                self.assertNotIn('STEAM_CONFIG',kw['env'])
+                self.assertNotIn('GITHUB_OUTPUT',kw['env'])
+                for stream in ['stdin','stdout','stderr']:self.assertEqual(kw[stream],DEVNULL)
+                raise TimeoutError()
+            with patch.object(cloud.subprocess,'run',execute):
+                with self.assertRaises(TimeoutError):cloud.download(path,[item],('fixture',fake))
+            self.assertFalse(config.exists())
+            with patch.dict(os.environ,dict(REQUESTED_ITEMS='{"12345":"44"}')), \
+                patch.object(cloud.release_watch,'details',return_value=[dict(item,hcontent_file='45'),dict(item,visibility=2)]), \
+                patch.object(cloud,'download') as mock:
+                cloud.run(True)
+                mock.assert_not_called()
+        with self.assertRaises(ValueError):cloud.requested_items('{"12345":"+quit"}')
+
     def test_workshop_discovery(self):
         item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
                   title='Fog Lights',consumer_app_id=65,time_updated=1700000000)

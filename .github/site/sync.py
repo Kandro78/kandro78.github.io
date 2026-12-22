@@ -114,6 +114,9 @@ except requests.RequestException as exc:
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
 workshop=signatures.workshop_input(os.getenv('WORKSHOP_INVENTORIES'))
 cloud=signatures.workshop_input(os.getenv('CLOUD_INVENTORIES'))
+for uid,record in signatures.workshop_input(os.getenv('SIGNED_INVENTORIES')).items():
+    if cloud.get(uid,{}).get('unavailable') and not record.get('unavailable'):
+        cloud[uid]=record
 ids=sorted(set(steam)|set(profile)|set(workshop)|set(cloud))
 details=release_watch.details(ids)
 
