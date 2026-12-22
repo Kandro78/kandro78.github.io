@@ -1525,7 +1525,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9822,
+    "subs": 9821,
     "endorsements": 88,
     "favorites": 561,
     "uniqueDownloads": 5515,
