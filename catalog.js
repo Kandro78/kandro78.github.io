@@ -32,7 +32,14 @@ const catalog = [
     "githubVersion": "1.9.1",
     "endorsements": 3,
     "reviewCompatibility": true,
-    "uniqueDownloads": 264
+    "uniqueDownloads": 264,
+    "features": [
+      "Teleport",
+      "Waypoints",
+      "Interactive map",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "brotato-cheatmenu",
@@ -57,8 +64,23 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2813,
-    "favorites": 128
+    "subs": 2815,
+    "favorites": 128,
+    "steamUpdated": 1797166004,
+    "features": [
+      "God mode",
+      "Weapons",
+      "Level up",
+      "Stats",
+      "Achievements",
+      "Difficulty",
+      "Game speed",
+      "Resources",
+      "Bosses",
+      "One hit kills",
+      "Rerolls",
+      "Translations"
+    ]
   },
   {
     "key": "cp2077-cheatmenu",
@@ -90,7 +112,24 @@ const catalog = [
       "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2224
+    "uniqueDownloads": 2224,
+    "features": [
+      "God mode",
+      "Unlimited stamina",
+      "Infinite ammo",
+      "Teleport",
+      "Item browser",
+      "Crafting",
+      "Skills",
+      "Perks",
+      "Attributes",
+      "Double jump",
+      "One hit kills",
+      "Health",
+      "Stamina",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "dao-cheatmenu",
@@ -102,7 +141,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 1977,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
     "shots": [
@@ -125,7 +164,23 @@ const catalog = [
     ],
     "endorsements": 30,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1038
+    "uniqueDownloads": 1038,
+    "features": [
+      "God mode",
+      "Unlimited mana",
+      "Inventory",
+      "Crafting",
+      "Gold",
+      "Experience",
+      "Stats",
+      "Companions",
+      "Quests",
+      "One hit kills",
+      "Stamina",
+      "Revive",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "enderal-cheatmenu",
@@ -157,7 +212,31 @@ const catalog = [
       "The title above the item lists in the F8 menu no longer runs into the scroll-up arrow (all languages). The scroll arrows now sit at the right end of the list, and long titles shrink to fit."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 303
+    "uniqueDownloads": 303,
+    "features": [
+      "Unlimited health",
+      "Inventory",
+      "Carry weight",
+      "Weapons",
+      "Armor",
+      "Crafting",
+      "Gold",
+      "Skills",
+      "Level up",
+      "Experience",
+      "Perks",
+      "Stats",
+      "Game speed",
+      "Movement speed",
+      "No fall damage",
+      "Jump height",
+      "Health",
+      "Stamina",
+      "Weightless",
+      "Water breathing",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "enderal-fasttravel",
@@ -185,7 +264,12 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 9,
-    "uniqueDownloads": 311
+    "uniqueDownloads": 311,
+    "features": [
+      "Fast travel",
+      "Map markers",
+      "Experience"
+    ]
   },
   {
     "key": "enderal-lootgoblin",
@@ -218,7 +302,16 @@ const catalog = [
       "New \"Jewelry\" switch for rings, necklaces and circlets (they used to be under Equipment)."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 68
+    "uniqueDownloads": 68,
+    "features": [
+      "Inventory",
+      "Equipment",
+      "Weapons",
+      "Crafting",
+      "Gold",
+      "Quests",
+      "Weightless"
+    ]
   },
   {
     "key": "enderal-passiveregen",
@@ -246,7 +339,13 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 8,
-    "uniqueDownloads": 249
+    "uniqueDownloads": 249,
+    "features": [
+      "Perks",
+      "Sprint",
+      "Health",
+      "Stamina"
+    ]
   },
   {
     "key": "enderal-plantvacuum",
@@ -278,7 +377,14 @@ const catalog = [
       "Coin purses have their own switch: Mod Configuration > Plant Vacuum > Coin purses (or IncludeCoinPurses in PlantVacuum.ini). Turning it off keeps purses out while herbs are still picked. Chests and other containers are never opened."
     ],
     "endorsements": 5,
-    "uniqueDownloads": 93
+    "uniqueDownloads": 93,
+    "features": [
+      "Inventory",
+      "Weapons",
+      "Armor",
+      "Gold",
+      "Units"
+    ]
   },
   {
     "key": "enderal-sprintjump",
@@ -309,7 +415,14 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1275
+    "uniqueDownloads": 1275,
+    "features": [
+      "First person",
+      "Third person",
+      "Jump height",
+      "Sprint",
+      "Stamina"
+    ]
   },
   {
     "key": "enderal-weightless",
@@ -342,7 +455,15 @@ const catalog = [
       "The 1.0.0 plugin files remain available as classic optional files for setups without SKSE."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 238
+    "uniqueDownloads": 238,
+    "features": [
+      "Inventory",
+      "Carry weight",
+      "Equipment",
+      "Weapons",
+      "Crafting",
+      "Weightless"
+    ]
   },
   {
     "key": "eu4-achievement-enabler",
@@ -375,7 +496,10 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 179
+    "uniqueDownloads": 179,
+    "features": [
+      "Achievements"
+    ]
   },
   {
     "key": "eu4-cheatmenu",
@@ -414,7 +538,19 @@ const catalog = [
     "subs": 282,
     "endorsements": 1,
     "favorites": 10,
-    "uniqueDownloads": 152
+    "uniqueDownloads": 152,
+    "features": [
+      "God mode",
+      "Gold",
+      "Achievements",
+      "Difficulty",
+      "Resources",
+      "Units",
+      "Recruitment",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1794165908
   },
   {
     "key": "fo3-cheatmenu",
@@ -452,7 +588,25 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 722
+    "uniqueDownloads": 722,
+    "features": [
+      "God mode",
+      "Unlimited ammo",
+      "Teleport",
+      "Map markers",
+      "Carry weight",
+      "Skill points",
+      "Skills",
+      "Level up",
+      "Perks",
+      "Stats",
+      "Time of day",
+      "Movement speed",
+      "Free camera",
+      "Jump height",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "fo4-cheatmenu",
@@ -484,7 +638,27 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 68,
-    "uniqueDownloads": 1792
+    "uniqueDownloads": 1792,
+    "features": [
+      "God mode",
+      "Unlimited ammo",
+      "Teleport",
+      "Fast travel",
+      "Map markers",
+      "Carry weight",
+      "Level up",
+      "Perks",
+      "Stats",
+      "Weather",
+      "Movement speed",
+      "Jump height",
+      "Sprint",
+      "Hunger",
+      "Thirst",
+      "No clip",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "fnv-cheatmenu",
@@ -516,7 +690,27 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1353
+    "uniqueDownloads": 1353,
+    "features": [
+      "God mode",
+      "Unlimited ammo",
+      "Teleport",
+      "Map markers",
+      "Carry weight",
+      "Skill points",
+      "Skills",
+      "Level up",
+      "Perks",
+      "Stats",
+      "Time of day",
+      "Movement speed",
+      "Free camera",
+      "Jump height",
+      "Hunger",
+      "Thirst",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "g1r-achievementswithmods",
@@ -550,7 +744,11 @@ const catalog = [
     "subs": null,
     "endorsements": 36,
     "favorites": null,
-    "uniqueDownloads": 1588
+    "uniqueDownloads": 1588,
+    "features": [
+      "Weapons",
+      "Achievements"
+    ]
   },
   {
     "key": "g1r-cheatmenu",
@@ -585,7 +783,36 @@ const catalog = [
     "subs": 3372,
     "endorsements": 21,
     "favorites": 120,
-    "uniqueDownloads": 1316
+    "uniqueDownloads": 1316,
+    "features": [
+      "God mode",
+      "Infinite mana",
+      "Teleport",
+      "Map markers",
+      "Crafting",
+      "Skills",
+      "Experience",
+      "Attributes",
+      "Stats",
+      "Companions",
+      "Quests",
+      "Achievements",
+      "Difficulty",
+      "Time of day",
+      "Weather",
+      "Game speed",
+      "No fall damage",
+      "Jump height",
+      "Resources",
+      "One hit kills",
+      "Health",
+      "Lockpicking",
+      "Stealth",
+      "Revive",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797875057
   },
   {
     "key": "g1r-difficultymenu",
@@ -618,7 +845,14 @@ const catalog = [
     "subs": 152,
     "endorsements": 1,
     "favorites": 6,
-    "uniqueDownloads": 115
+    "uniqueDownloads": 115,
+    "features": [
+      "Experience",
+      "Achievements",
+      "Difficulty",
+      "Translations"
+    ],
+    "steamUpdated": 1797180215
   },
   {
     "key": "g1r-unofficialpatch",
@@ -651,7 +885,16 @@ const catalog = [
     "subs": 1265,
     "endorsements": 37,
     "favorites": 62,
-    "uniqueDownloads": 826
+    "uniqueDownloads": 826,
+    "features": [
+      "Reputation",
+      "Followers",
+      "Quests",
+      "Achievements",
+      "Difficulty",
+      "Translations"
+    ],
+    "steamUpdated": 1797866936
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -680,7 +923,8 @@ const catalog = [
     "subs": 236,
     "endorsements": null,
     "favorites": 19,
-    "uniqueDownloads": null
+    "uniqueDownloads": null,
+    "steamUpdated": 1797767347
   },
   {
     "key": "gk2-cheatmenu",
@@ -715,7 +959,24 @@ const catalog = [
     "subs": 717,
     "endorsements": 14,
     "favorites": 39,
-    "uniqueDownloads": 1030
+    "uniqueDownloads": 1030,
+    "features": [
+      "God mode",
+      "Fast travel",
+      "Inventory",
+      "Crafting",
+      "Money",
+      "Reputation",
+      "Achievements",
+      "Time of day",
+      "Weather",
+      "Game speed",
+      "Resources",
+      "Stamina",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797690348
   },
   {
     "key": "hades-cheatmenu",
@@ -726,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1805,
+    "downloads": 1806,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -747,7 +1008,14 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1529
+    "uniqueDownloads": 1530,
+    "features": [
+      "Weapons",
+      "Resources",
+      "Rerolls",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "hades2-cheatmenu",
@@ -780,7 +1048,13 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1050
+    "uniqueDownloads": 1050,
+    "features": [
+      "Weapons",
+      "Gold",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "standsurvivors-cheatmenu",
@@ -810,7 +1084,17 @@ const catalog = [
       "New switch \"Keep cheats on after a restart\" at the bottom of the menu: god mode, one-hit kills, damage, game speed and pickup range are set again at the next start. Off by default."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 28
+    "uniqueDownloads": 28,
+    "features": [
+      "God mode",
+      "Coins",
+      "Level up",
+      "Achievements",
+      "Game speed",
+      "Resources",
+      "One hit kills",
+      "Rerolls"
+    ]
   },
   {
     "key": "kenshi-2270",
@@ -856,7 +1140,27 @@ const catalog = [
     "subs": 1597,
     "endorsements": 23,
     "favorites": 120,
-    "uniqueDownloads": 1399
+    "uniqueDownloads": 1399,
+    "features": [
+      "God mode",
+      "Teleport",
+      "Item spawner",
+      "Carry weight",
+      "Weapons",
+      "Armour",
+      "Skills",
+      "Time of day",
+      "Weather",
+      "Game speed",
+      "Free camera",
+      "Research",
+      "Hunger",
+      "Weightless",
+      "Stealth",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797607689
   },
   {
     "key": "kcd1-cheatmenu",
@@ -867,8 +1171,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6273,
-    "scan": "unverified",
+    "downloads": 6274,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
     "shots": [
@@ -889,7 +1193,25 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 77,
-    "uniqueDownloads": 4206
+    "uniqueDownloads": 4207,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Teleport",
+      "Item browser",
+      "Weapons",
+      "Armour",
+      "Gold",
+      "Money",
+      "Skills",
+      "Perks",
+      "Stats",
+      "Reputation",
+      "Weather",
+      "Stamina",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "kcd1-skiplogos",
@@ -917,7 +1239,8 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 12,
-    "uniqueDownloads": 379
+    "uniqueDownloads": 379,
+    "features": []
   },
   {
     "key": "kcd1-thirdperson",
@@ -949,7 +1272,13 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 11,
-    "uniqueDownloads": 335
+    "uniqueDownloads": 335,
+    "features": [
+      "Inventory",
+      "First person",
+      "Third person",
+      "Translations"
+    ]
   },
   {
     "key": "kcd2-cheatmenu",
@@ -985,11 +1314,38 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10229,
+    "subs": 10231,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 699,
-    "uniqueDownloads": 5091
+    "uniqueDownloads": 5091,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Teleport",
+      "Map markers",
+      "Interactive map",
+      "Item browser",
+      "Weapons",
+      "Armour",
+      "Gold",
+      "Money",
+      "Skills",
+      "Perks",
+      "Stats",
+      "Reputation",
+      "Weather",
+      "Movement speed",
+      "No fall damage",
+      "Stamina",
+      "Hunger",
+      "Fatigue",
+      "Lockpicking",
+      "Stealth",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797891298
   },
   {
     "key": "kcd2-skiplogos",
@@ -1008,7 +1364,11 @@ const catalog = [
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
     "subs": 221,
-    "favorites": 14
+    "favorites": 14,
+    "steamUpdated": 1792713659,
+    "features": [
+      "Startup logos"
+    ]
   },
   {
     "key": "kcd2-stackmerger",
@@ -1037,7 +1397,14 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 3,
-    "uniqueDownloads": 105
+    "uniqueDownloads": 105,
+    "features": [
+      "Inventory",
+      "Weapons",
+      "Armour",
+      "Translations",
+      "Stack merger"
+    ]
   },
   {
     "key": "kcd2-thirdperson",
@@ -1073,7 +1440,15 @@ const catalog = [
     "subs": 1185,
     "endorsements": 11,
     "favorites": 152,
-    "uniqueDownloads": 491
+    "uniqueDownloads": 491,
+    "features": [
+      "Inventory",
+      "Crafting",
+      "First person",
+      "Third person",
+      "Translations"
+    ],
+    "steamUpdated": 1797359706
   },
   {
     "key": "magicraft-cheatmenu",
@@ -1105,7 +1480,19 @@ const catalog = [
       "Works on the December 17 game update (1.2.74), which rebuilt the game's time scale code: game speed and pausing while the menu is open work again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 372
+    "uniqueDownloads": 372,
+    "features": [
+      "Infinite health",
+      "Coins",
+      "Achievements",
+      "Game speed",
+      "Resources",
+      "Damage multiplier",
+      "One hit kills",
+      "Health",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "bannerlord-cheatmenu",
@@ -1141,7 +1528,26 @@ const catalog = [
     "subs": 9817,
     "endorsements": 88,
     "favorites": 561,
-    "uniqueDownloads": 5515
+    "uniqueDownloads": 5515,
+    "features": [
+      "God mode",
+      "Infinite ammo",
+      "Teleport",
+      "Carry weight",
+      "Armor",
+      "Gold",
+      "Skills",
+      "Perks",
+      "Companions",
+      "Quests",
+      "Achievements",
+      "One hit kills",
+      "Stamina",
+      "Stealth",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797890627
   },
   {
     "key": "poe1-treeoverlay",
@@ -1202,7 +1608,26 @@ const catalog = [
     "subs": 968,
     "endorsements": 17,
     "favorites": 36,
-    "uniqueDownloads": 2284
+    "uniqueDownloads": 2284,
+    "features": [
+      "God mode",
+      "Unlimited ammo",
+      "Teleport",
+      "Waypoints",
+      "Inventory",
+      "Skills",
+      "Weather",
+      "Game speed",
+      "One hit kills",
+      "Durability",
+      "Health",
+      "Hunger",
+      "Thirst",
+      "Revive",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797198297
   },
   {
     "key": "civ5-cheatmenu",
@@ -1234,7 +1659,21 @@ const catalog = [
       "First release."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 86
+    "uniqueDownloads": 86,
+    "features": [
+      "Unlimited health",
+      "Teleport",
+      "Gold",
+      "Experience",
+      "Achievements",
+      "Resources",
+      "Research",
+      "Diplomacy",
+      "Units",
+      "One hit kills",
+      "Health",
+      "Translations"
+    ]
   },
   {
     "key": "skyrimse-cheatmenu",
@@ -1246,7 +1685,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 9260,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1269,7 +1708,45 @@ const catalog = [
     ],
     "endorsements": 134,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3430
+    "uniqueDownloads": 3430,
+    "features": [
+      "God mode",
+      "Unlimited health",
+      "Teleport",
+      "Collectibles",
+      "Inventory",
+      "Carry weight",
+      "Weapons",
+      "Armor",
+      "Crafting",
+      "Gold",
+      "Skills",
+      "Level up",
+      "Experience",
+      "Perks",
+      "Attributes",
+      "Stats",
+      "Followers",
+      "Quests",
+      "Weather",
+      "Game speed",
+      "No fall damage",
+      "Free camera",
+      "Jump height",
+      "Sprint",
+      "One hit kill",
+      "Health",
+      "Stamina",
+      "Hunger",
+      "Fatigue",
+      "Weightless",
+      "Stealth",
+      "Water breathing",
+      "Water walking",
+      "No clip",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "skyrimse-sprintjump",
@@ -1300,7 +1777,13 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 554
+    "uniqueDownloads": 554,
+    "features": [
+      "First person",
+      "Jump height",
+      "Sprint",
+      "Stamina"
+    ]
   },
   {
     "key": "sts2-cheatmenu",
@@ -1336,7 +1819,16 @@ const catalog = [
     "subs": 452,
     "endorsements": 9,
     "favorites": 60,
-    "uniqueDownloads": 1099
+    "uniqueDownloads": 1099,
+    "features": [
+      "Inventory",
+      "Gold",
+      "Game speed",
+      "One hit kills",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797172290
   },
   {
     "key": "isaac-cheatmenu",
@@ -1368,10 +1860,24 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2258,
+    "subs": 2256,
     "endorsements": 11,
     "favorites": 90,
-    "uniqueDownloads": 2110
+    "uniqueDownloads": 2110,
+    "features": [
+      "God mode",
+      "Teleport",
+      "Inventory",
+      "Gold",
+      "Coins",
+      "Stats",
+      "One hit kills",
+      "Health",
+      "Luck",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1795711670
   },
   {
     "key": "oblivionremastered-cheatmenu",
@@ -1404,7 +1910,31 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 527
+    "uniqueDownloads": 527,
+    "features": [
+      "God mode",
+      "Unlimited magicka",
+      "Teleport",
+      "Item browser",
+      "Inventory",
+      "Carry weight",
+      "Armor",
+      "Gold",
+      "Skills",
+      "Level up",
+      "Attributes",
+      "Stats",
+      "Quests",
+      "Achievements",
+      "Time of day",
+      "Weather",
+      "Movement speed",
+      "Jump height",
+      "Health",
+      "Fatigue",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "settlers4-cheatmenu",
@@ -1437,7 +1967,14 @@ const catalog = [
       "Fixed: at some menu sizes the text was slightly too big for its space."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 38
+    "uniqueDownloads": 38,
+    "features": [
+      "God mode",
+      "Resources",
+      "Units",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "witcher3-15815",
@@ -1469,10 +2006,36 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1685,
+    "subs": 1686,
     "endorsements": 18,
     "favorites": 117,
-    "uniqueDownloads": 1831
+    "uniqueDownloads": 1831,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Teleport",
+      "Fast travel",
+      "Map markers",
+      "Add items",
+      "Inventory",
+      "Carry weight",
+      "Armor",
+      "Crafting",
+      "Skill points",
+      "Level up",
+      "Experience",
+      "Difficulty",
+      "Time of day",
+      "Weather",
+      "Game speed",
+      "Movement speed",
+      "Research",
+      "One hit kill",
+      "Stamina",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797345310
   },
   {
     "key": "tww3-cheatmenu",
@@ -1504,10 +2067,27 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3051,
+    "subs": 3052,
     "endorsements": 10,
     "favorites": 118,
-    "uniqueDownloads": 536
+    "uniqueDownloads": 536,
+    "features": [
+      "God mode",
+      "Unlimited ammo",
+      "Teleport",
+      "Armour",
+      "Gold",
+      "Experience",
+      "Stats",
+      "Resources",
+      "Research",
+      "Diplomacy",
+      "Units",
+      "Recruitment",
+      "Hotkeys",
+      "Translations"
+    ],
+    "steamUpdated": 1797692457
   },
   {
     "key": "underrail-cheatmenu",
@@ -1539,7 +2119,25 @@ const catalog = [
       "Item spawner: the Ability Boosters from the Boost Lab (Noxious hideout) are in the Consumables list, one per attribute. Each raises its attribute by 1 like the lab's, without a side effect."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 401
+    "uniqueDownloads": 401,
+    "features": [
+      "God mode",
+      "Infinite ammo",
+      "Teleport",
+      "Armor",
+      "Crafting",
+      "Coins",
+      "Skills",
+      "Level up",
+      "Experience",
+      "Attributes",
+      "Quests",
+      "Achievements",
+      "Difficulty",
+      "Game speed",
+      "One hit kills",
+      "Hotkeys"
+    ]
   },
   {
     "key": "vampirecrawlers-cheatmenu",
@@ -1550,8 +2148,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 199,
-    "scan": "unverified",
+    "downloads": 200,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "3265700",
     "shots": [
@@ -1575,7 +2173,22 @@ const catalog = [
     ],
     "endorsements": 2,
     "reviewCompatibility": true,
-    "uniqueDownloads": 164
+    "uniqueDownloads": 164,
+    "features": [
+      "Unlimited health",
+      "Teleport",
+      "Armor",
+      "Gold",
+      "Coins",
+      "Level up",
+      "Stats",
+      "Achievements",
+      "Game speed",
+      "Damage multiplier",
+      "One hit kills",
+      "Health",
+      "Hotkeys"
+    ]
   },
   {
     "key": "vampiresurvivors-cheatmenu",
@@ -1608,7 +2221,21 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1305
+    "uniqueDownloads": 1305,
+    "features": [
+      "Unlimited health",
+      "Weapons",
+      "Gold",
+      "Level up",
+      "Stats",
+      "Achievements",
+      "Game speed",
+      "Damage multiplier",
+      "One hit kills",
+      "Health",
+      "Rerolls",
+      "Hotkeys"
+    ]
   },
   {
     "key": "taintedgrail-cheatmenu",
@@ -1640,7 +2267,34 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 517
+    "uniqueDownloads": 517,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Infinite mana",
+      "Teleport",
+      "Fast travel",
+      "Waypoints",
+      "Item browser",
+      "Crafting",
+      "Level up",
+      "Attributes",
+      "Stats",
+      "Quests",
+      "Time of day",
+      "Weather",
+      "Game speed",
+      "Speed multiplier",
+      "No fall damage",
+      "Sprint",
+      "Damage multiplier",
+      "One hit kills",
+      "Stamina",
+      "Invisibility",
+      "No clip",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "ds3-cheatmenu",
@@ -1651,7 +2305,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1474,
+    "downloads": 1475,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -1673,7 +2327,20 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1126
+    "uniqueDownloads": 1127,
+    "features": [
+      "Infinite stamina",
+      "Equipment",
+      "Level up",
+      "Attributes",
+      "Stats",
+      "Bosses",
+      "One hit kills",
+      "Stamina",
+      "Revive",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "ds2-cheatmenu",
@@ -1684,7 +2351,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 456,
+    "downloads": 457,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -1706,7 +2373,24 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 401
+    "uniqueDownloads": 402,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Item browser",
+      "Equipment",
+      "Weapons",
+      "Attributes",
+      "Stats",
+      "Game speed",
+      "Damage multiplier",
+      "One hit kill",
+      "Durability",
+      "Stamina",
+      "Noclip",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "da2-communitypatch",
@@ -1739,7 +2423,15 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 257
+    "uniqueDownloads": 257,
+    "features": [
+      "Inventory",
+      "Armor",
+      "Gold",
+      "Companions",
+      "Quests",
+      "Health"
+    ]
   },
   {
     "key": "da2-cheatmenu",
@@ -1774,7 +2466,20 @@ const catalog = [
     ],
     "endorsements": 5,
     "uniqueDownloads": 131,
-    "reviewCompatibility": true
+    "reviewCompatibility": true,
+    "features": [
+      "God mode",
+      "Unlimited health",
+      "Inventory",
+      "Gold",
+      "Experience",
+      "Stats",
+      "Achievements",
+      "One hit kills",
+      "Health",
+      "Stamina",
+      "Translations"
+    ]
   },
   {
     "key": "g1r-firstperson",
@@ -1810,7 +2515,13 @@ const catalog = [
     "subs": 89,
     "endorsements": 1,
     "favorites": 13,
-    "uniqueDownloads": 27
+    "uniqueDownloads": 27,
+    "features": [
+      "Crafting",
+      "Achievements",
+      "First person"
+    ],
+    "steamUpdated": 1797421475
   },
   {
     "key": "lotf2023-cheatmenu",
@@ -1843,7 +2554,23 @@ const catalog = [
       "- The in-game menu itself is unchanged."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 121
+    "uniqueDownloads": 121,
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Infinite mana",
+      "Infinite ammo",
+      "Item browser",
+      "Stats",
+      "Game speed",
+      "Movement speed",
+      "Bosses",
+      "One hit kills",
+      "Health",
+      "Stamina",
+      "Hotkeys",
+      "Translations"
+    ]
   },
   {
     "key": "da2-restored",
@@ -1874,7 +2601,11 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 39
+    "uniqueDownloads": 39,
+    "features": [
+      "Companions",
+      "Restored content"
+    ]
   }
 ];
 const checked = "2026-12-22";
