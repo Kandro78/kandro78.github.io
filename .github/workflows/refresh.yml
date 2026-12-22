@@ -7,7 +7,7 @@ on:
     inputs:
       poll:
         type: boolean
-        description: Check for release changes before building
+        description: Record a scheduled statistics reading
         default: false
       preview:
         type: boolean
@@ -47,6 +47,8 @@ jobs:
         run: python -u tools/sync.py
       - name: Build, test in Chrome and package
         if: steps.sync.outputs.build == 'true'
+        env:
+          K78_GOATCOUNTER_SITE: ${{ vars.K78_GOATCOUNTER_SITE }}
         run: |
           pip install --disable-pip-version-check -q playwright==1.66.1
           python tools/build.py --social
@@ -90,5 +92,5 @@ jobs:
       - name: Verify published bytes
         run: |
           mkdir _site
-          cp index.html catalog.js history.json demo.html sitemap.xml _site/
+          cp index.html catalog.js history.json series.js stats.html dashboard.js dashboard.css demo.html sitemap.xml _site/
           python3 .github/site/verify.py

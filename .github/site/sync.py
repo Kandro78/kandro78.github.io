@@ -4,7 +4,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 import requests
-import discovery,release_watch
+import discovery,release_watch,metrics
+events=[]
 from PIL import Image
 
 root=Path(__file__).resolve().parents[1]
@@ -49,6 +50,7 @@ def refresh(x,items):
     assert uid.isdigit()
     for m in items:
         m['downloads']=None if m['key'].endswith('-tweaks') else x['stats']['downloads']
+        m['endorsements']=None if m['key'].endswith('-tweaks') else x['stats'].get('endorsements')
         m['nexusStatus']=x['mod']['status']
     if x['mod']['status']!='published':return
     stamp=[x['updated_at'],x['media_count'],x['file_count'],x['quarantined_file_count']]
@@ -66,6 +68,10 @@ def refresh(x,items):
             m['nexusStatus']='check files'
             continue
         v=choices[0]
+        if not opt:
+            for old in versions:
+                if (old.get('file') or {}).get('id') and old['file']['id']==(v.get('file') or {}).get('id') and old['category'] in ('main','old','old_version','archived'):
+                    events.append((old['uploaded_at'],m['key'],old['version'],'Nexus'))
         if m['repo']!='K78CheatHub' and v['description']:m['note']=clean(v['description'])
         if not opt and (m.get('stamp') or m['version']!=v['version']):
             m['shots']=gallery(get('/mods/'+uid),uid) or m['shots']
@@ -76,7 +82,7 @@ def refresh(x,items):
     print('Checked',items[0]['key'],flush=True)
 
 owners=release_watch.owners(get)
-observed={'Nexus':release_watch.nexus_stamp(owners),'GitHub':{}}
+
 pages={}
 for x in owners:
     d=x['mod']
@@ -97,7 +103,7 @@ except requests.RequestException as exc:
 steam={m['steam'].split('=')[-1]:m for m in data if m['steam']}
 ids=sorted(set(steam)|set(profile))
 details=release_watch.details(ids)
-observed['Steam']=release_watch.steam_stamp(details)
+
 for item in details:
     uid=item['publishedfileid']
     if uid not in steam:discovery.add_steam(data,item,profile.get(uid),root/'assets')
@@ -106,7 +112,12 @@ for item in details:
     if item['publishedfileid'] not in steam:continue
     m=steam[item['publishedfileid']]
     m['steamOK']=item['result']==1 and item.get('visibility')==0 and not item.get('banned')
-    m['subs']=item.get('subscriptions',0) if m['steamOK'] else None
+    m['subs']=item.get('subscriptions') if m['steamOK'] else None
+    m['favorites']=item.get('favorited') if m['steamOK'] else None
+    if m['steamOK']:
+        for field in ('time_created','time_updated'):
+            if item.get(field):
+                events.append((datetime.fromtimestamp(item[field],timezone.utc).date().isoformat(),m['key'],'Workshop','Steam'))
     if m['steamOK'] and not m['nexus']:
         date=datetime.fromtimestamp(item['time_updated'],timezone.utc).date().isoformat()
         if date>m['date']:
@@ -135,10 +146,13 @@ for m in data:
         url=r.links.get('next',{}).get('url')
     packages=release_watch.packages
     m['githubDownloads']=sum(a['download_count'] for rel in releases for a in packages(rel))
+    for rel in releases:
+        if not rel['draft'] and not rel['prerelease'] and packages(rel):
+            events.append((rel['published_at'],m['key'],rel['tag_name'].lstrip('v'),'GitHub'))
     latest=next((v for v in releases if not v['prerelease'] and packages(v)),None)
     if not latest:m['githubOK']=False
     else:
-        observed['GitHub'][m['repo']]=release_watch.github_stamp(latest)
+
         m['githubVersion']=latest['tag_name'].lstrip('v')
         if not m['nexus']:
             m.update(version=m['githubVersion'],date=latest['published_at'][:10])
@@ -146,19 +160,12 @@ for m in data:
 for m in data:
     if any(m.get(k)==False for k in ('steamOK','githubOK')) or m.get('nexusStatus','published')!='published' or m['scan']=='quarantined':
         print('Review availability:',m['key'])
-import hashlib
-observed['statisticsWindow']=int(time.time()//21600)
-digest=hashlib.sha256(json.dumps(observed,sort_keys=True).encode()).hexdigest()
-prior=root/'.github/release-digest'
-changed=not prior.exists() or prior.read_text().strip()!=digest
-if os.getenv('MODE')=='poll' and not changed:
-    # A previous build can reach main before its Pages deployment fails.
-    live=requests.get('https://kandro78.github.io/catalog.js',params={'revision':os.getenv('GITHUB_SHA')},timeout=25)
-    if live.ok and live.content==source.read_bytes():
-        print('No release changes. Live catalog verified.')
-        raise SystemExit(0)
-    print('Live catalog differs. Retrying deployment.')
-prior.write_text(digest+'\n')
+for m in data:
+    if m['nexus'] and m.get('nexusStatus')=='published':
+        events.append((m['date'],m['key'],m['version'],'Nexus'))
+stamp=int(time.time())
+today=datetime.fromtimestamp(stamp,timezone.utc).date().isoformat()
+metrics.record(data,stamp,'poll' if os.getenv('MODE')=='poll' else 'refresh',events)
 history=root/'history.json'
 readings=json.loads(history.read_text()) if history.exists() else {}
 readings[today]={k:sum(m.get(k) or 0 for m in data) for k in ['downloads','githubDownloads','subs']}

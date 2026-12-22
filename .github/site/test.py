@@ -47,6 +47,22 @@ with sync_playwright() as pw:
     assert p.locator('.plot circle').count()==2
     for name in ['demo.html','k78-cheathub.html','kcd2-cheatmenu.html']:
         for w in [1440,390]:load(name,w)
+    for w in [1440,768,390,320]:load('stats.html',w)
+    assert p.locator('.heat button').count()>0
+    p.locator('.heat button').last.click()
+    assert p.locator('.daylist a').count()>0
+    p.locator('[data-metric="3"]').click()
+    assert p.locator('#measure').inner_text()=='Steam subscriptions'
+    p.locator('[data-period="3"]').click()
+    p.locator('.curve input').press('Home')
+    assert 'UTC' in p.locator('.cursor').inner_text()
+    p.locator('#group').select_option('1')
+    assert p.locator('.leaders .rank').first.get_attribute('href').startswith('game-')
+    p.locator('#trendPeriod').select_option('2')
+    assert p.locator('.trends').inner_text()
+    load('k78-cheathub.html',320)
+    assert p.locator('.curve svg').count()==1
+    assert not p.locator('script[src*="gc.zgo"]').count()
     load('demo.html',320)
     p.locator('#connect').click()
     p.locator('[role=switch]').first.click()

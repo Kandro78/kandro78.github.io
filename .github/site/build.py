@@ -1,11 +1,12 @@
 from pathlib import Path
 from html import escape as e
-import os,json,re,sys
+import os,json,re,sys,metrics
 from collections import defaultdict
 from discovery import page_keys
 from PIL import Image
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
+metrics.export()
 raw=Path('catalog.js').read_text(encoding='utf8')
 mods=json.loads(raw.split(' = ',1)[1].split(';\nconst checked')[0])
 base='https://kandro78.github.io/'
@@ -25,9 +26,14 @@ def color(m):
 def label(m):return m['title'] if m==hub else m['game']+' · '+m['title']
 def version(m):return 'Workshop' if m['version']=='Workshop' else 'v'+m['version']
 def save(name,body):
+    code=os.getenv('K78_GOATCOUNTER_SITE','')
+    if code and name.endswith('.html'):
+        assert re.fullmatch('[a-z0-9][a-z0-9-]{0,62}',code)
+        script=Path('tools/visitors.js').read_text(encoding='utf8').replace('SITE_CODE',code)
+        body=body.replace('</head>','<script>'+script+'</script></head>',1)
     Path(name).write_text(body,encoding='utf8',newline='\n')
 head='<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/emblem.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extra.css">'
-nav='<header><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/emblem.png" alt="">K78<span>MODS</span></a><a href="index.html#mods">Mod library</a><a href="demo.html">Hub demo</a><a href="index.html#updates">Updates</a></div></header>'
+nav='<header><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/emblem.png" alt="">K78<span>MODS</span></a><a href="index.html#mods">Mod library</a><a href="demo.html">Hub demo</a><a href="stats.html">Stats</a><a href="index.html#updates">Updates</a></div></header>'
 social={}
 def metadata(key,name,desc,m,sub):
     assert re.fullmatch('[a-z0-9-]+',key)
@@ -55,6 +61,9 @@ compat={
 for g,items in games.items():
     m=items[0]
     page(slug(m),g+' mods','Browse '+', '.join(a['title'] for a in items)+' for '+g,m,banner(m,g,'Game library')+''.join(map(row,items)),str(len(items))+' mod'+('s' if len(items)>1 else ''))
+def dashboard(key):
+    return f'<link rel="stylesheet" href="dashboard.css"><div class="metrics" data-key="{key}"></div><script defer src="catalog.js"></script><script defer src="series.js"></script><script defer src="dashboard.js"></script>'
+page('stats','K78 statistics','Follow downloads, Workshop subscriptions and release activity across the K78 library.',hub,dashboard(''),'Downloads and release activity')
 for m in mods:
     key=m['key']
     prefix=key.split('-')[0]
@@ -90,6 +99,7 @@ for m in mods:
     req=compat.get(key,compat.get(prefix,'Check the release page for your game build.'))
     if m.get('reviewCompatibility'):req='Check the updated release notes and requirements before installing.'
     body+='<div class="counts">'+''.join(f'<p>{m[k]:,} {s}</p>' for k,s in [('downloads','Nexus downloads'),('githubDownloads','GitHub downloads'),('subs','Steam subscriptions')] if m.get(k)!=None)+'</div>'
+    body+=dashboard(key)
     body+='</div><aside><h3>Compatibility</h3><p class="requirements">'+e(req)+'</p><h3>Installation</h3><p>'+e(m['note'])+'</p>'
     tip='Check the game build and any loaders listed above against the release page. Disable older copies before testing again.'
     if m['steam']:tip+=' For Workshop installs, check your subscription and wait for Steam to finish downloading before launching.'
