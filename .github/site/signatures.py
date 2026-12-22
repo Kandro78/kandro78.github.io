@@ -1,5 +1,5 @@
 """Public version fingerprints for the on-device scanner. Never persist manifest URLs."""
-import json,re
+import json,re,hashlib,tempfile,zipfile,zlib
 from pathlib import Path,PurePosixPath
 from urllib.parse import urlparse
 import requests
@@ -29,13 +29,16 @@ patterns={
 }
 def eligible(k,v):
     name=v['file']['name']
-    if not re.fullmatch(r'[\w.+ -]{1,60}',v.get('version') or ''):return False
-    if re.search('source|diagnostic|straight arrows|strong arrows|marvin mode|test only',name,re.I):return False
-    if 'Optional Tweaks' in name and not k.endswith('-tweaks'):return False
+    if not version_ok(v.get('version')):return False
+    if re.search(r'\b(?:source(?: code)?|diagnostic|test only)\b',name,re.I):return False
+    if k=='g1r-unofficialpatch' and 'Optional Tweaks' in name:return False
+    if k=='kcd1-cheatmenu' and name in ('Straight Arrows','Strong Arrows'):return False
+    if k=='g1r-achievementswithmods' and 'Marvin Mode' in name:return False
     if k.endswith('-tweaks') and 'Optional Tweaks' not in name:return False
     if k=='eu4-cheatmenu' and 'Achievement' in name:return False
     return True
 def entries(k,rows):
+    if re.search(r'-(?:nx|gh|ws)\d+$',k):return automatic(k,rows)
     if k.startswith('g1r-'):pattern=r'gothicmod\.json'
     elif k.startswith('kcd'):pattern=r'mod\.manifest'
     else:pattern=patterns.get(k,r'(?:\w*cheat\w*|sprintjump|enderalfasttravel|lootgoblin|passiveregen|plantvacuum|enderalweightless)\.(?:dll|asi)|main\.lua')
@@ -49,7 +52,7 @@ def entries(k,rows):
         if row not in out:out.append(row)
     return out[:6]
 def add(db,key,version,rows):
-    batch=entries(key,rows)
+    batch=entries(key,rows) or automatic(key,rows)
     if not batch:return False
     slot=db.setdefault(key,{}).setdefault(version,[])
     for item in batch:
@@ -57,19 +60,165 @@ def add(db,key,version,rows):
     return True
 def save(db):
     index.write_text(json.dumps(db,sort_keys=True,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
+# Release URLs are short-lived. Persist public IDs only, and refresh URLs on retries.
+ledger=Path('.github/scan-state.json')
+def load_state():
+    return json.loads(ledger.read_text(encoding='utf8')) if ledger.exists() else {'done':[],'retry':[],'since':{}}
+
+def version_ok(v):
+    return isinstance(v,str) and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9.+_ ()-]{0,59}',v)
+
+def needs_scan(m,indexed,state):
+    return m['key'] in state['retry'] or m.get('version') not in indexed.get(m['key'],{})
+
+def nexus_jobs(key,selected,versions,db,state):
+    current=selected['version']
+    family=(selected.get('file') or {}).get('id')
+    for candidate in versions:
+        v=candidate.get('version')
+        if not version_ok(v) or not eligible(key,candidate):continue
+        same=family and (candidate.get('file') or {}).get('id')==family
+        if not (v==current and candidate['category'] in ('main','optional')):
+            # Include intervening releases of the same file if two updates land between polls.
+            if not (same and candidate['category']=='old_version' and v not in db.get(key,{})):continue
+        uid=str(candidate.get('id',''))
+        token=f'n:{key}:{uid}:{v}'
+        if uid.isdigit() and token in state['done'] and v in db.get(key,{}):continue
+        yield ['nexus',key,v,token,candidate.get('manifest_url') or '']
+
+def github_jobs(m,releases,latest,db,state):
+    if not latest:return
+    key=m['key']
+    since=state['since'].get(key,latest['published_at'])
+    state['since'][key]=since
+    for rel in releases:
+        if rel.get('draft') or rel.get('prerelease') or not rel.get('published_at'):continue
+        v=rel['tag_name'].lstrip('v')
+        if not version_ok(v):continue
+        if rel!=latest and rel['published_at']<since:continue
+        for a in rel['assets']:
+            if a.get('state')!='uploaded' or not a['name'].lower().endswith('.zip'):continue
+            if re.search(r'\b(?:sources?|symbols|debug)\b',a['name'].replace('_',' '),re.I):continue
+            token=f'g:{key}:{a["id"]}:{v}'
+            if token in state['done'] and v in db.get(key,{}):continue
+            yield ['github',key,v,token,dict(repo=m['repo'],url=a['browser_download_url'],
+                  size=a['size'],digest=a.get('digest'))]
+
+# Prefer a mod's manifest or runtime component. A generic readme, bundled loader,
+# dependency, save file or image is not evidence that the mod is installed.
+def score(path):
+    name=path.name
+    if not re.fullmatch(r'[\w .()+-]{1,120}',name) or name.startswith('.'):return 0
+    if '/bepinex/core/' in '/'+str(path) or '/bepinex/interop/' in '/'+str(path):return 0
+    if any(p in ('..','__macosx','redist','runtimes','localization','translations','licenses','dependencies','node_modules') for p in path.parts):return 0
+    if re.search(r'^(?:system\.|microsoft\.|mono\.|unity|0harmony|bepinex|winhttp\.|dinput8\.|version\.dll|dxgi\.|newtonsoft|steam_api|vcruntime|msvcp|mscorlib|gameassembly|ue4ss\.|installer|unins|setup\.|crashreport|injector|python\d|libcrypto|libssl|ffmpeg|icudtl|discord|clrjit|hostfxr|coreclr|hostpolicy|netstandard|libgcc|modloader|modorganizer|modmanager|skse64_|addresslibrary)',name):return 0
+    if name in ('gothicmod.json','mod.manifest','manifest.json','submodule.xml','mod.info','metadata.xml','descriptor.mod','mod.json','modinfo.json','manifest.xml','module.xml','info.json','manifest.toml'):return 110
+    if path.suffix in ('.esp','.esm','.esl','.asi','.pak','.pack','.archive','.mod','.modinfo','.pck','.dll','.exe','.jar','.reds','.ws','.asi','.daimod','.erf','.s4mod','.bsa','.ba2','.ucas','.utoc','.bundle','.gamedatabundle'):return 95
+    if path.suffix in ('.lua','.as','.pex','.gd','.ncs','.gda','.js','.py','.cs','.xml','.json','.toml','.cfg','.ini','.txt','.bin','.dat','.bytes','.tsv','.csv','.patch','.res','.uplugin','.plugin','.swf','.ini','.asset','.assets','.dds','.mesh'):
+        if re.search(r'readme|credits|config|license|changelog|example|sample|settings|default|^data\.|^lang|uninstall|^install|version\.txt|notice|^log\.|^options',name):return 0
+        return 80 if name in ('main.lua','init.lua','main.gd','main.js') else 55
+    return 0
+
+def automatic(k,rows):
+    choices=[]
+    for path,size,digest in rows:
+        path=PurePosixPath(path.replace('\\','/').lower())
+        if not isinstance(size,int) or not 16<=size<=67108864:continue
+        if not isinstance(digest,str) or not re.fullmatch('[a-fA-F0-9]{64}',digest):continue
+        weight=score(path)
+        if not weight:continue
+        if re.search(r'kandro|k78|cheatmenu',path.stem):weight+=20
+        if path.name in ('sprintjump.dll','sprint jump mcm.esp','enderal - sprint jump mcm.esp'):continue
+        choices.append((weight,-len(path.parts),size,path.name,digest.lower()))
+    result=[]
+    for _,_,size,name,digest in sorted(choices,reverse=True):
+        if name in [r[0] for r in result]:continue
+        result.append([name,size,digest])
+        if len(result)==3:break
+    return result
+
+def download_zip(session,source):
+    from urllib.parse import urljoin
+    size=source['size']
+    if not isinstance(size,int) or not 0<size<=256*1024*1024:raise ValueError('ZIP size limit')
+    repo=source['repo']
+    if not re.fullmatch(r'[\w.-]+',repo):raise ValueError('repo')
+    url=source['url']
+    if not url.startswith('https://github.com/Kandro78/'+repo+'/releases/download/'):raise ValueError('release URL')
+    for _ in range(4):
+        parsed=urlparse(url)
+        if parsed.scheme!='https' or parsed.hostname not in ('github.com','release-assets.githubusercontent.com','objects.githubusercontent.com') or parsed.username or parsed.port not in (None,443):raise ValueError('release host')
+        with session.get(url,timeout=(8,30),stream=True,allow_redirects=False) as response:
+            if response.is_redirect:
+                url=urljoin(url,response.headers['location'])
+                continue
+            response.raise_for_status()
+            with tempfile.TemporaryFile(dir=queue.parent) as tmp:
+                h=hashlib.sha256()
+                for block in response.iter_content(1024*1024):
+                    if tmp.tell()+len(block)>size:raise ValueError('unexpected ZIP size')
+                    h.update(block)
+                    tmp.write(block)
+                if tmp.tell()!=size or (source.get('digest') and source['digest']!='sha256:'+h.hexdigest()):raise ValueError('ZIP integrity')
+                return zip_rows(tmp)
+    raise ValueError('too many redirects')
+
+def zip_rows(stream):
+    # Read candidate files directly, without installing, executing or extracting the ZIP.
+    rows=[]
+    with zipfile.ZipFile(stream) as z:
+        if len(z.infolist())>12000:raise ValueError('too many files')
+        candidates=[]
+        for info in z.infolist():
+            path=PurePosixPath(info.filename.lower().replace('\\','/'))
+            if info.is_dir() or info.flag_bits&1 or path.is_absolute() or '..' in path.parts:continue
+            if info.compress_type not in (zipfile.ZIP_STORED,zipfile.ZIP_DEFLATED):continue
+            if not 16<=info.file_size<=67108864:continue
+            priority=score(path)
+            if priority:candidates.append((priority,-len(path.parts),info))
+        budget=128*1024*1024
+        for _,_,info in sorted(candidates,key=lambda x:x[:2],reverse=True)[:30]:
+            if info.file_size>budget:continue
+            budget-=info.file_size
+            with z.open(info) as f:digest=hashlib.file_digest(f,'sha256').hexdigest()
+            rows.append((info.filename,info.file_size,digest))
+    return rows
+
+def process(db,state,jobs,reader):
+    completed=set(state['done'])
+    retry=set()
+    counts={'nexus':0,'github':0}
+    for platform,k,v,token,source in jobs:
+        if token in completed and v in db.get(k,{}):continue
+        if counts[platform]>={'github':6,'nexus':80}[platform]:
+            retry.add(k)
+            continue
+        counts[platform]+=1
+        try:
+            rows=reader(platform,source)
+            if not add(db,k,v,rows):raise ValueError('no supported marker')
+        except (requests.RequestException,KeyError,ValueError,TypeError,AttributeError,OSError,RuntimeError,zipfile.BadZipFile,EOFError,zlib.error) as error:
+            print(f'::warning::Scanner pending for {k} on {platform} ({type(error).__name__}). Retrying on next sync.')
+            retry.add(k)
+        else:
+            completed.add(token)
+            print('Scanner indexed',platform,k,v)
+    state.update(done=sorted(completed),retry=sorted(retry))
+
 def update():
     db=json.loads(index.read_text(encoding='utf8'))
     session=requests.Session()
-    for k,v,source in json.loads(queue.read_text(encoding='utf8')):
-        url=urlparse(source)
-        if url.scheme!='https' or url.hostname!='mod-file-manifests.nexusmods.com':continue
-        try:
-            r=session.get(source,timeout=10,allow_redirects=False)
-            r.raise_for_status()
-            rows=[(x['file_path'],x['file_size'],x['file_hashes']['SHA256']) for x in r.json()['files']]
-            if not add(db,k,v,rows):print('::warning::Review scanner rules for '+k)
-        except (requests.RequestException,KeyError,ValueError,TypeError):
-            print('::warning::Manifest unavailable for '+k)
+    def reader(platform,source):
+        if platform=='github':return download_zip(session,source)
+        if not source.startswith('https://mod-file-manifests.nexusmods.com/'):raise ValueError('manifest source')
+        r=session.get(source,timeout=15,allow_redirects=False)
+        r.raise_for_status()
+        return [(x['file_path'],x['file_size'],x['file_hashes']['SHA256']) for x in r.json()['files']]
+    batch=json.loads(queue.read_text(encoding='utf8'))
+    state=load_state()
+    state['since']=batch['since']
+    process(db,state,batch['jobs'],reader)
     save(db)
-    print(len(db),'indexed listings')
+    ledger.write_text(json.dumps(state,sort_keys=True,indent=2)+'\n',encoding='utf8',newline='\n')
+    print(len(db),'indexed listings,',len(state['retry']),'pending')
 if __name__=='__main__':update()

@@ -1,0 +1,66 @@
+"""Offline release-to-scanner regression tests. No real uploads or credentials."""
+import io,hashlib,zipfile,unittest,contextlib
+import discovery,signatures as sig
+
+class ReleaseScanner(unittest.TestCase):
+    def setUp(self):
+        self.db={}
+        self.state={'done':[],'retry':[],'since':{}}
+        self.data=[dict(key='hub',repo='Hub',nexus='',steam='')]
+        self.rows=[('mods/FogLights/FogLights.dll',50,'a'*64),('mods/manifest.json',60,'b'*64),
+                   ('BepInEx/core/Loader.dll',734,'c'*64),('README.txt',84,'d'*64)]
+
+    def nexus(self,version,uid,category='main'):
+        return dict(version=version,category=category,id=uid,file=dict(name='Fog Lights',id='84'),
+                    manifest_url='https://mod-file-manifests.nexusmods.com/sample')
+
+    def test_new_mod_retry_and_fast_updates(self):
+        x=dict(affiliation='owner',file_count=1,mod=dict(status='published',adult_content=False,
+            name='Fog Lights',game_scoped_id='7',game=dict(id='65',name='Test Game',domain_name='testgame')))
+        def refresh(row,items):items[0].update(version='1.0',nexusStatus='published')
+        discovery.add_nexus(self.data,x,refresh)
+        m=self.data[1]
+        one=self.nexus('1.0',1)
+        def jobs(versions):return list(sig.nexus_jobs(m['key'],versions[0],versions,self.db,self.state))
+        self.assertTrue(sig.needs_scan(m,self.db,self.state))
+        def unavailable(*a):raise ValueError('missing manifest')
+        with contextlib.redirect_stdout(io.StringIO()):
+            sig.process(self.db,self.state,jobs([one]),unavailable)
+        self.assertTrue(sig.needs_scan(m,self.db,self.state))
+        sig.process(self.db,self.state,jobs([one]),lambda *args:self.rows)
+        self.assertFalse(sig.needs_scan(m,self.db,self.state))
+        self.assertEqual(jobs([one]),[])
+        newer=[self.nexus('1.2',3),self.nexus('1.1',2,'old_version'),self.nexus('1.0',1,'old_version')]
+        sig.process(self.db,self.state,jobs(newer),lambda *args:self.rows)
+        self.assertEqual(set(self.db[m['key']]),{'1.0','1.1','1.2'})
+        self.assertEqual({f[0] for f in self.db[m['key']]['1.0']},{'foglights.dll','manifest.json'})
+        self.assertEqual(len(jobs([self.nexus('1.2',4)])),1)
+
+    def test_github_discovery_and_zip(self):
+        repo=dict(id=14,name='FogLights-mod')
+        release=dict(tag_name='v2.0',published_at='2026-01-03T00:00:00Z',assets=[
+            dict(id=45,state='uploaded',name='FogLights.zip',size=555,browser_download_url='https://github.com/Kandro78/FogLights-mod/releases/download/v2.0/FogLights.zip')])
+        discovery.add_github(self.data,repo,release)
+        m=self.data[1]
+        def jobs():return list(sig.github_jobs(m,[release,dict(release,prerelease=True)],release,self.db,self.state))
+        content=io.BytesIO()
+        with zipfile.ZipFile(content,'w') as archive:
+            archive.writestr('Data/FogLights.esp',b'a'*80)
+            archive.writestr('../outside.exe',b'c'*80)
+            archive.writestr('BepInEx/core/Bogus.dll',b'd'*80)
+        self.assertEqual(len(jobs()),1)
+        sig.process(self.db,self.state,jobs(),lambda *args:sig.zip_rows(content))
+        self.assertEqual(self.db[m['key']]['2.0'],[['foglights.esp',80,hashlib.sha256(b'a'*80).hexdigest()]])
+        self.assertEqual(jobs(),[])
+        release['assets'][0]['id']=46
+        self.assertEqual(len(jobs()),1)
+        with self.assertRaises(ValueError):sig.download_zip(None,dict(size=50,repo='test',url='https://example.com/abc.zip'))
+
+    def test_workshop_discovery(self):
+        item=dict(publishedfileid='12345',result=1,creator=discovery.STEAM_OWNER,visibility=0,
+                  title='Fog Lights',consumer_app_id=65,time_updated=1700000000)
+        discovery.add_steam(self.data,item,'Test Game')
+        self.assertEqual(self.data[1]['steam'],discovery.STEAM_URL+'12345')
+        self.assertEqual(self.data[1]['version'],'Workshop')
+
+if __name__=='__main__':unittest.main()

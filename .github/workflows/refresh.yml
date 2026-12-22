@@ -51,6 +51,7 @@ jobs:
           K78_GOATCOUNTER_SITE: ${{ vars.K78_GOATCOUNTER_SITE }}
         run: |
           pip install --disable-pip-version-check -q playwright==1.66.1
+          python tools/test_signatures.py
           python tools/signatures.py
           python tools/watch.py
           python tools/build.py --social

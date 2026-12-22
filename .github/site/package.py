@@ -20,5 +20,5 @@ for name in sorted(paths):
     dest=out/file
     dest.parent.mkdir(exist_ok=True,parents=True)
     shutil.copyfile(file,dest)
-subprocess.run(['git','add','--','.github/readings','.github/release-notes.json','.github/monitor.json',*sorted(paths)],check=True)
+subprocess.run(['git','add','--','.github/readings','.github/scan-state.json','.github/release-notes.json','.github/monitor.json',*sorted(paths)],check=True)
 print('Packaged',len(paths),'files')

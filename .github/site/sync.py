@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 import requests
 import discovery,release_watch,metrics,listings,signatures
 scan_jobs=[]
+scan_state=signatures.load_state()
 indexed=json.loads(signatures.index.read_text(encoding="utf8"))
 events=[]
 from PIL import Image
@@ -57,7 +58,7 @@ def refresh(x,items):
         m['nexusStatus']=x['mod']['status']
     if x['mod']['status']!='published':return
     stamp=[x['updated_at'],x['media_count'],x['file_count'],x['quarantined_file_count']]
-    if all(m.get('stamp')==stamp and (m['key'] not in indexed or m['version'] in indexed[m['key']]) for m in items) and not os.getenv('FULL_CHECK'):return
+    if all(m.get('stamp')==stamp and not signatures.needs_scan(m,indexed,scan_state) for m in items) and not os.getenv('FULL_CHECK'):return
     files=get('/mods/'+uid+'/files')['mod_files']
     versions=[]
     for f in files:
@@ -72,10 +73,7 @@ def refresh(x,items):
             m['nexusStatus']='check files'
             continue
         v=choices[0]
-        for candidate in versions:
-            if candidate['version']!=v['version'] or candidate['category'] not in ('main','optional'):continue
-            if signatures.eligible(m['key'],candidate) and candidate.get('manifest_url'):
-                scan_jobs.append((m['key'],candidate['version'],candidate['manifest_url']))
+        scan_jobs.extend(signatures.nexus_jobs(m['key'],v,versions,indexed,scan_state))
         events.append((v['uploaded_at'],m['key'],v['version'],'Nexus'))
         if not opt:
             for old in versions:
@@ -165,7 +163,8 @@ for m in data:
         if not rel['draft'] and not rel['prerelease'] and packages(rel):
             listings.add(m['key'],rel['tag_name'].lstrip('v'),'GitHub',[clean(rel.get('body'))])
             events.append((rel['published_at'],m['key'],rel['tag_name'].lstrip('v'),'GitHub'))
-    latest=next((v for v in releases if not v['prerelease'] and packages(v)),None)
+    latest=next((v for v in releases if not v['draft'] and not v['prerelease'] and packages(v)),None)
+    scan_jobs.extend(signatures.github_jobs(m,releases,latest,indexed,scan_state))
     if not latest:m['githubOK']=False
     else:
 
@@ -179,7 +178,7 @@ for m in data:
 for m in data:
     if m['nexus'] and m.get('nexusStatus')=='published':
         events.append((m['date'],m['key'],m['version'],'Nexus'))
-signatures.queue.write_text(json.dumps(scan_jobs),encoding='utf8')
+signatures.queue.write_text(json.dumps({'jobs':scan_jobs,'since':scan_state['since']}),encoding='utf8')
 listings.save()
 stamp=int(time.time())
 today=datetime.fromtimestamp(stamp,timezone.utc).date().isoformat()

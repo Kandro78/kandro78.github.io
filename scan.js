@@ -8,6 +8,7 @@ function k78Scanner({list,installs,write,refresh,t,esc,safe}){
  const $=s=>host.querySelector(s)
  host.innerHTML=`<h2>${t('Find installed mods','Installierte Mods finden')}</h2>
  <p>${t('Select a game, Mods, Workshop or mod manager folder. K78 checks known files here in your browser. No files or paths are sent to the website.','Spiel-, Mods-, Workshop- oder Modmanager-Ordner auswählen. K78 prüft bekannte Dateien lokal im Browser. Dateien und Pfade werden nicht an die Website gesendet.')}</p>
+ <p>${t('For Steam versions, select the steamapps/workshop folder containing the appworkshop files.','Für Steam-Versionen den Ordner steamapps/workshop mit den appworkshop-Dateien auswählen.')}</p>
  <div class="scanButtons"><button id="pickFolder">${t('Scan folder','Ordner prüfen')}</button><button id="again" hidden>${t('Rescan saved folder','Gespeicherten Ordner prüfen')}</button><button id="forget" hidden>${t('Forget folder','Ordner vergessen')}</button><button id="halt" hidden>${t('Stop','Stopp')}</button></div>
  <input hidden type="file" id="folderInput" webkitdirectory multiple>
  ${persistent?`<label class="opt"><input id="remember" type="checkbox"> ${t('Remember this folder and recheck when I open My library','Diesen Ordner merken und beim Öffnen der Bibliothek erneut prüfen')}</label>`:''}
@@ -146,7 +147,9 @@ function k78Scanner({list,installs,write,refresh,t,esc,safe}){
    }
    for(const k of new Set([...hits.keys(),...steam.keys()])){
      const m=mods.get(k),matches=hits.get(k)||[]
-     const common=matches.length?[...matches[0]].filter(v=>matches.every(group=>group.has(v))):[steam.get(k)]
+     // Prefer the installed revision over a potentially outdated ZIP match for Workshop-only mods.
+     const workshopOnly=steam.has(k)&&!m.nexus&&!m.repo
+     const common=!workshopOnly&&matches.length?[...matches[0]].filter(v=>matches.every(group=>group.has(v))):[steam.get(k)]
      const v=common.length===1?common[0]:null
      const item=document.createElement('div')
      item.className='matchRow'

@@ -128,21 +128,27 @@ with sync_playwright() as pw:
       const original=window.fetch
       window.fetch=(url,...args)=>url==='signatures.json'?Promise.resolve(new Response(JSON.stringify(db))):original(url,...args)
     }""",{'kcd2-cheatmenu':{'0.1.0':[entry]}})
-    def choose(body):
-        p.locator('#folderInput').evaluate("""async (input,body)=>{
+    def choose(body,name='mod.manifest'):
+        p.locator('#folderInput').evaluate("""async (input,[body,name])=>{
             const data=new DataTransfer()
-            const file=new File([body],'mod.manifest')
+            const file=new File([body],name)
             Object.defineProperty(file,'webkitRelativePath',{value:'Mods/cheat_menu/mod.manifest'})
             data.items.add(file)
             input.files=data.files
             await input.onchange({target:input})
-        }""",body.decode())
+        }""",[body.decode(),name])
     choose(content)
     assert '0.1.0' in p.locator('#findings').inner_text()
     assert p.locator('.deltaLink').count()==1
     choose(b'X'*len(content))
     assert 'No exact match.' in p.locator('#scanNote').inner_text()
     assert p.locator('.deltaLink').count()==1
+    steam=next(m for m in data if m.get('steam') and m.get('steamUpdated') and not m.get('nexus'))
+    uid=steam['steam'].split('=')[-1]
+    acf='"WorkshopItemsInstalled" { "'+uid+'" { "timeupdated" "'+str(steam['steamUpdated'])+'" } } "WorkshopItemDetails" {}'
+    choose(acf.encode(),'appworkshop_123.acf')
+    assert 'Workshop' in p.locator('#findings').inner_text()
+    assert p.evaluate("k=>JSON.parse(localStorage['k78-installed'])[k]",steam['key'])=='Workshop '+str(steam['steamUpdated'])
     assert not errors,errors[:4]
     print(len(pages),'pages and social cards, relative links, layout, galleries, demo, history, favorites, filters passed')
     browser.close()
