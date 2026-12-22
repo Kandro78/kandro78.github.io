@@ -735,7 +735,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1227,
+    "downloads": 1228,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -900,7 +900,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 409,
+    "downloads": 410,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1052,7 +1052,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 489,
+    "downloads": 490,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1499,13 +1499,13 @@ const catalog = [
     "key": "vampirecrawlers-cheatmenu",
     "game": "Vampire Crawlers",
     "title": "Cheat Menu",
-    "version": "1.2.0",
-    "date": "2026-12-13",
+    "version": "1.2.1",
+    "date": "2026-12-22",
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
     "downloads": 199,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "3265700",
     "shots": [
@@ -1513,20 +1513,22 @@ const catalog = [
       "gallery-39290360823821-60",
       "gallery-39290360823821-61"
     ],
-    "note": "Extract everything into the game folder, next to \"Vampire Crawlers.exe\". BepInEx 6 is included. The first start takes 1-3 minutes while BepInEx sets itself up.",
+    "note": "Extract everything into the Vampire Crawlers folder, next to Vampire Crawlers.exe (Steam: Manage > Browse local files). BepInEx 6 is included. The first start takes 1-3 minutes and needs internet. Then press F1.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-13T12:45:58Z",
+      "2026-12-22T06:06:06Z",
       13,
-      2,
+      4,
       0
     ],
     "changes": [
-      "New switch \"Keep cheats on\" (Run tab): cheats that are on when you close the game are on again at the next start. Off by default.",
-      "Fixed: with a large UiScale the menu could be bigger than the screen. It now stops growing at the screen size.",
-      "Fixed: a few texts and rows were slightly too big for their space."
+      "Fixed: \"Win every fight on this floor\" worked on only one floor per run. It now works on every floor.",
+      "Fixed: \"Win every fight on this floor\" did nothing in the few dungeons where the game turns that effect off, such as the tutorial.",
+      "Fixed: the overkill coin multiplier could count twice (x5 paid x25).",
+      "\"Unlock everything\" now says so if one of its steps failed."
     ],
-    "endorsements": 2
+    "endorsements": 2,
+    "reviewCompatibility": true
   },
   {
     "key": "vampiresurvivors-cheatmenu",
@@ -1600,7 +1602,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1458,
+    "downloads": 1459,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
