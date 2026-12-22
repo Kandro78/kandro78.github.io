@@ -565,7 +565,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3370,
+    "subs": 3369,
     "endorsements": 21,
     "favorites": 120
   },
@@ -931,7 +931,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8214,
+    "downloads": 8218,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1105,7 +1105,7 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9808,
+    "subs": 9809,
     "endorsements": 88,
     "favorites": 561
   },
@@ -1209,7 +1209,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9221,
+    "downloads": 9223,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1307,7 +1307,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2435,
+    "downloads": 2436,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
