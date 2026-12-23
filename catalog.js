@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2932,
+    "subs": 2933,
     "favorites": 133,
     "steamUpdated": 1797166004,
     "features": [
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2099,
+    "downloads": 2100,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -191,7 +191,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
     "steam": "",
     "repo": "",
-    "downloads": 404,
+    "downloads": 405,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "976620",
@@ -212,7 +212,7 @@ const catalog = [
       "The title above the item lists in the F8 menu no longer runs into the scroll-up arrow (all languages). The scroll arrows now sit at the right end of the list, and long titles shrink to fit."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 308,
+    "uniqueDownloads": 309,
     "features": [
       "Unlimited health",
       "Inventory",
@@ -395,7 +395,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1547,
+    "downloads": 1548,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -415,7 +415,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1301,
+    "uniqueDownloads": 1302,
     "features": [
       "First person",
       "Third person",
@@ -474,7 +474,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 211,
+    "downloads": 213,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -496,7 +496,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 184,
+    "uniqueDownloads": 185,
     "features": [
       "Achievements"
     ]
@@ -669,7 +669,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2322,
+    "downloads": 2323,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -780,7 +780,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3459,
+    "subs": 3460,
     "endorsements": 21,
     "favorites": 126,
     "uniqueDownloads": 1337,
@@ -863,7 +863,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1735,
+    "downloads": 1736,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -882,10 +882,10 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1326,
+    "subs": 1330,
     "endorsements": 38,
     "favorites": 64,
-    "uniqueDownloads": 850,
+    "uniqueDownloads": 851,
     "features": [
       "Reputation",
       "Followers",
@@ -1105,7 +1105,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2003,
+    "downloads": 2004,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1137,10 +1137,10 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1654,
+    "subs": 1655,
     "endorsements": 25,
     "favorites": 124,
-    "uniqueDownloads": 1430,
+    "uniqueDownloads": 1431,
     "features": [
       "God mode",
       "Teleport",
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6398,
+    "downloads": 6400,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1193,7 +1193,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 78,
-    "uniqueDownloads": 4283,
+    "uniqueDownloads": 4285,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8455,
+    "downloads": 8458,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10665,
+    "subs": 10667,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 723,
-    "uniqueDownloads": 5228,
+    "favorites": 724,
+    "uniqueDownloads": 5230,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1239,
+    "subs": 1238,
     "endorsements": 11,
     "favorites": 157,
     "uniqueDownloads": 502,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10425,
+    "downloads": 10431,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1526,10 +1526,10 @@ const catalog = [
       "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10046,
+    "subs": 10053,
     "endorsements": 89,
     "favorites": 578,
-    "uniqueDownloads": 5629,
+    "uniqueDownloads": 5631,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1585,7 +1585,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2784,
+    "downloads": 2785,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1607,10 +1607,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 988,
+    "subs": 987,
     "endorsements": 19,
     "favorites": 36,
-    "uniqueDownloads": 2339,
+    "uniqueDownloads": 2340,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9581,
+    "downloads": 9585,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1842,7 +1842,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2469,
+    "downloads": 2470,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1866,7 +1866,7 @@ const catalog = [
     "subs": 2300,
     "endorsements": 11,
     "favorites": 92,
-    "uniqueDownloads": 2144,
+    "uniqueDownloads": 2145,
     "features": [
       "God mode",
       "Teleport",
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1747,
+    "subs": 1748,
     "endorsements": 20,
     "favorites": 123,
     "uniqueDownloads": 1889,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3180,
+    "subs": 3186,
     "endorsements": 11,
     "favorites": 122,
     "uniqueDownloads": 558,
@@ -2202,7 +2202,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1899,
+    "downloads": 1901,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2224,7 +2224,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1353,
+    "uniqueDownloads": 1354,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2249,7 +2249,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 957,
+    "downloads": 958,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2270,7 +2270,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 589,
+    "uniqueDownloads": 590,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2308,7 +2308,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1618,
+    "downloads": 1621,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2330,7 +2330,7 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1236,
+    "uniqueDownloads": 1239,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2354,7 +2354,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 511,
+    "downloads": 512,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2376,7 +2376,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 444,
+    "uniqueDownloads": 445,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2445,7 +2445,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 193,
+    "downloads": 194,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2468,7 +2468,7 @@ const catalog = [
       "- Works together with DA2Lib."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 161,
+    "uniqueDownloads": 162,
     "reviewCompatibility": true,
     "features": [
       "God mode",
