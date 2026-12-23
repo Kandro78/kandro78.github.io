@@ -759,7 +759,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2005,
+    "downloads": 2006,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -783,7 +783,7 @@ const catalog = [
     "subs": 3459,
     "endorsements": 21,
     "favorites": 126,
-    "uniqueDownloads": 1336,
+    "uniqueDownloads": 1337,
     "features": [
       "God mode",
       "Infinite mana",
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10664,
+    "subs": 10665,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 723,
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10045,
+    "subs": 10046,
     "endorsements": 89,
     "favorites": 578,
     "uniqueDownloads": 5629,
@@ -2404,7 +2404,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 375,
+    "downloads": 376,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2426,7 +2426,7 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 282,
+    "uniqueDownloads": 283,
     "features": [
       "Inventory",
       "Armor",
