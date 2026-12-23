@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3007,
+    "downloads": 3008,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2262,
+    "uniqueDownloads": 2263,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -535,7 +535,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 285,
+    "subs": 286,
     "endorsements": 1,
     "favorites": 10,
     "uniqueDownloads": 164,
@@ -1585,7 +1585,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2782,
+    "downloads": 2784,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1610,7 +1610,7 @@ const catalog = [
     "subs": 988,
     "endorsements": 19,
     "favorites": 36,
-    "uniqueDownloads": 2338,
+    "uniqueDownloads": 2339,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1681,13 +1681,13 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.1",
-    "date": "2026-12-22",
+    "version": "2.5.2",
+    "date": "2026-12-23",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
     "downloads": 9581,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1698,15 +1698,16 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-22T06:24:03Z",
+      "2026-12-23T20:49:08Z",
       12,
-      52,
+      54,
       0
     ],
     "changes": [
-      "Fixed Black Book rewards that did nothing when added in the menu: Dragonborn Force, Dragonborn Flame and Dragonborn Frost (Epistolary Acumen) and Seeker of Might, Seeker of Sorcery and Seeker of Shadows (The Sallow Regent).",
-      "They now work together, also with a reward you chose in the book itself. Rewards you added with an earlier version start working after the update.",
-      "Fixed a perk being lost after you turned it off and on again on the Perks page without closing the menu."
+      "Skyrim VR: Fixed the game freezing when the World tab or the interactive map opens. The menu read the quest target list from the wrong place in memory.",
+      "Skyrim VR: Fixed perk points. The menu showed a wrong number and wrote new points to the wrong place in memory.",
+      "Skyrim VR: The menu now opens in the middle of the view, stays centered when you change its size and can be enlarged to 200%. The position and size values come from Arksman3, who tested them on a Quest 3.",
+      "Skyrim VR: The grips no longer stop switching tabs after the first press."
     ],
     "endorsements": 138,
     "reviewCompatibility": true,
@@ -2008,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1748,
+    "subs": 1747,
     "endorsements": 20,
     "favorites": 123,
     "uniqueDownloads": 1889,
@@ -2100,7 +2101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 935,
+    "downloads": 937,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2121,7 +2122,7 @@ const catalog = [
       "Item spawner: the Ability Boosters from the Boost Lab (Noxious hideout) are in the Consumables list, one per attribute. Each raises its attribute by 1 like the lab's, without a side effect."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 415,
+    "uniqueDownloads": 416,
     "features": [
       "God mode",
       "Infinite ammo",
