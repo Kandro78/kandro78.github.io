@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 389,
+    "githubDownloads": 390,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2876,
+    "subs": 2878,
     "favorites": 130,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 2976,
+    "downloads": 2978,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2244,
+    "uniqueDownloads": 2246,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2056,
+    "downloads": 2057,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -164,7 +164,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1065,
+    "uniqueDownloads": 1066,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -669,7 +669,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2302,
+    "downloads": 2303,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -690,7 +690,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1364,
+    "uniqueDownloads": 1365,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1299,
+    "subs": 1300,
     "endorsements": 38,
     "favorites": 63,
     "uniqueDownloads": 844,
@@ -920,7 +920,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 241,
+    "subs": 242,
     "endorsements": null,
     "favorites": 19,
     "uniqueDownloads": null,
@@ -956,7 +956,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 724,
+    "subs": 725,
     "endorsements": 14,
     "favorites": 39,
     "uniqueDownloads": 1036,
@@ -1026,7 +1026,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1258,
+    "downloads": 1259,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1048,7 +1048,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1076,
+    "uniqueDownloads": 1077,
     "features": [
       "Weapons",
       "Gold",
@@ -1137,7 +1137,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1631,
+    "subs": 1630,
     "endorsements": 25,
     "favorites": 121,
     "uniqueDownloads": 1413,
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6338,
+    "downloads": 6341,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1193,7 +1193,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 78,
-    "uniqueDownloads": 4244,
+    "uniqueDownloads": 4246,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8338,
+    "downloads": 8342,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10446,
+    "subs": 10450,
     "reviewCompatibility": true,
     "endorsements": 69,
-    "favorites": 714,
-    "uniqueDownloads": 5154,
+    "favorites": 715,
+    "uniqueDownloads": 5158,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1206,
+    "subs": 1209,
     "endorsements": 11,
     "favorites": 155,
     "uniqueDownloads": 497,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10300,
+    "downloads": 10305,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1525,10 +1525,10 @@ const catalog = [
       "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
     ],
     "steamOK": true,
-    "subs": 9936,
+    "subs": 9940,
     "endorsements": 88,
     "favorites": 570,
-    "uniqueDownloads": 5566,
+    "uniqueDownloads": 5569,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1583,7 +1583,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2749,
+    "downloads": 2750,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1608,7 +1608,7 @@ const catalog = [
     "subs": 977,
     "endorsements": 19,
     "favorites": 36,
-    "uniqueDownloads": 2308,
+    "uniqueDownloads": 2309,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1684,7 +1684,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9466,
+    "downloads": 9469,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -2008,7 +2008,7 @@ const catalog = [
     "steamOK": true,
     "subs": 1722,
     "endorsements": 19,
-    "favorites": 120,
+    "favorites": 121,
     "uniqueDownloads": 1863,
     "features": [
       "God mode",
@@ -2046,7 +2046,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 792,
+    "downloads": 793,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2070,7 +2070,7 @@ const catalog = [
     "subs": 3116,
     "endorsements": 11,
     "favorites": 121,
-    "uniqueDownloads": 544,
+    "uniqueDownloads": 545,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2199,7 +2199,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1875,
+    "downloads": 1876,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2221,7 +2221,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1334,
+    "uniqueDownloads": 1335,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2246,7 +2246,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 896,
+    "downloads": 897,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2267,7 +2267,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 557,
+    "uniqueDownloads": 558,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2305,7 +2305,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1552,
+    "downloads": 1554,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2327,7 +2327,7 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1182,
+    "uniqueDownloads": 1183,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2351,7 +2351,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 488,
+    "downloads": 489,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2373,7 +2373,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 425,
+    "uniqueDownloads": 426,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2401,7 +2401,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 361,
+    "downloads": 362,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2423,7 +2423,7 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 271,
+    "uniqueDownloads": 272,
     "features": [
       "Inventory",
       "Armor",
@@ -2442,7 +2442,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 183,
+    "downloads": 185,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2465,7 +2465,7 @@ const catalog = [
       "- Works together with DA2Lib."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 154,
+    "uniqueDownloads": 155,
     "reviewCompatibility": true,
     "features": [
       "God mode",
