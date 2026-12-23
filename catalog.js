@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2922,
+    "subs": 2924,
     "favorites": 132,
     "steamUpdated": 1797166004,
     "features": [
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2094,
+    "downloads": 2095,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -637,7 +637,7 @@ const catalog = [
     "changes": [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
-    "endorsements": 69,
+    "endorsements": 70,
     "uniqueDownloads": 1826,
     "features": [
       "God mode",
@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1322,
+    "subs": 1323,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 850,
@@ -920,7 +920,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 246,
+    "subs": 247,
     "endorsements": null,
     "favorites": 20,
     "uniqueDownloads": null,
@@ -935,7 +935,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1391,
+    "downloads": 1392,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -956,10 +956,10 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 728,
+    "subs": 729,
     "endorsements": 14,
     "favorites": 39,
-    "uniqueDownloads": 1043,
+    "uniqueDownloads": 1044,
     "features": [
       "God mode",
       "Fast travel",
@@ -1105,7 +1105,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 1997,
+    "downloads": 1998,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1137,7 +1137,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1652,
+    "subs": 1653,
     "endorsements": 25,
     "favorites": 124,
     "uniqueDownloads": 1427,
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8451,
+    "downloads": 8452,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10655,
+    "subs": 10654,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 723,
-    "uniqueDownloads": 5225,
+    "uniqueDownloads": 5226,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1238,
+    "subs": 1237,
     "endorsements": 11,
     "favorites": 156,
     "uniqueDownloads": 502,
@@ -1498,34 +1498,35 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.1.0",
-    "date": "2026-12-21",
+    "version": "2.2.0",
+    "date": "2026-12-23",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 10400,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
       "gallery-13632226211689-113270",
       "gallery-13632226211689-113271",
-      "gallery-13632226211689-113272"
+      "gallery-13632226211689-113273"
     ],
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T22:03:41Z",
+      "2026-12-23T19:03:13Z",
       11,
-      11,
+      12,
       0
     ],
     "changes": [
-      "- Added Boost Target on the Clan tab. Choose a companion or adult family member for skills, levels, attribute points and focus points. All is still the default.",
-      "- Set individual skill XP multipliers. Individual rates reset when you reload the campaign, change the All rate, reset cheats or apply a preset."
+      "- Party tab: Add Troop has a +100 button.",
+      "- The Troop list now includes the mercenaries and caravan guards that the taverns of the chosen culture offer.",
+      "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10031,
+    "subs": 10030,
     "endorsements": 89,
     "favorites": 578,
     "uniqueDownloads": 5617,
@@ -1547,7 +1548,8 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1797890627
+    "steamUpdated": 1798052608,
+    "reviewCompatibility": true
   },
   {
     "key": "poe1-treeoverlay",
@@ -1684,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9569,
+    "downloads": 9573,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1708,7 +1710,7 @@ const catalog = [
     ],
     "endorsements": 138,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3504,
+    "uniqueDownloads": 3508,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1888,7 +1890,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 803,
+    "downloads": 804,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1910,7 +1912,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 549,
+    "uniqueDownloads": 550,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -1985,7 +1987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2900,
+    "downloads": 2903,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2006,10 +2008,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1745,
+    "subs": 1746,
     "endorsements": 20,
     "favorites": 123,
-    "uniqueDownloads": 1885,
+    "uniqueDownloads": 1887,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2067,7 +2069,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3171,
+    "subs": 3174,
     "endorsements": 11,
     "favorites": 122,
     "uniqueDownloads": 557,
@@ -2246,7 +2248,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 945,
+    "downloads": 947,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2267,7 +2269,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 583,
+    "uniqueDownloads": 585,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2581,7 +2583,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 64,
+    "downloads": 65,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2601,7 +2603,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 60,
+    "uniqueDownloads": 61,
     "features": [
       "Companions",
       "Restored content"
