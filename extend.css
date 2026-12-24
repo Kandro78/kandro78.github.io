@@ -137,3 +137,8 @@ html[data-theme=rlyeh] :is(h1,h2){color:#ebe7d6}
 html[data-theme=rlyeh] :is(.support,.search,.sort,#filters button:not([aria-pressed=true])){background:#0d191b;border-color:#263c38}
 html[data-theme=rlyeh] .btn.red{box-shadow:0 0 24px #d9e8a41c}
 @media(max-width:730px){html[data-theme=rlyeh] .hero::after{background:linear-gradient(0deg,#070e12 35%,transparent 69%),linear-gradient(155deg,transparent 30%,#39254866 65%)}}
+
+.hero .intro{position:relative;z-index:1}
+html[data-theme=halloween] .hero canvas{mix-blend-mode:normal}
+@media(min-width:731px){html:not([data-theme=rlyeh]) .hero canvas{mask-image:linear-gradient(90deg,#0004 30%,#000 55%)}}
+@media(max-width:730px){html:not([data-theme=rlyeh]) .hero canvas{mask-image:linear-gradient(#000 35%,transparent 67%)}}

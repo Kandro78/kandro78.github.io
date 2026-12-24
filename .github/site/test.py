@@ -46,6 +46,21 @@ with sync_playwright() as pw:
     p.locator('#theme').click()
     assert p.locator('[data-palette]').count()==17
     assert p.locator('#palettePicker select').bounding_box()['x']>=p.locator('#palettePicker').bounding_box()['x']
+    # Compare deterministic frames without changing the saved theme in the next checks.
+    assert p.evaluate('''() => {
+        const c=document.createElement('canvas'),ctx=c.getContext('2d'),frames=new Set()
+        c.width=390;c.height=180
+        for(const button of document.querySelectorAll('[data-palette]')){
+            button.click()
+            for(const t of [1.3,2.6]){
+                ctx.clearRect(0,0,c.width,c.height)
+                window.k78Atmosphere(ctx,c.width,c.height,t)
+                frames.add(c.toDataURL())
+            }
+        }
+        document.querySelector('[data-palette=rlyeh]').click()
+        return frames.size
+    }''')==34
     p.locator('[data-palette=venom] + .pstar').click()
     p.locator('#palettePicker select').select_option('random')
     assert p.locator('html').get_attribute('data-theme')=='venom'

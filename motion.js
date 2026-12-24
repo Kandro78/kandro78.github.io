@@ -13,7 +13,6 @@ function updatePalette(){
 updatePalette()
 window.addEventListener('k78palette',updatePalette)
 let dx=0,dy=0
-const sparks=Array.from({length:62},()=>[Math.random(),Math.random(),Math.random()*1.7+.5])
 function resize(){
   width=canvas.width=hero.clientWidth
   height=canvas.height=hero.clientHeight
@@ -63,43 +62,14 @@ function draw(ms){
     }
   }
   ctx.restore()
-  ctx.save()
-  ctx.scale(1,.23)
-  for(let i=0;i<5;i++)glow(width*(.2+i*.18+.08*Math.sin(t*.25+i)),height*3.23+50*Math.cos(i+t*.33),width*.2,'#83d8e51a')
-  ctx.restore()
-  const {effect,accent,primary}=palette
-  if(effect==='sea'){
-    ctx.globalAlpha=1
-    window.k78Sea(ctx,width,scene.clientHeight,t)
-    return
-  }
-  for(const [a,b,size] of sparks){
-    const y=(b+t*.023*size)%1
-    ctx.globalAlpha=Math.sin(y*Math.PI)*.82
-    const x=a*width+18*Math.sin(t*.8+a*90)+y*45
-    const py=height*(['snow','petal'].includes(effect)?y:1-y)
-    if(effect==='spark')ctx.globalAlpha*=Math.sin(t*1.6+a*60)**4
-    glow(x,py,size*2.6,primary)
-    ctx.fillStyle=accent
-    if(effect==='bubble'){
-      ctx.beginPath();ctx.arc(x,py,size*1.6,0,Math.PI*2);ctx.strokeStyle=accent+'88';ctx.stroke()
-    }else if(effect==='petal'){
-      ctx.beginPath();ctx.ellipse(x,py,3*size,size,t+a*20,0,Math.PI*2);ctx.fill()
-    }else ctx.fillRect(x,py,effect==='rise'?size*.6:size,size)
+  if(palette.effect==='rlyeh'){
+    ctx.save()
+    ctx.scale(1,.23)
+    for(let i=0;i<5;i++)glow(width*(.2+i*.18+.08*Math.sin(t*.25+i)),height*3.23+50*Math.cos(i+t*.33),width*.2,'#83d8e51a')
+    ctx.restore()
   }
   ctx.globalAlpha=1
-  const pulse=t%18
-  if(pulse>12&&pulse<12.7){
-    ctx.globalAlpha=Math.sin((pulse-12)*Math.PI/.7)
-    glow(width*.88,0,width*.3,'#b3c9ff36')
-    ctx.beginPath()
-    for(let i=0;i<34;i++){
-      const x=.94-.002*i+.008*Math.sin(i*3.5)+.011*Math.sin(i*.62)
-      ctx.lineTo(x*width,i*height*.008)
-    }
-    ctx.strokeStyle='#c5d6ff96'
-    ctx.stroke()
-  }
+  window.k78Atmosphere(ctx,width,scene.clientHeight,t)
 }
 function play(){
   cancelAnimationFrame(frame)
