@@ -43,8 +43,16 @@ with sync_playwright() as pw:
     for w in [1440,768,390,320]:load('index.html',w)
     assert p.locator('html').get_attribute('data-theme')=='violet'
     p.locator('.dock summary').click()
+    p.locator('#theme').click()
+    assert p.locator('[data-palette]').count()==16
+    assert p.locator('#palettePicker select').bounding_box()['x']>=p.locator('#palettePicker').bounding_box()['x']
+    p.locator('[data-palette=venom] + .pstar').click()
+    p.locator('#palettePicker select').select_option('random')
+    assert p.locator('html').get_attribute('data-theme')=='venom'
+    p.locator('[data-palette=venom] + .pstar').click()
     for theme,expected in {'ember':'rgb(98, 232, 213)','abyss':'rgb(255, 150, 120)','violet':'rgb(255, 209, 102)'}.items():
-        p.locator('#theme').click()
+        p.locator('[data-palette='+theme+']').click()
+        p.wait_for_timeout(400)
         assert p.locator('html').get_attribute('data-theme')==theme
         assert p.locator('.hero .btn.red').evaluate("e=>getComputedStyle(e).backgroundColor")==expected,theme
     p.reload()

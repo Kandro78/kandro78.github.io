@@ -5,14 +5,6 @@ const read=(k,fallback)=>{try{return JSON.parse(localStorage.getItem('k78-'+k))?
 function write(k,v){try{localStorage.setItem('k78-'+k,JSON.stringify(v));return true}catch{alert('Storage unavailable. Please allow local storage.');return false}}
 const de=read('language','en')==='de',t=(en,ger)=>de?ger:en
 document.documentElement.lang=t('en','de')
-function applyTheme(name){
- const colors={violet:'#140e20',ember:'#0b0d12',abyss:'#061621'}
- const theme=Object.hasOwn(colors,name)?name:'violet'
- document.documentElement.dataset.theme=theme
- const meta=$('meta[name="theme-color"]')
- if(meta)meta.content=colors[theme]
-}
-applyTheme(read('theme','violet'))
 const dock=$('.dock')
 const copyFeed=$('#copyFeed')
 if(copyFeed)copyFeed.onclick=async()=>{
@@ -29,11 +21,6 @@ if(copyFeed)copyFeed.onclick=async()=>{
 }
 if(dock){
  $('#language').onclick=()=>{write('language',t('de','en'));location.reload()}
- $('#theme').onclick=()=>{
-  const html=document.documentElement
-  const next=({ember:'abyss',abyss:'violet',violet:'ember'})[html.dataset.theme]||'ember'
-  applyTheme(next);write('theme',next)
- }
  document.addEventListener('keydown',e=>{if(e.key==='Escape')dock.open=false})
  document.addEventListener('click',e=>{if(!dock.contains(e.target))dock.open=false})
 }

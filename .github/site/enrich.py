@@ -189,7 +189,7 @@ def decorate(name,body):
     if key=='404':body=body.replace('<head>','<head><base href="/"><meta name="robots" content="noindex">')
     scope=key.removeprefix('rss-')
     feedurl='feeds/'+scope+'.xml' if scope.startswith('game-') else 'feed.xml'
-    theme="""<script>document.documentElement.dataset.theme='violet';try{const t=JSON.parse(localStorage.getItem('k78-theme'));if(['ember','abyss'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>"""
+    theme='<script src="themes.js"></script>'
     body=body.replace('</head>',theme+'<link rel="alternate" type="application/rss+xml" href="'+feedurl+'"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#140e20"><link rel="stylesheet" href="extend.css"><script defer src="extend.js"></script></head>')
     drawer='<details class="dock"><summary aria-label="Menu">☰</summary><div>'
     for url,a,b in [('library','My library','Meine Bibliothek'),('hub','Cheat Hub','Cheat Hub'),('help','Help & FAQ','Hilfe & FAQ'),('community','Community','Community'),('stats','Statistics','Statistiken')]:
@@ -211,7 +211,7 @@ def finish(mods,games,slug,keys):
         out=Image.new('RGBA',(n,n),'#0b0d12')
         icon=im.resize((int(n*.8),int(n*.8)),Image.Resampling.LANCZOS)
         out.alpha_composite(icon,(n//10,n//10));out.save(f'assets/icon{n}.png')
-    files=['index.html','help.html','hub.html','library.html','scan.js','signatures.json','style.css','extra.css','catalog.js','directory.js','site.js','extend.js','extend.css','page.js','motion.js','stats.js','assets/emblem.png','assets/Anton-Regular.ttf','assets/Manrope-Medium.ttf','assets/Manrope-ExtraBold.ttf','assets/cthulhu.webp','app.webmanifest']
+    files=['index.html','help.html','hub.html','library.html','scan.js','signatures.json','style.css','extra.css','catalog.js','directory.js','site.js','themes.js','extend.js','extend.css','page.js','motion.js','stats.js','assets/emblem.png','assets/Anton-Regular.ttf','assets/Manrope-Medium.ttf','assets/Manrope-ExtraBold.ttf','assets/cthulhu.webp','app.webmanifest']
     sw=Path('tools/worker.js').read_text(encoding='utf8')
     tag=hashlib.sha256(sw.encode()+b''.join(Path(f).read_bytes() for f in files if f!='catalog.js')).hexdigest()[:14]
     Path('sw.js').write_text(sw.replace('PRECACHE',json.dumps(files)).replace('REVISION',tag),encoding='utf8',newline='\n')

@@ -5,6 +5,13 @@ hero.append(canvas)
 const reduce=matchMedia('(prefers-reduced-motion: reduce)')
 const toggle=document.querySelector('#motion')
 let paused=reduce.matches, visible=true, frame, last=0, width,height,eyes=[]
+let palette
+function updatePalette(){
+ const style=getComputedStyle(document.documentElement)
+ palette={accent:style.getPropertyValue('--eye').trim()||'#ffd166',primary:style.getPropertyValue('--light').trim()||'#ab62f3',effect:document.documentElement.dataset.motion}
+}
+updatePalette()
+window.addEventListener('k78palette',updatePalette)
 let dx=0,dy=0
 const sparks=Array.from({length:62},()=>[Math.random(),Math.random(),Math.random()*1.7+.5])
 function resize(){
@@ -33,8 +40,8 @@ function draw(ms){
   ctx.clearRect(0,0,width,height)
   ctx.globalCompositeOperation='lighter'
   for(const [x,y] of eyes){
-    glow(x+dx,y+dy,17+3*Math.sin(t*2),'#ff1300aa')
-    glow(x+dx,y+dy,4,'#ffdea5')
+    glow(x+dx,y+dy,17+3*Math.sin(t*2),palette.accent+'bb')
+    glow(x+dx,y+dy,4,palette.accent)
   }
   ctx.save()
   ctx.globalCompositeOperation='source-over'
@@ -60,12 +67,20 @@ function draw(ms){
   ctx.scale(1,.23)
   for(let i=0;i<5;i++)glow(width*(.2+i*.18+.08*Math.sin(t*.25+i)),height*3.23+50*Math.cos(i+t*.33),width*.2,'#83d8e51a')
   ctx.restore()
+  const {effect,accent,primary}=palette
   for(const [a,b,size] of sparks){
     const y=(b+t*.023*size)%1
     ctx.globalAlpha=Math.sin(y*Math.PI)*.82
     const x=a*width+18*Math.sin(t*.8+a*90)+y*45
-    glow(x,height*(1-y),size*2,'#ff5525')
-    ctx.fillStyle='#ffbb80';ctx.fillRect(x,height*(1-y),size*.6,size)
+    const py=height*(['snow','petal'].includes(effect)?y:1-y)
+    if(effect==='spark')ctx.globalAlpha*=Math.sin(t*1.6+a*60)**4
+    glow(x,py,size*2.6,primary)
+    ctx.fillStyle=accent
+    if(effect==='bubble'){
+      ctx.beginPath();ctx.arc(x,py,size*1.6,0,Math.PI*2);ctx.strokeStyle=accent+'88';ctx.stroke()
+    }else if(effect==='petal'){
+      ctx.beginPath();ctx.ellipse(x,py,3*size,size,t+a*20,0,Math.PI*2);ctx.fill()
+    }else ctx.fillRect(x,py,effect==='rise'?size*.6:size,size)
   }
   ctx.globalAlpha=1
   const pulse=t%18
