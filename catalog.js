@@ -1607,7 +1607,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 996,
+    "subs": 995,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2376,
@@ -2202,7 +2202,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1942,
+    "downloads": 1943,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2224,7 +2224,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1386,
+    "uniqueDownloads": 1387,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2311,7 +2311,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1724,
+    "downloads": 1726,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2334,7 +2334,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1315,
+    "uniqueDownloads": 1316,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2359,7 +2359,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 547,
+    "downloads": 548,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
