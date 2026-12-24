@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2349,
+    "downloads": 2350,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1391,
+    "uniqueDownloads": 1392,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -782,7 +782,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3512,
+    "subs": 3513,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1361,
@@ -1139,7 +1139,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1694,
+    "subs": 1695,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1460,
@@ -1316,7 +1316,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10953,
+    "subs": 10955,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10195,
+    "subs": 10196,
     "endorsements": 89,
     "favorites": 589,
     "uniqueDownloads": 5705,
