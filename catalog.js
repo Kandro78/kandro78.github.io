@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1562,
+    "downloads": 1563,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1314,
+    "uniqueDownloads": 1315,
     "features": [
       "First person",
       "Third person",
@@ -781,7 +781,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3495,
+    "subs": 3496,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1357,
@@ -1027,7 +1027,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1311,
+    "downloads": 1312,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1049,7 +1049,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1121,
+    "uniqueDownloads": 1122,
     "features": [
       "Weapons",
       "Gold",
@@ -2265,7 +2265,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-24T17:40:17Z",
-      10,
+      9,
       6,
       0
     ],
