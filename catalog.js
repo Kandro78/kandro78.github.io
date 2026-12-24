@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 403,
+    "githubDownloads": 404,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2950,
+    "subs": 2951,
     "favorites": 133,
     "steamUpdated": 1797166004,
     "features": [
@@ -535,7 +535,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 287,
+    "subs": 288,
     "endorsements": 1,
     "favorites": 10,
     "uniqueDownloads": 165,
@@ -561,7 +561,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 975,
+    "downloads": 976,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -588,7 +588,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 731,
+    "uniqueDownloads": 732,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -617,7 +617,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3472,
+    "downloads": 3473,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -638,7 +638,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 70,
-    "uniqueDownloads": 1830,
+    "uniqueDownloads": 1831,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -721,7 +721,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2023,
+    "downloads": 2024,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -744,7 +744,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1662,
+    "uniqueDownloads": 1663,
     "features": [
       "Weapons",
       "Achievements"
@@ -759,7 +759,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2019,
+    "downloads": 2020,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -780,10 +780,10 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3471,
+    "subs": 3472,
     "endorsements": 22,
     "favorites": 126,
-    "uniqueDownloads": 1347,
+    "uniqueDownloads": 1348,
     "features": [
       "God mode",
       "Infinite mana",
@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1343,
+    "subs": 1344,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 857,
@@ -987,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1859,
+    "downloads": 1860,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1008,7 +1008,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1572,
+    "uniqueDownloads": 1573,
     "features": [
       "Weapons",
       "Resources",
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10728,
+    "subs": 10732,
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 726,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10511,
+    "downloads": 10513,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1526,10 +1526,10 @@ const catalog = [
       "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10096,
+    "subs": 10097,
     "endorsements": 89,
     "favorites": 582,
-    "uniqueDownloads": 5667,
+    "uniqueDownloads": 5668,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1585,7 +1585,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2797,
+    "downloads": 2798,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1607,10 +1607,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 990,
+    "subs": 991,
     "endorsements": 20,
     "favorites": 36,
-    "uniqueDownloads": 2352,
+    "uniqueDownloads": 2353,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1760,7 +1760,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 646,
+    "downloads": 647,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1780,7 +1780,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 567,
+    "uniqueDownloads": 568,
     "features": [
       "First person",
       "Jump height",
@@ -1797,7 +1797,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1341,
+    "downloads": 1342,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1822,7 +1822,7 @@ const catalog = [
     "subs": 460,
     "endorsements": 9,
     "favorites": 60,
-    "uniqueDownloads": 1111,
+    "uniqueDownloads": 1112,
     "features": [
       "Inventory",
       "Gold",
@@ -1863,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2308,
+    "subs": 2309,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2149,
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1763,
+    "subs": 1765,
     "endorsements": 20,
     "favorites": 126,
     "uniqueDownloads": 1899,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3210,
+    "subs": 3211,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 561,
@@ -2202,7 +2202,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1915,
+    "downloads": 1918,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2224,7 +2224,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1364,
+    "uniqueDownloads": 1365,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2249,7 +2249,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 984,
+    "downloads": 985,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2303,13 +2303,13 @@ const catalog = [
     "key": "ds3-cheatmenu",
     "game": "Dark Souls III",
     "title": "Cheat Menu",
-    "version": "2.3.0",
-    "date": "2026-12-20",
+    "version": "2.3.2",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1644,
-    "scan": "cleared",
+    "downloads": 1646,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
@@ -2320,17 +2320,18 @@ const catalog = [
     "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-20T18:43:06Z",
+      "2026-12-24T05:39:25Z",
       17,
-      2,
+      3,
       0
     ],
     "changes": [
-      "DS3 starts offline automatically while the menu is installed. Log In is hidden on the title screen. Steam can stay online and your saved Launch Setting stays as it was.",
-      "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
+      "Fixed Status Immunity doing the opposite: it filled the poison, toxic, bleed, curse and frost bars, so the next hit gave you the status at once. The bars now stay empty, also against single hits stronger than your resistance.",
+      "Fixed Restore HP/FP/Stam filling the same status bars. It now empties them.",
+      "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1258,
+    "uniqueDownloads": 1260,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2343,7 +2344,8 @@ const catalog = [
       "Revive",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "ds2-cheatmenu",
@@ -2445,7 +2447,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 209,
+    "downloads": 211,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2515,7 +2517,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 121,
+    "subs": 122,
     "endorsements": 1,
     "favorites": 15,
     "uniqueDownloads": 28,
