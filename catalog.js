@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3488,
+    "downloads": 3489,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 71,
-    "uniqueDownloads": 1846,
+    "uniqueDownloads": 1847,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2348,
+    "downloads": 2349,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -1028,7 +1028,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1316,
+    "downloads": 1318,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1050,7 +1050,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1126,
+    "uniqueDownloads": 1128,
     "features": [
       "Weapons",
       "Gold",
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10182,
+    "subs": 10183,
     "endorsements": 89,
     "favorites": 589,
     "uniqueDownloads": 5702,
