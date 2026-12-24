@@ -46,6 +46,8 @@ with sync_playwright() as pw:
     for theme in ('ember','abyss','violet'):
         p.locator('#theme').click()
         assert p.locator('html').get_attribute('data-theme')==theme
+        gold=p.locator('.hero .btn.red').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(255, 209, 102)'
+        assert gold==(theme=='violet'),theme
     p.reload()
     assert p.locator('.card').count()==len(data)-1
     p.locator('.star').first.click()
