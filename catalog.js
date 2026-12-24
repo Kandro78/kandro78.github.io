@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2984,
+    "subs": 2985,
     "favorites": 135,
     "steamUpdated": 1797166004,
     "features": [
@@ -1139,7 +1139,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1692,
+    "subs": 1691,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1457,
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10176,
+    "subs": 10178,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5702,
