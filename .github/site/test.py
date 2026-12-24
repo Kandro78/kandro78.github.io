@@ -93,6 +93,17 @@ with sync_playwright() as pw:
     for name in ['demo.html','k78-cheathub.html','kcd2-cheatmenu.html']:
         for w in [1440,390]:load(name,w)
     for w in [1440,768,390,320]:load('stats.html',w)
+    assert p.locator('.mast .page-atmosphere').count()==1
+    for theme in ('rlyeh','violet'):
+        p.locator('.dock summary').click()
+        p.locator('#theme').click()
+        p.locator('[data-palette='+theme+']').click()
+        p.keyboard.press('Escape')
+        p.wait_for_function('''() => {
+            const color=getComputedStyle(document.querySelector('.graph polyline')).stroke
+            return color===getComputedStyle(document.querySelector('.rank i')).backgroundColor &&
+                color===(document.documentElement.dataset.theme==='violet'?'rgb(255, 209, 102)':'rgb(217, 232, 164)')
+        }''')
     assert p.locator('.heat button').count()>0
     assert p.locator('.pick').count()==3
     assert p.locator('#year canvas').evaluate("el=>getComputedStyle(el).position==='static'")

@@ -8,7 +8,9 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const iso=t=>new Date(t*1000).toISOString(),date=t=>iso(t).slice(0,10)
 const stamp=t=>iso(t).slice(0,16).replace('T',' ')+' UTC'
 const names=['Downloads','Nexus downloads','GitHub downloads','Steam subscriptions','Nexus endorsements','Steam favorites','Nexus unique downloads']
-const colors=['#ff5364','#ffa350','#b6a2ff','#64cafa','#edd46b','#55d7ae','#f3abdc']
+const colors=['var(--chart)','var(--series)','var(--third)',
+ 'color-mix(in srgb,var(--series) 55%,#64cafa)','color-mix(in srgb,var(--chart) 72%,white)',
+ 'color-mix(in srgb,var(--series) 45%,#55d7ae)','color-mix(in srgb,var(--chart) 42%,#f3abdc)']
 const sum=a=>a.some(Number.isFinite)?a.reduce((s,n)=>s+(n??0),0):null
 const value=(v,i)=>!v?null:i?v[i-1]:sum(v.slice(0,2))
 let state={}
@@ -59,7 +61,7 @@ function chart(){
   $('.scope').innerHTML=`<b>${sign(vals.at(-1)-vals[0])}</b> since ${stamp(a)}`
   $('.curve').innerHTML=`<div class="canvas"><div>${fmt(high)}</div><svg viewBox="0 0 1000 200" preserveAspectRatio="none" role="img" aria-label="${names[metric]} from ${vals[0]} to ${vals.at(-1)}">
   <defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop stop-color="var(--ink)" stop-opacity=".35"/><stop offset="1" stop-color="var(--ink)" stop-opacity="0"/></linearGradient></defs>
-  <path d="M0 20H1000 M0 98H1000 M0 175H1000" stroke="#313641" stroke-dasharray="4 5"/>
+  <path d="M0 20H1000 M0 98H1000 M0 175H1000" stroke="var(--rim)" stroke-dasharray="4 5"/>
   <polygon points="0,200 ${line} 1000,200" fill="url(#wash)"/>
   <polyline points="${line}" fill="none" stroke="var(--ink)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>
   <i></i><div>${range?fmt(low):''}</div></div><input aria-label="Inspect reading" type="range" min="0" max="${pts.length-1}" value="${pts.length-1}">`

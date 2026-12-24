@@ -44,7 +44,7 @@ function compare(){
  let range=rows.filter(r=>!n||r.t>=now-day*n)
  const every=Math.max(1,Math.ceil(range.length/320))
  range=range.filter((r,j,a)=>j%every===0||j===a.length-1)
- const colors=['#ff5264','#69cdff','#ffdb76']
+ const colors=['var(--chart)','var(--series)','var(--third)']
  const selected=[...new Set(picks.map(x=>x.value).filter(Boolean))]
  const lists=rank?range.map(r=>ranked(r,i)):[]
  const lines=selected.map(k=>{
@@ -56,7 +56,7 @@ function compare(){
  const hi=Math.max(...all),lo=Math.min(...all),a=range[0].t
  const x=j=>1000*(range[j].t-a)/(now-a||1),y=v=>hi===lo?90:12+156*(rank?v-lo:hi-v)/(hi-lo)
  const paths=lines.map((l,z)=>l.map((v,j)=>v==null?'':`<path stroke-linecap="round" stroke="${colors[z]}" stroke-width="2.5" vector-effect="non-scaling-stroke" d="M${x(j)} ${y(v)} ${l[j-1]==null?'h0.1':'L'+x(j-1)+' '+y(l[j-1])}"/>`).join('')).join('')
- $('#overlay').innerHTML=`<p>${rank?'Rank 1 is highest. ':''}${format(a)} to ${format(now)}</p><div class="lines"><span>${num(rank?lo:hi)}</span><svg role="img" aria-label="Mod comparison" viewBox="0 0 1000 180" preserveAspectRatio="none"><path stroke="#363c47" d="M0 12H1000 M0 90H1000 M0 168H1000"/>${paths}<line id="needle" y2="180" stroke="#fff"/></svg><span>${hi===lo?'':num(rank?hi:lo)}</span></div><input aria-label="Compare readings" type="range" min="0" max="${range.length-1}" value="${range.length-1}"><div id="legend"></div>`
+ $('#overlay').innerHTML=`<p>${rank?'Rank 1 is highest. ':''}${format(a)} to ${format(now)}</p><div class="lines"><span>${num(rank?lo:hi)}</span><svg role="img" aria-label="Mod comparison" viewBox="0 0 1000 180" preserveAspectRatio="none"><path stroke="var(--rim)" d="M0 12H1000 M0 90H1000 M0 168H1000"/>${paths}<line id="needle" y2="180" stroke="#fff"/></svg><span>${hi===lo?'':num(rank?hi:lo)}</span></div><input aria-label="Compare readings" type="range" min="0" max="${range.length-1}" value="${range.length-1}"><div id="legend"></div>`
  const inspect=j=>{
    $('#needle').setAttribute('x1',x(j));$('#needle').setAttribute('x2',x(j))
    $('#legend').innerHTML='<p>'+format(range[j].t)+'</p>'+selected.map((k,z)=>`<div style="border-color:${colors[z]}">${link(k)} <b>${num(lines[z][j])}</b></div>`).join('')
@@ -76,7 +76,7 @@ $('.axis').textContent='Rates normalized to the nearest available interval. '+wh
 const bins=activity(key,unit),peak=Math.max(...bins.map(b=>b.rate),.01)
 const hour=h=>labels[Math.floor(h/24)]+' '+String(h%24).padStart(2,'0')+':00 UTC'
 const tip=b=>hour(b.h)+' · '+num(b.rate)+' '+what+' per hour · '+b.count+' intervals'
-$('.hours').innerHTML='<div><span></span>'+Array.from({length:24},(_,j)=>`<span>${j%3?'':j}</span>`).join('')+bins.map(b=>(b.h%24?'':'<span>'+labels[b.h/24]+'</span>')+(b.count?`<button data-bin="${b.h}" aria-label="${tip(b)}" style="background:rgba(255,66,88,${.2+.8*b.rate/peak})"></button>`:'<i></i>')).join('')+'</div>'
+$('.hours').innerHTML='<div><span></span>'+Array.from({length:24},(_,j)=>`<span>${j%3?'':j}</span>`).join('')+bins.map(b=>(b.h%24?'':'<span>'+labels[b.h/24]+'</span>')+(b.count?`<button data-bin="${b.h}" aria-label="${tip(b)}" style="--level:${.2+.8*b.rate/peak}"></button>`:'<i></i>')).join('')+'</div>'
 $('.explain').textContent='Select a colored cell to inspect the rate.'
 for(const b of section.querySelectorAll('[data-bin]'))b.onclick=b.onfocus=b.onmouseenter=()=>$('.explain').textContent=tip(bins[b.dataset.bin])
 function list(arr,empty){
@@ -141,20 +141,26 @@ function recapYear(){
  const lines=[['Top game',champ?champ[0]+'  '+signed(champ[1]):'Pending'],['Most downloads gained',winner?winner.game+' · '+winner.title+'  '+signed(s.top[0].n):'Pending'],['Fastest growth',rise?mods.get(rise.k).game+' · '+mods.get(rise.k).title+'  '+signed(100*rise.n/val(s.a,rise.k))+'%':'Pending'],['Platform releases and updates in '+y,num(s.count)]]
  $('#recapText').innerHTML='<p>'+signed(s.n)+' downloads measured from '+range+'. '+(s.complete?'':'Partial year.')+'</p>'+lines.map(([label,value])=>line(label,esc(value))).join('')
  paint=(step=1)=>{
-   ctx.fillStyle='#0b0d12';ctx.fillRect(0,0,1080,1350)
+   const theme=document.documentElement.style
+   const base=theme.getPropertyValue('--bg').trim()||'#0b0d12'
+   const accent=theme.getPropertyValue('--complement')||'#d9e8a4'
+   ctx.fillStyle=base;ctx.fillRect(0,0,1080,1350)
    if(art.naturalWidth){
     const scale=Math.max(1080/art.width,610/art.height)
+    ctx.save()
+    ctx.filter=theme.getPropertyValue('--art')||'none'
     ctx.drawImage(art,(1080-art.width*scale)/2,(610-art.height*scale)/2,art.width*scale,art.height*scale)
+    ctx.restore()
    }
    const bg=ctx.createLinearGradient(0,0,0,610)
-   bg.addColorStop(0,'#080a1055');bg.addColorStop(.52,'#080a1077');bg.addColorStop(1,'#0b0d12')
+   bg.addColorStop(0,base+'55');bg.addColorStop(.52,base+'77');bg.addColorStop(1,base)
    ctx.fillStyle=bg;ctx.fillRect(0,0,1080,620)
    function text(txt,h,size,color='#fff',font='Manrope'){
      ctx.font=(font==='Anton'?'':'bold ')+size+'px '+font
      ctx.fillStyle=color;ctx.fillText(txt,60,h,960)
    }
    text('K78 MODS   /   '+y,107,64,'#fff','Anton')
-   text(s.n==null?'Pending':signed(Math.round(s.n*Math.min(1,step*2))),430,152,'#ff5667','Anton')
+   text(s.n==null?'Pending':signed(Math.round(s.n*Math.min(1,step*2))),430,152,accent,'Anton')
    text('Downloads gained · '+range,510,37)
    lines.forEach(([label,v],j)=>{
      ctx.globalAlpha=Math.max(0,Math.min(1,step*6-j-1))
@@ -162,12 +168,13 @@ function recapYear(){
      text(v,688+153*j,47)
    })
    ctx.globalAlpha=1
-   text('kandro78.github.io',1275,48,'#ff5667','Anton')
+   text('kandro78.github.io',1275,48,accent,'Anton')
    if(!s.complete)text('Partial year',1320,26)
  }
  paint()
 }
 $('#year select').onchange=recapYear
+window.addEventListener('k78palette',()=>paint())
 art.onload=recapYear;art.src='assets/cthulhu.webp'
 document.fonts.ready.then(recapYear);recapYear()
 $('#replay').onclick=()=>{

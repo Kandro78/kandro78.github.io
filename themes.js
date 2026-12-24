@@ -279,17 +279,22 @@ function atmosphere(ctx,w,h,t){
  ctx.restore()
 }
 window.k78Atmosphere=atmosphere
-function privateAtmosphere(){
- const header=document.querySelector('body>header')
+function pageAtmosphere(trigger){
+ const header=document.querySelector('.metrics .mast,main .banner')||document.querySelector('body>header')
  if(!header)return
  const layer=document.createElement('canvas')
  layer.setAttribute('aria-hidden','true')
  layer.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:-1;width:100%;height:100%'
+ layer.className='page-atmosphere'
  header.append(layer)
  const ctx=layer.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
- let frame,visible=true,last=0
+ let frame,visible=true,last=0,paused=reduce.matches
+ const dock=trigger.closest('.dock')
+ const toggle=document.createElement('button')
+ function label(){toggle.textContent=paused?t('Play effects','Effekte starten'):t('Pause effects','Effekte pausieren')}
+ if(dock){trigger.after(toggle);label();toggle.onclick=()=>{paused=!paused;label();reset()}}
  function paint(ms){
-  if(!reduce.matches)frame=requestAnimationFrame(paint)
+  if(!paused)frame=requestAnimationFrame(paint)
   if(ms&&ms-last<65)return
   last=ms
   ctx.clearRect(0,0,layer.width,layer.height)
@@ -304,7 +309,7 @@ function privateAtmosphere(){
  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reset()}).observe(header)
  window.addEventListener('k78palette',reset)
  document.addEventListener('visibilitychange',reset)
- reduce.addEventListener('change',reset)
+ reduce.addEventListener('change',()=>{paused=reduce.matches;label();reset()})
  reset()
 }
 const root=document.documentElement
@@ -376,7 +381,7 @@ document.addEventListener('visibilitychange',update)
 document.addEventListener('DOMContentLoaded',()=>{
  trigger=document.querySelector('#theme,#privateTheme')
  if(!trigger)return
- if(trigger.id==='privateTheme')privateAtmosphere()
+ if(!document.querySelector('.hero .scene'))pageAtmosphere(trigger)
  const style=document.createElement('style')
  style.textContent=`
  html[data-theme] .scene{filter:var(--art)}
@@ -436,6 +441,20 @@ document.addEventListener('DOMContentLoaded',()=>{
   }
   if(!grid.children.length)grid.textContent=t('Star a theme in the full list.','Markiere ein Design in der Gesamtliste.')
  }
+ function syncTheme(){
+  const next=read('theme-mode','manual')
+  mode=['manual','random','clock','season'].includes(next)?next:'manual'
+  chosen=find(read('theme','rlyeh'))||palettes[0]
+  const stars=read('theme-favorites',[])
+  favorites.clear()
+  if(Array.isArray(stars))for(const id of stars)if(find(id))favorites.add(id)
+  apply(current(false))
+  if(picker.open)render()
+ }
+ window.addEventListener('storage',e=>{
+  if(e.key===null||['k78-theme','k78-theme-mode','k78-theme-favorites'].includes(e.key))syncTheme()
+ })
+ window.addEventListener('pageshow',e=>{if(e.persisted)syncTheme()})
  fav.onclick=()=>{showFavorites=!showFavorites;render()}
  picker.querySelector('.pclose').onclick=()=>picker.close()
  picker.addEventListener('click',e=>{

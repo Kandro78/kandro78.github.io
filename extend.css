@@ -28,6 +28,12 @@ html[data-theme] :is(.btn.red,.subnav a:first-child,#detect #pickFolder):hover{b
 html[data-theme] :is(#filters [aria-pressed=true],#pick [aria-pressed=true]){background:var(--surface);border-color:var(--complement);color:var(--complement)}
 html[data-theme] :is(.card:hover,.btn:hover,.support:hover,.search:focus-within,#filters button:hover){border-color:var(--complement)}
 html[data-theme] .gallery [aria-pressed=true]{outline-color:var(--complement)}
+html[data-theme] body.inside{--accent:inherit!important}
+html[data-theme=ember]{--accent:#ff8994}
+.banner img[src="assets/cthulhu.webp"]{filter:var(--art)}
+.banner:after{background:linear-gradient(0deg,var(--bg),color-mix(in srgb,var(--bg) 62%,transparent) 43%,transparent 90%)}
+.banner>.page-atmosphere{opacity:.82;mask-image:linear-gradient(0deg,#0002,#000 58%)}
+body>header>.page-atmosphere{opacity:.6;mask-image:linear-gradient(90deg,#0009,#000,#0009)}
 html[data-theme=abyss] .scene{filter:hue-rotate(188deg)}
 html[data-theme=violet] .scene{filter:hue-rotate(286deg)}
 html[data-theme]:not([data-theme=ember]) :is(header,footer,.tile,.graph){background:var(--surface)}
