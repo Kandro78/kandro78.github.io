@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3133,
+    "downloads": 3136,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2325,
+    "uniqueDownloads": 2327,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -782,7 +782,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3506,
+    "subs": 3507,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1361,
@@ -989,7 +989,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1867,
+    "downloads": 1868,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1010,7 +1010,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1581,
+    "uniqueDownloads": 1582,
     "features": [
       "Weapons",
       "Resources",
@@ -1107,7 +1107,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2035,
+    "downloads": 2036,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1139,10 +1139,10 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1692,
+    "subs": 1693,
     "endorsements": 25,
     "favorites": 127,
-    "uniqueDownloads": 1457,
+    "uniqueDownloads": 1458,
     "features": [
       "God mode",
       "Teleport",
@@ -1291,7 +1291,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8601,
+    "downloads": 8606,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10934,
+    "subs": 10936,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 738,
-    "uniqueDownloads": 5326,
+    "uniqueDownloads": 5330,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10179,
+    "subs": 10183,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5702,
@@ -1586,7 +1586,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2832,
+    "downloads": 2833,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1611,7 +1611,7 @@ const catalog = [
     "subs": 996,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2379,
+    "uniqueDownloads": 2380,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9854,
+    "downloads": 9862,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 142,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3609,
+    "uniqueDownloads": 3612,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2245,7 +2245,7 @@ const catalog = [
     "key": "taintedgrail-cheatmenu",
     "game": "Tainted Grail: The Fall of Avalon",
     "title": "Cheat Menu",
-    "version": "1.2.0",
+    "version": "1.2.2",
     "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
@@ -2262,14 +2262,15 @@ const catalog = [
     "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T17:40:17Z",
+      "2026-12-24T20:57:53Z",
       9,
-      6,
+      9,
       0
     ],
     "changes": [
-      "Unbreakable Lockpicks and the 3x Lockpick Sweet-Spot are now two separate toggles, so picks can be unbreakable at the normal lockpicking difficulty. If you had the old toggle on, both stay on.",
-      "Added separate Day Speed and Night Speed sliders to the World tab.",
+      "Day Speed and Night Speed now go down to 0.05x.",
+      "Numbers typed into a slider's value box are kept to two decimals and no longer jump to the nearest slider step.",
+      "No Encumbrance and Extra Carry Capacity no longer make every hit train Light Armor. Hits now train Light, Medium or Heavy Armor by the armor you wear.",
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
@@ -2452,7 +2453,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 237,
+    "downloads": 239,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2474,7 +2475,7 @@ const catalog = [
       "- Works together with Native Controller Framework."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 182,
+    "uniqueDownloads": 183,
     "reviewCompatibility": true,
     "features": [
       "God mode",
