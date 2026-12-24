@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2988,
+    "subs": 2990,
     "favorites": 135,
     "steamUpdated": 1797166004,
     "features": [
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2188,
+    "downloads": 2190,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1566,
+    "downloads": 1569,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1318,
+    "uniqueDownloads": 1321,
     "features": [
       "First person",
       "Third person",
@@ -475,7 +475,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 217,
+    "downloads": 218,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -497,7 +497,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 188,
+    "uniqueDownloads": 189,
     "features": [
       "Achievements"
     ]
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3492,
+    "downloads": 3493,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1850,
+    "uniqueDownloads": 1851,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2350,
+    "downloads": 2351,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1392,
+    "uniqueDownloads": 1393,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2066,
+    "downloads": 2068,
     "scan": "unverified",
     "category": "Utilities",
     "art": "1297900",
@@ -884,7 +884,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1369,
+    "subs": 1371,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 865,
@@ -1028,7 +1028,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1322,
+    "downloads": 1324,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1050,7 +1050,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1131,
+    "uniqueDownloads": 1133,
     "features": [
       "Weapons",
       "Gold",
@@ -1316,7 +1316,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10956,
+    "subs": 10960,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1288,
+    "subs": 1287,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 513,
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10645,
+    "downloads": 10652,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10197,
+    "subs": 10201,
     "endorsements": 90,
     "favorites": 589,
-    "uniqueDownloads": 5706,
+    "uniqueDownloads": 5707,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1608,7 +1608,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 996,
+    "subs": 995,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2384,
@@ -1986,7 +1986,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2960,
+    "downloads": 2961,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2010,7 +2010,7 @@ const catalog = [
     "subs": 1798,
     "endorsements": 21,
     "favorites": 127,
-    "uniqueDownloads": 1927,
+    "uniqueDownloads": 1928,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2070,7 +2070,7 @@ const catalog = [
     "steamOK": true,
     "subs": 3290,
     "endorsements": 11,
-    "favorites": 124,
+    "favorites": 125,
     "uniqueDownloads": 571,
     "features": [
       "God mode",
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1946,
+    "downloads": 1947,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1390,
+    "uniqueDownloads": 1391,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2313,7 +2313,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1740,
+    "downloads": 1741,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2336,7 +2336,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1326,
+    "uniqueDownloads": 1327,
     "features": [
       "Infinite stamina",
       "Equipment",
