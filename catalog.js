@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3484,
+    "downloads": 3486,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 71,
-    "uniqueDownloads": 1843,
+    "uniqueDownloads": 1845,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2347,
+    "downloads": 2348,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1390,
+    "uniqueDownloads": 1391,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -957,7 +957,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 738,
+    "subs": 739,
     "endorsements": 15,
     "favorites": 39,
     "uniqueDownloads": 1054,
@@ -988,7 +988,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1866,
+    "downloads": 1867,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1009,7 +1009,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1580,
+    "uniqueDownloads": 1581,
     "features": [
       "Weapons",
       "Resources",
@@ -1138,7 +1138,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1688,
+    "subs": 1687,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1454,
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10918,
+    "subs": 10924,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 737,
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10171,
+    "subs": 10170,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5700,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3266,
+    "subs": 3268,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 569,
