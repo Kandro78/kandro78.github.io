@@ -1500,13 +1500,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.2.1",
+    "version": "2.3.0",
     "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 10627,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1517,16 +1517,16 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T06:54:20Z",
+      "2026-12-24T20:17:05Z",
       11,
-      13,
+      14,
       0
     ],
     "changes": [
-      "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
+      "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10174,
+    "subs": 10175,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5701,
@@ -1548,7 +1548,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798095289,
+    "steamUpdated": 1798143436,
     "reviewCompatibility": true
   },
   {
