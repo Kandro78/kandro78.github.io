@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2955,
+    "subs": 2954,
     "favorites": 133,
     "steamUpdated": 1797166004,
     "features": [
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10758,
+    "subs": 10759,
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 728,
