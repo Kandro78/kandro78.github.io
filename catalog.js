@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3026,
+    "downloads": 3031,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2279,
+    "uniqueDownloads": 2280,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -1138,7 +1138,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1673,
+    "subs": 1674,
     "endorsements": 25,
     "favorites": 126,
     "uniqueDownloads": 1439,
@@ -1290,7 +1290,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8502,
+    "downloads": 8505,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1315,11 +1315,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10756,
+    "subs": 10758,
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 728,
-    "uniqueDownloads": 5257,
+    "uniqueDownloads": 5259,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1455,13 +1455,13 @@ const catalog = [
     "key": "magicraft-cheatmenu",
     "game": "Magicraft",
     "title": "Cheat Menu",
-    "version": "1.2.1",
-    "date": "2026-12-17",
+    "version": "1.2.2",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
     "downloads": 520,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "2103140",
     "shots": [
@@ -1472,13 +1472,13 @@ const catalog = [
     "note": "Everything you need: BepInEx 5.4.23.5 plus the cheat menu. Extract into the Magicraft game folder (next to Magicraft.exe) and press F1 in game.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-17T21:18:01Z",
+      "2026-12-24T07:53:30Z",
       8,
-      2,
+      4,
       0
     ],
     "changes": [
-      "Works on the December 17 game update (1.2.74), which rebuilt the game's time scale code: game speed and pausing while the menu is open work again."
+      "Fixed for game version 1.2.76: adding and removing wand slots works again."
     ],
     "endorsements": 4,
     "uniqueDownloads": 390,
@@ -1493,7 +1493,8 @@ const catalog = [
       "Health",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "bannerlord-cheatmenu",
@@ -1525,7 +1526,7 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10107,
+    "subs": 10108,
     "endorsements": 89,
     "favorites": 582,
     "uniqueDownloads": 5673,
@@ -1685,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9690,
+    "downloads": 9693,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1710,7 +1711,7 @@ const catalog = [
     ],
     "endorsements": 141,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3536,
+    "uniqueDownloads": 3538,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1862,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2313,
+    "subs": 2314,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2151,
