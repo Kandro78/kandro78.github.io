@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 405,
+    "githubDownloads": 406,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -882,7 +882,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1344,
+    "subs": 1346,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 857,
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6426,
+    "downloads": 6427,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8494,
+    "downloads": 8495,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1318,7 +1318,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 728,
-    "uniqueDownloads": 5257,
+    "uniqueDownloads": 5258,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1249,
+    "subs": 1250,
     "endorsements": 11,
     "favorites": 157,
     "uniqueDownloads": 507,
@@ -1498,13 +1498,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.2.0",
-    "date": "2026-12-23",
+    "version": "2.2.1",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 10524,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1515,18 +1515,16 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-23T19:03:13Z",
+      "2026-12-24T06:54:20Z",
       11,
-      12,
+      13,
       0
     ],
     "changes": [
-      "- Party tab: Add Troop has a +100 button.",
-      "- The Troop list now includes the mercenaries and caravan guards that the taverns of the chosen culture offer.",
-      "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
+      "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10103,
+    "subs": 10104,
     "endorsements": 89,
     "favorites": 582,
     "uniqueDownloads": 5672,
@@ -1686,7 +1684,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9718,
+    "downloads": 9722,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1711,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 141,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3543,
+    "uniqueDownloads": 3545,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1891,7 +1889,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 812,
+    "downloads": 813,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1913,7 +1911,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 556,
+    "uniqueDownloads": 557,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2249,7 +2247,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 991,
+    "downloads": 992,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2270,7 +2268,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 614,
+    "uniqueDownloads": 615,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2447,7 +2445,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 212,
+    "downloads": 213,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2470,7 +2468,7 @@ const catalog = [
       "- Works together with DA2Lib."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 171,
+    "uniqueDownloads": 172,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2532,13 +2530,13 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.2.0",
-    "date": "2026-12-17",
+    "version": "0.2.1",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
     "downloads": 197,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2549,14 +2547,17 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-17T22:13:02Z",
+      "2026-12-24T06:53:46Z",
       7,
-      1,
+      2,
       0
     ],
     "changes": [
-      "- The menu can now be driven by the K78 Cheat Hub, my free desktop app: switches, multipliers, stats, vigor and items from a separate window with hotkeys. Keep this mod enabled; the hub talks to it.",
-      "- The in-game menu itself is unchanged."
+      "- Damage and One-Hit Kills now work on every hit. Before, the game often ignored them.",
+      "- No Stagger now works: hits no longer interrupt you. You still take damage unless God Mode is on.",
+      "- Strength, Agility, Endurance, Vitality, Radiance and Inferno now change what depends on them, such as max health, max stamina and equip load. Your level changes with them.",
+      "- The Tab key now switches to the next tab, for keyboards without Page Up/Page Down. Page Up and Page Down still work.",
+      "- The key hint at the bottom of the menu names the Tab key too."
     ],
     "endorsements": 2,
     "uniqueDownloads": 174,
@@ -2575,7 +2576,8 @@ const catalog = [
       "Stamina",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "da2-restored",
