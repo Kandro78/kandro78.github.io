@@ -208,10 +208,10 @@ def finish(mods,games,slug,keys):
     save(Path('app.webmanifest'),dict(name='K78 Mods',short_name='K78',start_url='./index.html',scope='./',display='standalone',background_color='#070e12',theme_color='#070e12',icons=[dict(src=f'assets/icon{n}.png',sizes=f'{n}x{n}',type='image/png') for n in (192,512)]))
     im=Image.open('assets/emblem.png').convert('RGBA')
     for n in (192,512):
-        out=Image.new('RGBA',(n,n),'#0b0d12')
+        out=Image.new('RGBA',(n,n),'#070e12')
         icon=im.resize((int(n*.8),int(n*.8)),Image.Resampling.LANCZOS)
         out.alpha_composite(icon,(n//10,n//10));out.save(f'assets/icon{n}.png')
-    files=['index.html','help.html','hub.html','library.html','scan.js','signatures.json','style.css','extra.css','catalog.js','directory.js','site.js','themes.js','extend.js','extend.css','page.js','motion.js','stats.js','assets/emblem.png','assets/Anton-Regular.ttf','assets/Manrope-Medium.ttf','assets/Manrope-ExtraBold.ttf','assets/cthulhu.webp','app.webmanifest']
+    files=['index.html','help.html','hub.html','library.html','scan.js','signatures.json','style.css','extra.css','catalog.js','directory.js','site.js','themes.js','extend.js','extend.css','page.js','motion.js','stats.js','assets/emblem.png','assets/k78-crest.png','assets/icon192.png','assets/icon512.png','assets/Anton-Regular.ttf','assets/Manrope-Medium.ttf','assets/Manrope-ExtraBold.ttf','assets/cthulhu.webp','app.webmanifest']
     sw=Path('tools/worker.js').read_text(encoding='utf8')
     tag=hashlib.sha256(sw.encode()+b''.join(Path(f).read_bytes() for f in files if f!='catalog.js')).hexdigest()[:14]
     Path('sw.js').write_text(sw.replace('PRECACHE',json.dumps(files)).replace('REVISION',tag),encoding='utf8',newline='\n')

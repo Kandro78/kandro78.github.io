@@ -16,6 +16,7 @@ for page in pages:
     text=page.read_text(encoding='utf8')
     for link in re.findall(r'(?:href|src)="([^"]+)"',text):
         if link!='/' and not urlparse(link).scheme and not link.startswith('#'):assert Path(link.split('#')[0]).is_file(),(page,link)
+    assert 'assets/k78-crest.png' in text and 'assets/icon192.png' in text,page
     assert 'og:image' in text
     assert Image.open(root/'social'/(page.stem+'.jpg')).size==(1200,630)
 import xml.etree.ElementTree as ET

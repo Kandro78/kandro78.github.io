@@ -33,7 +33,7 @@ def save(name,body):
         script=Path('tools/visitors.js').read_text(encoding='utf8').replace('SITE_CODE',code)
         body=body.replace('</head>','<script>'+script+'</script></head>',1)
     Path(name).write_text(body,encoding='utf8',newline='\n')
-head='<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/emblem.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extra.css">'
+head='<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/png" sizes="48x48" href="assets/k78-crest.png"><link rel="apple-touch-icon" href="assets/icon192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extra.css">'
 nav='<header><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/emblem.png" alt="">K78<span>MODS</span></a><a href="index.html#mods">Mod library</a><a href="demo.html">Hub demo</a><a href="stats.html">Stats</a><a href="index.html#updates">Updates</a></div></header>'
 social={}
 def metadata(key,name,desc,m,sub):
