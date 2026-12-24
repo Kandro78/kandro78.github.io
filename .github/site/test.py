@@ -41,6 +41,12 @@ with sync_playwright() as pw:
         assert p.locator('.releaseRow').count()==len(ET.parse(feed).findall('./channel/item'))
         assert p.locator('.feedTools a').get_attribute('href')==feed
     for w in [1440,768,390,320]:load('index.html',w)
+    assert p.locator('html').get_attribute('data-theme')=='violet'
+    p.locator('.dock summary').click()
+    for theme in ('ember','abyss','violet'):
+        p.locator('#theme').click()
+        assert p.locator('html').get_attribute('data-theme')==theme
+    p.reload()
     assert p.locator('.card').count()==len(data)-1
     p.locator('.star').first.click()
     p.reload()

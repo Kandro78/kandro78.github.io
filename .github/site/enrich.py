@@ -189,7 +189,8 @@ def decorate(name,body):
     if key=='404':body=body.replace('<head>','<head><base href="/"><meta name="robots" content="noindex">')
     scope=key.removeprefix('rss-')
     feedurl='feeds/'+scope+'.xml' if scope.startswith('game-') else 'feed.xml'
-    body=body.replace('</head>','<link rel="alternate" type="application/rss+xml" href="'+feedurl+'"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#0b0d12"><link rel="stylesheet" href="extend.css"><script defer src="extend.js"></script></head>')
+    theme="""<script>document.documentElement.dataset.theme='violet';try{const t=JSON.parse(localStorage.getItem('k78-theme'));if(['ember','abyss'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>"""
+    body=body.replace('</head>',theme+'<link rel="alternate" type="application/rss+xml" href="'+feedurl+'"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#140e20"><link rel="stylesheet" href="extend.css"><script defer src="extend.js"></script></head>')
     drawer='<details class="dock"><summary aria-label="Menu">☰</summary><div>'
     for url,a,b in [('library','My library','Meine Bibliothek'),('hub','Cheat Hub','Cheat Hub'),('help','Help & FAQ','Hilfe & FAQ'),('community','Community','Community'),('stats','Statistics','Statistiken')]:
         drawer+=href(url+'.html',text(a,b))
@@ -204,7 +205,7 @@ def readers(mods,games,slug,page):
 def finish(mods,games,slug,keys):
     directory={m['key']:{'words':extra(m),'status':check(m)} for m in mods}
     Path('directory.js').write_text('const directory = '+json.dumps(directory,separators=(',',':'))+';\n',encoding='utf8')
-    save(Path('app.webmanifest'),dict(name='K78 Mods',short_name='K78',start_url='./index.html',scope='./',display='standalone',background_color='#0b0d12',theme_color='#0b0d12',icons=[dict(src=f'assets/icon{n}.png',sizes=f'{n}x{n}',type='image/png') for n in (192,512)]))
+    save(Path('app.webmanifest'),dict(name='K78 Mods',short_name='K78',start_url='./index.html',scope='./',display='standalone',background_color='#140e20',theme_color='#140e20',icons=[dict(src=f'assets/icon{n}.png',sizes=f'{n}x{n}',type='image/png') for n in (192,512)]))
     im=Image.open('assets/emblem.png').convert('RGBA')
     for n in (192,512):
         out=Image.new('RGBA',(n,n),'#0b0d12')
