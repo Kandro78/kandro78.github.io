@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2943,
+    "subs": 2945,
     "favorites": 133,
     "steamUpdated": 1797166004,
     "features": [
@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2123,
+    "downloads": 2126,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -164,7 +164,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1102,
+    "uniqueDownloads": 1104,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -669,7 +669,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2332,
+    "downloads": 2333,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -780,7 +780,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3468,
+    "subs": 3470,
     "endorsements": 22,
     "favorites": 126,
     "uniqueDownloads": 1345,
@@ -987,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1852,
+    "downloads": 1854,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1008,7 +1008,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1567,
+    "uniqueDownloads": 1568,
     "features": [
       "Weapons",
       "Resources",
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6412,
+    "downloads": 6414,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1251,7 +1251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 446,
+    "downloads": 447,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1272,7 +1272,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 12,
-    "uniqueDownloads": 371,
+    "uniqueDownloads": 372,
     "features": [
       "Inventory",
       "First person",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8470,
+    "downloads": 8475,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10695,
+    "subs": 10697,
     "reviewCompatibility": true,
     "endorsements": 69,
     "favorites": 724,
-    "uniqueDownloads": 5239,
+    "uniqueDownloads": 5243,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1363,7 +1363,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 220,
+    "subs": 221,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1415,7 +1415,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 732,
+    "downloads": 733,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1440,7 +1440,7 @@ const catalog = [
     "subs": 1243,
     "endorsements": 11,
     "favorites": 157,
-    "uniqueDownloads": 506,
+    "uniqueDownloads": 507,
     "features": [
       "Inventory",
       "Crafting",
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10077,
+    "subs": 10081,
     "endorsements": 89,
     "favorites": 582,
     "uniqueDownloads": 5657,
@@ -1607,7 +1607,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 989,
+    "subs": 990,
     "endorsements": 19,
     "favorites": 36,
     "uniqueDownloads": 2346,
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9661,
+    "downloads": 9666,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1711,7 +1711,7 @@ const catalog = [
     ],
     "endorsements": 140,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3527,
+    "uniqueDownloads": 3528,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1842,7 +1842,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2471,
+    "downloads": 2472,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1866,7 +1866,7 @@ const catalog = [
     "subs": 2307,
     "endorsements": 11,
     "favorites": 92,
-    "uniqueDownloads": 2146,
+    "uniqueDownloads": 2147,
     "features": [
       "God mode",
       "Teleport",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3202,
+    "subs": 3203,
     "endorsements": 11,
     "favorites": 122,
     "uniqueDownloads": 560,
@@ -2249,7 +2249,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 971,
+    "downloads": 973,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2270,7 +2270,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 600,
+    "uniqueDownloads": 602,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2308,7 +2308,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1639,
+    "downloads": 1641,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2330,7 +2330,7 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1254,
+    "uniqueDownloads": 1256,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2404,7 +2404,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 382,
+    "downloads": 383,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2426,7 +2426,7 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 287,
+    "uniqueDownloads": 288,
     "features": [
       "Inventory",
       "Armor",
@@ -2445,7 +2445,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 205,
+    "downloads": 207,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2468,7 +2468,7 @@ const catalog = [
       "- Works together with DA2Lib."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 168,
+    "uniqueDownloads": 169,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2584,7 +2584,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 72,
+    "downloads": 73,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2604,7 +2604,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 68,
+    "uniqueDownloads": 69,
     "features": [
       "Companions",
       "Restored content"
