@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 402,
+    "githubDownloads": 403,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2946,
+    "subs": 2949,
     "favorites": 133,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3018,
+    "downloads": 3020,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2272,
+    "uniqueDownloads": 2273,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -322,7 +322,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1137",
     "steam": "",
     "repo": "",
-    "downloads": 292,
+    "downloads": 293,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -339,7 +339,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 8,
-    "uniqueDownloads": 252,
+    "uniqueDownloads": 253,
     "features": [
       "Perks",
       "Sprint",
@@ -395,7 +395,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1554,
+    "downloads": 1555,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -415,7 +415,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1306,
+    "uniqueDownloads": 1307,
     "features": [
       "First person",
       "Third person",
@@ -987,7 +987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1856,
+    "downloads": 1857,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1008,7 +1008,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1569,
+    "uniqueDownloads": 1570,
     "features": [
       "Weapons",
       "Resources",
@@ -1171,7 +1171,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6417,
+    "downloads": 6420,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1193,7 +1193,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 78,
-    "uniqueDownloads": 4297,
+    "uniqueDownloads": 4299,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1251,7 +1251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 450,
+    "downloads": 451,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1271,7 +1271,7 @@ const catalog = [
     "changes": [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
-    "endorsements": 12,
+    "endorsements": 13,
     "uniqueDownloads": 375,
     "features": [
       "Inventory",
@@ -1289,7 +1289,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8479,
+    "downloads": 8485,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1314,11 +1314,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10711,
+    "subs": 10716,
     "reviewCompatibility": true,
-    "endorsements": 69,
+    "endorsements": 70,
     "favorites": 726,
-    "uniqueDownloads": 5247,
+    "uniqueDownloads": 5251,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1437,7 +1437,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1245,
+    "subs": 1246,
     "endorsements": 11,
     "favorites": 157,
     "uniqueDownloads": 507,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10502,
+    "downloads": 10503,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1526,10 +1526,10 @@ const catalog = [
       "- Recruit Culture also lists the bandit factions, for example Looters, Sea Raiders and Forest Bandits. Recruits, Veterans and Add Troop work with them. Bandit prisoners can never join you, so the Prisoners button asks for another culture."
     ],
     "steamOK": true,
-    "subs": 10087,
+    "subs": 10088,
     "endorsements": 89,
     "favorites": 582,
-    "uniqueDownloads": 5662,
+    "uniqueDownloads": 5663,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1570,7 +1570,7 @@ const catalog = [
     ],
     "note": "See the setup guide on GitHub. Import your Path of Building build, then open the passive tree in game with P.",
     "githubOK": true,
-    "githubDownloads": 45,
+    "githubDownloads": 46,
     "githubVersion": "0.9.3",
     "changes": [
       "* The overlay tells you when a newer version is out: a note with the\n  download link in its window and a tray message. It asks GitHub once per\n  start; switch it off under Settings > Program.\n* Bug reports on GitHub use a form that asks for the version, resolution,\n  UI scale, display mode and log.txt.\n\nUnpack the zip anywhere and run `PoE Tree Overlay.exe` (to update: replace the old folder; settings and tree data in %APPDATA% stay). Windows SmartScreen may warn once (unsigned exe): More info -> Run anyway. See the [README](https://github.com/Kandro78/poe-tree-overlay#readme) for everything else."
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9678,
+    "downloads": 9686,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1797,7 +1797,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1340,
+    "downloads": 1341,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1822,7 +1822,7 @@ const catalog = [
     "subs": 460,
     "endorsements": 9,
     "favorites": 60,
-    "uniqueDownloads": 1110,
+    "uniqueDownloads": 1111,
     "features": [
       "Inventory",
       "Gold",
@@ -1891,7 +1891,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 811,
+    "downloads": 812,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1913,7 +1913,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 555,
+    "uniqueDownloads": 556,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1758,
+    "subs": 1760,
     "endorsements": 20,
     "favorites": 126,
     "uniqueDownloads": 1898,
@@ -2070,9 +2070,9 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3206,
+    "subs": 3209,
     "endorsements": 11,
-    "favorites": 122,
+    "favorites": 123,
     "uniqueDownloads": 561,
     "features": [
       "God mode",
@@ -2202,7 +2202,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1910,
+    "downloads": 1911,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2224,7 +2224,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1360,
+    "uniqueDownloads": 1361,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2249,7 +2249,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 979,
+    "downloads": 982,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2270,7 +2270,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 606,
+    "uniqueDownloads": 609,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2308,7 +2308,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1641,
+    "downloads": 1643,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2330,7 +2330,7 @@ const catalog = [
       "Fixed enemy hits ignoring Damage Taken, even at 0x. Damage Dealt and Immortal Enemies now apply to combat hits through the same game function."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1256,
+    "uniqueDownloads": 1258,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2404,7 +2404,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 383,
+    "downloads": 384,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2426,7 +2426,7 @@ const catalog = [
       "Install over 1.0.0 into the same folder; no file was added or removed. Now also tested on the Steam version."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 288,
+    "uniqueDownloads": 289,
     "features": [
       "Inventory",
       "Armor",
@@ -2535,7 +2535,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 194,
+    "downloads": 195,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2557,7 +2557,7 @@ const catalog = [
       "- The in-game menu itself is unchanged."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 171,
+    "uniqueDownloads": 172,
     "features": [
       "God mode",
       "Infinite stamina",
