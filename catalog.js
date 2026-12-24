@@ -1316,7 +1316,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10936,
+    "subs": 10937,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 738,
@@ -1527,9 +1527,9 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10183,
+    "subs": 10182,
     "endorsements": 89,
-    "favorites": 588,
+    "favorites": 589,
     "uniqueDownloads": 5702,
     "features": [
       "God mode",
