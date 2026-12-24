@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2175,
+    "downloads": 2178,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1133,
+    "uniqueDownloads": 1135,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1563,
+    "downloads": 1564,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1315,
+    "uniqueDownloads": 1316,
     "features": [
       "First person",
       "Third person",
@@ -781,7 +781,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3499,
+    "subs": 3500,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1359,
@@ -1027,7 +1027,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1314,
+    "downloads": 1315,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1049,7 +1049,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1124,
+    "uniqueDownloads": 1125,
     "features": [
       "Weapons",
       "Gold",
@@ -1681,13 +1681,13 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.2",
-    "date": "2026-12-23",
+    "version": "2.5.3",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
     "downloads": 9817,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1698,16 +1698,13 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-23T20:49:08Z",
+      "2026-12-24T19:03:21Z",
       12,
-      54,
+      56,
       0
     ],
     "changes": [
-      "Skyrim VR: Fixed the game freezing when the World tab or the interactive map opens. The menu read the quest target list from the wrong place in memory.",
-      "Skyrim VR: Fixed perk points. The menu showed a wrong number and wrote new points to the wrong place in memory.",
-      "Skyrim VR: The menu now opens in the middle of the view, stays centered when you change its size and can be enlarged to 200%. The position and size values come from Arksman3, who tested them on a Quest 3.",
-      "Skyrim VR: The grips no longer stop switching tabs after the first press."
+      "Player tab: Fixed No-Clip. It switched itself off as soon as the menu closed. It now lets you fly through walls and stays on through loading screens until you switch it off or load a save."
     ],
     "endorsements": 142,
     "reviewCompatibility": true,
