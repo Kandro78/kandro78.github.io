@@ -43,11 +43,10 @@ with sync_playwright() as pw:
     for w in [1440,768,390,320]:load('index.html',w)
     assert p.locator('html').get_attribute('data-theme')=='violet'
     p.locator('.dock summary').click()
-    for theme in ('ember','abyss','violet'):
+    for theme,expected in {'ember':'rgb(98, 232, 213)','abyss':'rgb(255, 150, 120)','violet':'rgb(255, 209, 102)'}.items():
         p.locator('#theme').click()
         assert p.locator('html').get_attribute('data-theme')==theme
-        gold=p.locator('.hero .btn.red').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(255, 209, 102)'
-        assert gold==(theme=='violet'),theme
+        assert p.locator('.hero .btn.red').evaluate("e=>getComputedStyle(e).backgroundColor")==expected,theme
     p.reload()
     assert p.locator('.card').count()==len(data)-1
     p.locator('.star').first.click()
