@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2180,
+    "downloads": 2182,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -475,7 +475,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 216,
+    "downloads": 217,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -497,7 +497,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 187,
+    "uniqueDownloads": 188,
     "features": [
       "Achievements"
     ]
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2057,
+    "downloads": 2058,
     "scan": "unverified",
     "category": "Utilities",
     "art": "1297900",
@@ -745,7 +745,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1691,
+    "uniqueDownloads": 1692,
     "features": [
       "Weapons",
       "Achievements"
@@ -782,7 +782,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3505,
+    "subs": 3506,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1361,
@@ -1028,7 +1028,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1315,
+    "downloads": 1316,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1050,7 +1050,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1125,
+    "uniqueDownloads": 1126,
     "features": [
       "Weapons",
       "Gold",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1691,
+    "subs": 1692,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1457,
@@ -1316,7 +1316,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10932,
+    "subs": 10934,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 738,
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1284,
+    "subs": 1286,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 513,
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10629,
+    "downloads": 10632,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10178,
+    "subs": 10179,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5702,
@@ -1861,7 +1861,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2333,
+    "subs": 2334,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2160,
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1795,
+    "subs": 1794,
     "endorsements": 21,
     "favorites": 127,
     "uniqueDownloads": 1927,
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1944,
+    "downloads": 1946,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1388,
+    "uniqueDownloads": 1390,
     "features": [
       "Unlimited health",
       "Weapons",
