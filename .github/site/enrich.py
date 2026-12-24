@@ -108,7 +108,7 @@ def archive(m,mods):
     return out+'</div>'
 def gamepage(items,slug):
     ordered=sorted(items,key=lambda m:(m['category']!='Patches',m['key'].endswith('-tweaks'),-(m.get('downloads') or m.get('subs') or 0)))
-    s='<div class="subnav">'+href('feeds/'+slug+'.xml','RSS ↗')+href('library.html',text('My library','Meine Bibliothek'))+'</div>'
+    s='<div class="subnav">'+href('rss-'+slug+'.html','RSS ↗')+href('library.html',text('My library','Meine Bibliothek'))+'</div>'
     if slug=='game-g1r':
         s+='<p>'+text('Install the Unofficial Patch before Optional Tweaks. Check the required patch version below. The other mods are separate. Cheat Menu uses F7 and Difficulty Menu uses F8.','Zuerst den Unofficial Patch installieren, danach bei Bedarf Optional Tweaks. Die erforderliche Version steht unten. Die anderen Mods sind unabhängig. F7 öffnet das Cheat-Menü, F8 das Schwierigkeitsmenü.')+'</p>'
     s+='<h2>'+text('Recommended starting point','Empfohlener Einstieg')+'</h2>'
@@ -148,7 +148,7 @@ def help_body():
     return '<div id="setup">'+href('hub.html',text('Hub directory ↗','Hub-Verzeichnis ↗'))+' · '+href('community.html',text('Report a problem ↗','Problem melden ↗'))+'</div>'+''.join('<details '+('open' if i==0 else '')+'><summary>'+text(a,b)+'</summary><p>'+text(c,d)+'</p></details>' for i,(a,b,c,d) in enumerate(topics))
 def community():
     repo='https://github.com/Kandro78/kandro78.github.io/issues'
-    out='<div class="subnav">'+href(repo+'/new?template=bug.yml',text('Report a bug','Fehler melden'))+href(repo+'/new?template=feature.yml',text('Request a feature','Funktion vorschlagen'))+href('feed.xml','RSS')+'</div><p>'+text('GitHub reports are public. Remove personal details and private file paths.','GitHub-Meldungen sind öffentlich. Persönliche Angaben und private Dateipfade entfernen.')+'</p>'
+    out='<div class="subnav">'+href(repo+'/new?template=bug.yml',text('Report a bug','Fehler melden'))+href(repo+'/new?template=feature.yml',text('Request a feature','Funktion vorschlagen'))+href('rss.html','RSS')+'</div><p>'+text('GitHub reports are public. Remove personal details and private file paths.','GitHub-Meldungen sind öffentlich. Persönliche Angaben und private Dateipfade entfernen.')+'</p>'
     out+='<h2>'+text('Roadmap & upcoming releases','Planung und kommende Versionen')+'</h2>'
     for state,a,b in [('planned','Planned','Geplant'),('in-progress','In progress','In Arbeit'),('upcoming','Upcoming releases','Kommende Versionen')]:
         out+='<div class="gameItem">'+href(repo+'?q=is%3Aopen+label%3A'+state,text(a,b)+' ↗')+'</div>'
@@ -158,6 +158,8 @@ def community():
 def feed(name,title,items):
     allowed={m['key']:m for m in items}
     entries=[]
+    cards=[]
+    last=None
     seen=set()
     recent=list(events)+[[m['date'],m['key'],m['version'],'Catalog'] for m in items]
     for d,k,v,platform in sorted(recent,reverse=True):
@@ -166,23 +168,40 @@ def feed(name,title,items):
         m=allowed[k]
         date=format_datetime(dt.datetime.fromisoformat(d).replace(tzinfo=dt.timezone.utc))
         url=base+k+'.html'
+        if d!=last:
+            cards.append(f'<h2><time datetime="{e(d)}">{e(d)}</time></h2>')
+            last=d
+        image='cthulhu' if k=='k78-cheathub' else m['art']
+        version='Workshop' if v=='Workshop' else 'v'+v
+        cards.append(f'<a class="releaseRow" href="{e(k)}.html"><img loading="lazy" src="assets/{e(image)}.webp" alt=""><div><small>{e(m["game"])}</small><strong>{e(m["title"])}</strong></div><b>{e(version)} ↗</b></a>')
         entries.append(f'<item><title>{e(m["game"]+" · "+m["title"]+" "+v)}</title><link>{url}</link><guid isPermaLink="false">{e(k+"-"+v+"-"+d)}</guid><pubDate>{date}</pubDate></item>')
+        if len(entries)==60:break
     Path(name).write_text('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>K78 · '+e(title)+'</title><link>'+base+'</link><description>Mod releases and updates</description>'+''.join(entries[:60])+'</channel></rss>',encoding='utf8')
+    heading=text('All mods','Alle Mods') if name=='feed.xml' else e(title)
+    return ('<div class="releaseFeed"><small>RSS / '+heading+'</small><h1>'+text('Mod updates','Mod-Updates')+'</h1>'
+        '<div class="feedTools"><button class="btn red" id="copyFeed" data-url="'+base+name+'">'+text('Copy RSS link','RSS-Link kopieren')+'</button>'+
+        href(name,text('Raw XML','XML-Datei'))+'</div><div role="status" id="feedStatus">'+
+        text('Paste the link into your RSS reader to subscribe.','Zum Abonnieren den Link in deinen RSS-Reader einfügen.')+'</div>'+
+        ''.join(cards)+'</div>')
 def decorate(name,body):
     if not name.endswith('.html'):return body
     key=name[:-5]
     if key=='404':body=body.replace('<head>','<head><base href="/"><meta name="robots" content="noindex">')
-    feedurl='feeds/'+key+'.xml' if key.startswith('game-') else 'feed.xml'
+    scope=key.removeprefix('rss-')
+    feedurl='feeds/'+scope+'.xml' if scope.startswith('game-') else 'feed.xml'
     body=body.replace('</head>','<link rel="alternate" type="application/rss+xml" href="'+feedurl+'"><link rel="manifest" href="app.webmanifest"><meta name="theme-color" content="#0b0d12"><link rel="stylesheet" href="extend.css"><script defer src="extend.js"></script></head>')
     drawer='<details class="dock"><summary aria-label="Menu">☰</summary><div>'
     for url,a,b in [('library','My library','Meine Bibliothek'),('hub','Cheat Hub','Cheat Hub'),('help','Help & FAQ','Hilfe & FAQ'),('community','Community','Community'),('stats','Statistics','Statistiken')]:
         drawer+=href(url+'.html',text(a,b))
-    drawer+=href('index.html#mods',text('All mods','Alle Mods'))+href('feed.xml','RSS')+'<button id="language">Deutsch / English</button><button id="theme">'+text('Change theme','Design wechseln')+'</button><button id="install" hidden>'+text('Install app','App installieren')+'</button></div></details>'
+    drawer+=href('index.html#mods',text('All mods','Alle Mods'))+href('rss.html','RSS')+'<button id="language">Deutsch / English</button><button id="theme">'+text('Change theme','Design wechseln')+'</button><button id="install" hidden>'+text('Install app','App installieren')+'</button></div></details>'
     return body.replace('</div></header>',drawer+'</div></header>',1)
-def finish(mods,games,slug,keys):
+def readers(mods,games,slug,page):
     Path('feeds').mkdir(exist_ok=True)
-    feed('feed.xml','All mods',mods)
-    for game,items in games.items():feed('feeds/'+slug(items[0])+'.xml',game,items)
+    page('rss','Mod updates','All K78 mod releases',mods[0],feed('feed.xml','All mods',mods),'RSS')
+    for game,items in games.items():
+        scope=slug(items[0])
+        page('rss-'+scope,game+' updates','K78 releases for '+game,items[0],feed('feeds/'+scope+'.xml',game,items),'RSS')
+def finish(mods,games,slug,keys):
     directory={m['key']:{'words':extra(m),'status':check(m)} for m in mods}
     Path('directory.js').write_text('const directory = '+json.dumps(directory,separators=(',',':'))+';\n',encoding='utf8')
     save(Path('app.webmanifest'),dict(name='K78 Mods',short_name='K78',start_url='./index.html',scope='./',display='standalone',background_color='#0b0d12',theme_color='#0b0d12',icons=[dict(src=f'assets/icon{n}.png',sizes=f'{n}x{n}',type='image/png') for n in (192,512)]))

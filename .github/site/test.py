@@ -34,6 +34,12 @@ with sync_playwright() as pw:
         p.goto((root/name).as_uri())
         p.evaluate('document.fonts.ready')
         assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),(name,w)
+    for feed in ('feed.xml','feeds/game-kcd2.xml'):
+        name='rss.html' if feed=='feed.xml' else 'rss-'+Path(feed).stem+'.html'
+        for w in [390,320,1440]:load(name,w)
+        assert p.locator('#copyFeed').get_attribute('data-url')=='https://kandro78.github.io/'+feed
+        assert p.locator('.releaseRow').count()==len(ET.parse(feed).findall('./channel/item'))
+        assert p.locator('.feedTools a').get_attribute('href')==feed
     for w in [1440,768,390,320]:load('index.html',w)
     assert p.locator('.card').count()==len(data)-1
     p.locator('.star').first.click()

@@ -178,7 +178,9 @@ def page_keys(data):
             slug='game-'+k.split('-')[0]
             if groups.setdefault(m['game'],slug)!=slug:raise ValueError('Inconsistent game slug')
     if len(groups)!=len(set(groups.values())) or keys.intersection(groups.values()):raise ValueError('Game slug collision')
-    return keys|set(groups.values())
+    readers={'rss'}|{'rss-'+slug for slug in groups.values()}
+    if keys & readers:raise ValueError('RSS page collision')
+    return keys|set(groups.values())|readers
 
 def github_get(url):
     if not url.startswith('https://api.github.com/'):raise ValueError('Unexpected GitHub URL')

@@ -7,6 +7,19 @@ const de=read('language','en')==='de',t=(en,ger)=>de?ger:en
 document.documentElement.lang=t('en','de')
 document.documentElement.dataset.theme=read('theme','ember')
 const dock=$('.dock')
+const copyFeed=$('#copyFeed')
+if(copyFeed)copyFeed.onclick=async()=>{
+ const status=$('#feedStatus'),url=copyFeed.dataset.url
+ try{
+  await navigator.clipboard.writeText(url)
+  status.textContent=t('RSS link copied. Paste it into your reader.','RSS-Link kopiert. In deinen Reader einfügen.')
+ }catch{
+  const field=document.createElement('input')
+  field.readOnly=true;field.value=url;field.setAttribute('aria-label','RSS URL')
+  status.replaceChildren(t('Select and copy this link:','Link auswählen und kopieren:'),field)
+  field.focus();field.select()
+ }
+}
 if(dock){
  $('#language').onclick=()=>{write('language',t('de','en'));location.reload()}
  $('#theme').onclick=()=>{

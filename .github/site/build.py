@@ -121,6 +121,7 @@ for code,title,subtitle,content in [
  ('404','Lost at sea','Page not found','<p>404 · '+enrich.text('This page could not be found.','Diese Seite wurde nicht gefunden.')+'</p><a class="btn red" href="index.html#mods">Mod library ↗</a>')]:
     page(code,title,subtitle,hub,banner(hub,title,subtitle)+content,subtitle)
 page('demo','Cheat Hub demo','Try the K78 trainer controls in a simulated session.',hub,Path('tools/demo.html').read_text(encoding='utf8'),'Interactive preview')
+enrich.readers(mods,games,slug,page)
 home=Path('tools/home.html').read_text(encoding='utf8')
 index='<details class="wrap directory"><summary>Browse by game</summary><ul>'+''.join(f'<li><a href="{slug(items[0])}.html">{e(g)}</a></li>' for g,items in sorted(games.items()))+'</ul></details>'
 tags=metadata('index','Kandro78','PC mods and Cheat Hub by Kandro78',hub,'Cheat Hub and the mod library')
