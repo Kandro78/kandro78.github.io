@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3119,
+    "downloads": 3120,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2166,
+    "downloads": 2171,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1129,
+    "uniqueDownloads": 1130,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1560,
+    "downloads": 1562,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1312,
+    "uniqueDownloads": 1314,
     "features": [
       "First person",
       "Third person",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2346,
+    "downloads": 2347,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1389,
+    "uniqueDownloads": 1390,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -781,7 +781,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3494,
+    "subs": 3495,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1357,
@@ -957,7 +957,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 737,
+    "subs": 738,
     "endorsements": 15,
     "favorites": 39,
     "uniqueDownloads": 1054,
@@ -1027,7 +1027,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1309,
+    "downloads": 1311,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1049,7 +1049,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1120,
+    "uniqueDownloads": 1121,
     "features": [
       "Weapons",
       "Gold",
@@ -1138,7 +1138,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1682,
+    "subs": 1687,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1450,
@@ -1252,7 +1252,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 472,
+    "downloads": 474,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1273,7 +1273,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 389,
+    "uniqueDownloads": 391,
     "features": [
       "Inventory",
       "First person",
@@ -1290,7 +1290,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8582,
+    "downloads": 8584,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1315,11 +1315,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10904,
+    "subs": 10907,
     "reviewCompatibility": true,
-    "endorsements": 72,
+    "endorsements": 73,
     "favorites": 737,
-    "uniqueDownloads": 5312,
+    "uniqueDownloads": 5314,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1438,7 +1438,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1277,
+    "subs": 1279,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 512,
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10163,
+    "subs": 10166,
     "endorsements": 89,
     "favorites": 587,
     "uniqueDownloads": 5698,
@@ -1585,7 +1585,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2826,
+    "downloads": 2827,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1610,7 +1610,7 @@ const catalog = [
     "subs": 995,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2375,
+    "uniqueDownloads": 2376,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9803,
+    "downloads": 9811,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1711,7 +1711,7 @@ const catalog = [
     ],
     "endorsements": 142,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3588,
+    "uniqueDownloads": 3594,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1863,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2329,
+    "subs": 2330,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2154,
@@ -1891,7 +1891,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 820,
+    "downloads": 821,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1913,7 +1913,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 561,
+    "uniqueDownloads": 562,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1787,
+    "subs": 1789,
     "endorsements": 21,
     "favorites": 126,
     "uniqueDownloads": 1920,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3260,
+    "subs": 3262,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 568,
@@ -2101,7 +2101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 950,
+    "downloads": 951,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2247,13 +2247,13 @@ const catalog = [
     "key": "taintedgrail-cheatmenu",
     "game": "Tainted Grail: The Fall of Avalon",
     "title": "Cheat Menu",
-    "version": "1.0.5",
-    "date": "2026-12-17",
+    "version": "1.2.0",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
     "downloads": 1000,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
     "shots": [
@@ -2264,13 +2264,15 @@ const catalog = [
     "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-20T11:53:53Z",
-      9,
-      3,
+      "2026-12-24T17:40:17Z",
+      10,
+      6,
       0
     ],
     "changes": [
-      "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
+      "Unbreakable Lockpicks and the 3x Lockpick Sweet-Spot are now two separate toggles, so picks can be unbreakable at the normal lockpicking difficulty. If you had the old toggle on, both stay on.",
+      "Added separate Day Speed and Night Speed sliders to the World tab.",
+      "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 9,
     "uniqueDownloads": 619,
@@ -2300,7 +2302,8 @@ const catalog = [
       "No clip",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "ds3-cheatmenu",
@@ -2311,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1710,
+    "downloads": 1711,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2334,7 +2337,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1305,
+    "uniqueDownloads": 1306,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2451,7 +2454,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 228,
+    "downloads": 230,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2593,7 +2596,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 77,
+    "downloads": 78,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2613,7 +2616,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 73,
+    "uniqueDownloads": 74,
     "features": [
       "Companions",
       "Restored content"
