@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3031,
+    "downloads": 3035,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 2280,
+    "uniqueDownloads": 2282,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2138,
+    "downloads": 2139,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1112,
+    "uniqueDownloads": 1113,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -562,7 +562,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 976,
+    "downloads": 977,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -589,7 +589,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 731,
+    "uniqueDownloads": 732,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2029,
+    "downloads": 2030,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -745,7 +745,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1668,
+    "uniqueDownloads": 1669,
     "features": [
       "Weapons",
       "Achievements"
@@ -864,7 +864,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1743,
+    "downloads": 1744,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -886,7 +886,7 @@ const catalog = [
     "subs": 1346,
     "endorsements": 38,
     "favorites": 64,
-    "uniqueDownloads": 855,
+    "uniqueDownloads": 856,
     "features": [
       "Reputation",
       "Followers",
@@ -1172,7 +1172,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6423,
+    "downloads": 6424,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1194,7 +1194,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 78,
-    "uniqueDownloads": 4303,
+    "uniqueDownloads": 4304,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10759,
+    "subs": 10762,
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 728,
@@ -1438,9 +1438,9 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1252,
+    "subs": 1251,
     "endorsements": 11,
-    "favorites": 157,
+    "favorites": 158,
     "uniqueDownloads": 510,
     "features": [
       "Inventory",
@@ -1460,7 +1460,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 520,
+    "downloads": 522,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1505,7 +1505,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10515,
+    "downloads": 10517,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1529,7 +1529,7 @@ const catalog = [
     "subs": 10108,
     "endorsements": 89,
     "favorites": 582,
-    "uniqueDownloads": 5673,
+    "uniqueDownloads": 5674,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9693,
+    "downloads": 9695,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1711,7 +1711,7 @@ const catalog = [
     ],
     "endorsements": 141,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3538,
+    "uniqueDownloads": 3539,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3219,
+    "subs": 3220,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 563,
@@ -2205,7 +2205,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1922,
+    "downloads": 1923,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2227,7 +2227,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1370,
+    "uniqueDownloads": 1371,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2252,7 +2252,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 978,
+    "downloads": 979,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2273,7 +2273,7 @@ const catalog = [
       "Fixed Upgrade Currently Equipped Weapons & Armor: +1 Lv, +5 Lv and Lighten +1 found no equipped items and changed nothing."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 606,
+    "uniqueDownloads": 607,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2311,7 +2311,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1654,
+    "downloads": 1655,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2334,7 +2334,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1265,
+    "uniqueDownloads": 1266,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2409,7 +2409,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 390,
+    "downloads": 394,
     "scan": "unverified",
     "category": "Patches",
     "art": "1238040",
@@ -2431,7 +2431,7 @@ const catalog = [
       "- Install over 1.1.0 into the same folder; two files are new, none was removed."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 294,
+    "uniqueDownloads": 296,
     "features": [
       "Inventory",
       "Armor",
@@ -2451,7 +2451,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 213,
+    "downloads": 214,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2473,7 +2473,7 @@ const catalog = [
       "- Works together with Native Controller Framework."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 172,
+    "uniqueDownloads": 173,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2520,7 +2520,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 122,
+    "subs": 123,
     "endorsements": 1,
     "favorites": 15,
     "uniqueDownloads": 27,
@@ -2593,7 +2593,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 73,
+    "downloads": 74,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2613,7 +2613,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 69,
+    "uniqueDownloads": 70,
     "features": [
       "Companions",
       "Restored content"
