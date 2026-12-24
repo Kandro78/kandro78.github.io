@@ -781,7 +781,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3473,
+    "subs": 3474,
     "endorsements": 22,
     "favorites": 126,
     "uniqueDownloads": 1348,
@@ -1027,7 +1027,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1294,
+    "downloads": 1295,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1049,7 +1049,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1106,
+    "uniqueDownloads": 1107,
     "features": [
       "Weapons",
       "Gold",
@@ -1252,7 +1252,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 454,
+    "downloads": 455,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1273,7 +1273,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 378,
+    "uniqueDownloads": 379,
     "features": [
       "Inventory",
       "First person",
@@ -2444,13 +2444,13 @@ const catalog = [
     "key": "da2-cheatmenu",
     "game": "Dragon Age II",
     "title": "Cheat Menu",
-    "version": "0.2.0",
-    "date": "2026-12-22",
+    "version": "0.2.1",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
     "downloads": 213,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
@@ -2458,18 +2458,17 @@ const catalog = [
       "gallery-605590393517-59495",
       "gallery-605590393517-59496"
     ],
-    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over 0.1.0 if installed. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
+    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over an older version. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-22T07:40:09Z",
+      "2026-12-24T07:02:03Z",
       10,
-      2,
+      3,
       0
     ],
     "changes": [
-      "- New row \"Open Cheat Menu\" in the game's own settings, Options > Key Bindings, below \"Hide main interface\". Primary and secondary key, side mouse buttons and Ctrl combinations work, and a new key works at once.",
-      "- A key set with Key= in DA2CheatMenu.user.ini is taken over into that row.",
-      "- Works together with DA2Lib."
+      "- Fixed: with a 4GB-patched DragonAge2.exe the menu opened, but its cheats and values did not work.",
+      "- Works together with Native Controller Framework."
     ],
     "endorsements": 7,
     "uniqueDownloads": 172,
