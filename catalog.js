@@ -86,8 +86,8 @@ const catalog = [
     "key": "cp2077-cheatmenu",
     "game": "Cyberpunk 2077",
     "title": "Cheat Menu",
-    "version": "1.1.0",
-    "date": "2026-12-01",
+    "version": "1.1.1",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
@@ -100,16 +100,16 @@ const catalog = [
       "gallery-14315126037644-599331",
       "gallery-14315126037644-599332"
     ],
-    "note": "Install with Vortex or extract into the game folder (r6\\scripts\\CheatMenu). For 2.5 and 2.51. Needs RED4ext, redscript 0.5.32 (not 1.0), Codeware and TweakXL. For 2.51 use the December 14 or newer versions.",
+    "note": "Extract the zip into your Cyberpunk 2077 folder so the r6 folders merge, or install it with Vortex. Needs RED4ext, redscript 0.5.32 (not 1.0), Codeware and TweakXL. For patch 2.5 and 2.51; 2.51 needs their versions from December 14 or newer.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-01T08:02:02Z",
+      "2026-12-24T06:54:32Z",
       7,
-      2,
+      3,
       0
     ],
     "changes": [
-      "New: Vehicles category in the Items tab. Pick a single vehicle and press Enter to add it to your garage (request by WardenWolf1982)."
+      "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 27,
     "uniqueDownloads": 2275,
@@ -129,7 +129,8 @@ const catalog = [
       "Stamina",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "dao-cheatmenu",
@@ -1546,7 +1547,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798052608,
+    "steamUpdated": 1798095289,
     "reviewCompatibility": true
   },
   {
@@ -1605,7 +1606,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 991,
+    "subs": 992,
     "endorsements": 20,
     "favorites": 36,
     "uniqueDownloads": 2356,
@@ -2094,8 +2095,8 @@ const catalog = [
     "key": "underrail-cheatmenu",
     "game": "Underrail",
     "title": "Cheat Menu",
-    "version": "3.3.0",
-    "date": "2026-12-01",
+    "version": "3.4.0",
+    "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
@@ -2111,13 +2112,15 @@ const catalog = [
     "note": "Extract into the Underrail folder (next to underrail.exe), start the game with UnderrailCheats.exe, press F8 in game. Updating from 1.1.0 or older: delete the old 0Harmony.dll next to underrail.exe.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-01T17:54:08Z",
+      "2026-12-24T06:54:49Z",
       19,
-      2,
+      4,
       0
     ],
     "changes": [
-      "Item spawner: the Ability Boosters from the Boost Lab (Noxious hideout) are in the Consumables list, one per attribute. Each raises its attribute by 1 like the lab's, without a side effect."
+      "- Feats tab: new \"Mutant acid powers\" switch. Acid Blob Attack is as strong for you as for a mutant character, and the mutant's rusting acid concoction also changes your Acid Blob Attack and Acid Spray.",
+      "- Feats tab: the Faceless infusions (Speed, Focus, Reflexes, Strength) are in the special abilities list, with descriptions.",
+      "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
     "uniqueDownloads": 417,
@@ -2138,7 +2141,8 @@ const catalog = [
       "Game speed",
       "One hit kills",
       "Hotkeys"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "vampirecrawlers-cheatmenu",

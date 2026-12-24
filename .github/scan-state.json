@@ -29,8 +29,8 @@
       "retry": 1798105646
     },
     "3830227288": {
-      "content": "4379573129096528000",
-      "retry": 1798139090
+      "content": "3563268487851782791",
+      "retry": 1798181823
     },
     "3832015651": {
       "content": "665834981168309339",
@@ -82,6 +82,7 @@
     "n:bannerlord-cheatmenu:13632226275306:2.2.1",
     "n:civ5-cheatmenu:5205500363125:1.0.0",
     "n:cp2077-cheatmenu:14315126183912:1.1.0",
+    "n:cp2077-cheatmenu:14315126192607:1.1.1",
     "n:da2-cheatmenu:606590393381:0.2.0",
     "n:da2-communitypatch:606590393377:1.1.0",
     "n:da2-restored:606590393380:1.1.0",
@@ -140,6 +141,8 @@
     "n:tww3-cheatmenu:20259360737867:2.0.3",
     "n:underrail-cheatmenu:12597139079464:3.3.0",
     "n:underrail-cheatmenu:12597139079465:3.3.0",
+    "n:underrail-cheatmenu:12597139079479:3.4.0",
+    "n:underrail-cheatmenu:12597139079480:3.4.0",
     "n:vampirecrawlers-cheatmenu:39290360823877:1.2.1",
     "n:vampirecrawlers-cheatmenu:39290360823878:1.2.1",
     "n:vampiresurvivors-cheatmenu:18893561135718:1.11.0",
