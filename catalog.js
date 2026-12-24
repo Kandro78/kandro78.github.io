@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3115,
+    "downloads": 3116,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3259,
+    "subs": 3261,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 568,
@@ -2520,7 +2520,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 128,
+    "subs": 129,
     "endorsements": 1,
     "favorites": 15,
     "uniqueDownloads": 27,
