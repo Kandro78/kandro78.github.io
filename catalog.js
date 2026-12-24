@@ -781,7 +781,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3498,
+    "subs": 3499,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1359,
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10915,
+    "subs": 10916,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 737,
@@ -1863,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2329,
+    "subs": 2330,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2154,
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1788,
+    "subs": 1790,
     "endorsements": 21,
     "favorites": 127,
     "uniqueDownloads": 1923,
