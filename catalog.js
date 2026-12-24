@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3125,
+    "downloads": 3126,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2320,
+    "uniqueDownloads": 2321,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2054,
+    "downloads": 2056,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -745,7 +745,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1689,
+    "uniqueDownloads": 1691,
     "features": [
       "Weapons",
       "Achievements"
@@ -760,7 +760,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2033,
+    "downloads": 2035,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -784,7 +784,7 @@ const catalog = [
     "subs": 3500,
     "endorsements": 23,
     "favorites": 126,
-    "uniqueDownloads": 1359,
+    "uniqueDownloads": 1361,
     "features": [
       "God mode",
       "Infinite mana",
@@ -1106,7 +1106,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2032,
+    "downloads": 2033,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1141,7 +1141,7 @@ const catalog = [
     "subs": 1687,
     "endorsements": 25,
     "favorites": 127,
-    "uniqueDownloads": 1454,
+    "uniqueDownloads": 1455,
     "features": [
       "God mode",
       "Teleport",
@@ -1172,7 +1172,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6467,
+    "downloads": 6468,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1194,7 +1194,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4328,
+    "uniqueDownloads": 4329,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1315,10 +1315,10 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10924,
+    "subs": 10923,
     "reviewCompatibility": true,
     "endorsements": 74,
-    "favorites": 737,
+    "favorites": 738,
     "uniqueDownloads": 5319,
     "features": [
       "God mode",
@@ -1416,7 +1416,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 738,
+    "downloads": 739,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1441,7 +1441,7 @@ const catalog = [
     "subs": 1281,
     "endorsements": 12,
     "favorites": 162,
-    "uniqueDownloads": 512,
+    "uniqueDownloads": 513,
     "features": [
       "Inventory",
       "Crafting",
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10170,
+    "subs": 10171,
     "endorsements": 89,
     "favorites": 588,
     "uniqueDownloads": 5700,
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9817,
+    "downloads": 9822,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1708,7 +1708,7 @@ const catalog = [
     ],
     "endorsements": 142,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3597,
+    "uniqueDownloads": 3600,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1839,7 +1839,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2481,
+    "downloads": 2484,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1860,10 +1860,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2331,
+    "subs": 2332,
     "endorsements": 11,
     "favorites": 92,
-    "uniqueDownloads": 2154,
+    "uniqueDownloads": 2156,
     "features": [
       "God mode",
       "Teleport",
@@ -2006,7 +2006,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1792,
+    "subs": 1794,
     "endorsements": 21,
     "favorites": 127,
     "uniqueDownloads": 1923,
@@ -2067,7 +2067,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3268,
+    "subs": 3269,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 569,
@@ -2249,7 +2249,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1015,
+    "downloads": 1018,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2272,7 +2272,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 624,
+    "uniqueDownloads": 625,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2451,7 +2451,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 233,
+    "downloads": 235,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2473,7 +2473,7 @@ const catalog = [
       "- Works together with Native Controller Framework."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 180,
+    "uniqueDownloads": 181,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2540,7 +2540,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 215,
+    "downloads": 216,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2565,7 +2565,7 @@ const catalog = [
       "- The key hint at the bottom of the menu names the Tab key too."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 188,
+    "uniqueDownloads": 189,
     "features": [
       "God mode",
       "Infinite stamina",
