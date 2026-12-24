@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 2980,
+    "subs": 2981,
     "favorites": 135,
     "steamUpdated": 1797166004,
     "features": [
@@ -883,7 +883,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1360,
+    "subs": 1361,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 862,
@@ -1138,7 +1138,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1689,
+    "subs": 1690,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1453,
@@ -1172,7 +1172,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6464,
+    "downloads": 6466,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1194,7 +1194,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4326,
+    "uniqueDownloads": 4328,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10909,
+    "subs": 10911,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 737,
@@ -1526,7 +1526,7 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10169,
+    "subs": 10170,
     "endorsements": 89,
     "favorites": 587,
     "uniqueDownloads": 5698,
@@ -1686,7 +1686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9812,
+    "downloads": 9813,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3264,
+    "subs": 3263,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 568,
