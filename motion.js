@@ -68,6 +68,11 @@ function draw(ms){
   for(let i=0;i<5;i++)glow(width*(.2+i*.18+.08*Math.sin(t*.25+i)),height*3.23+50*Math.cos(i+t*.33),width*.2,'#83d8e51a')
   ctx.restore()
   const {effect,accent,primary}=palette
+  if(effect==='sea'){
+    ctx.globalAlpha=1
+    window.k78Sea(ctx,width,scene.clientHeight,t)
+    return
+  }
   for(const [a,b,size] of sparks){
     const y=(b+t*.023*size)%1
     ctx.globalAlpha=Math.sin(y*Math.PI)*.82

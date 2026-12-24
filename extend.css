@@ -130,3 +130,10 @@ html:lang(en) .native{display:none}
 #findings textarea{width:100%;min-height:110px}
 @media(max-width:600px){.healthRow summary span+span{flex-basis:100%}.scanTotals div{flex-basis:33%}#findings>small{display:block}}
 #detect #scan-restore{margin-top:14px}
+
+html[data-theme=rlyeh] .hero::after{background:linear-gradient(0deg,#070e12,transparent 35%),linear-gradient(90deg,#070e12f5,#070e12aa 33%,transparent 65%),linear-gradient(155deg,#05141920 42%,#39254866 100%)}
+html[data-theme=rlyeh] .hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 68% 7%,#8cad7240,transparent 37%),radial-gradient(ellipse at 89% 87%,#61457940,transparent 46%);mix-blend-mode:screen}
+html[data-theme=rlyeh] :is(h1,h2){color:#ebe7d6}
+html[data-theme=rlyeh] :is(.support,.search,.sort,#filters button:not([aria-pressed=true])){background:#0d191b;border-color:#263c38}
+html[data-theme=rlyeh] .btn.red{box-shadow:0 0 24px #d9e8a41c}
+@media(max-width:730px){html[data-theme=rlyeh] .hero::after{background:linear-gradient(0deg,#070e12 35%,transparent 69%),linear-gradient(155deg,transparent 30%,#39254866 65%)}}

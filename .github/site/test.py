@@ -41,16 +41,16 @@ with sync_playwright() as pw:
         assert p.locator('.releaseRow').count()==len(ET.parse(feed).findall('./channel/item'))
         assert p.locator('.feedTools a').get_attribute('href')==feed
     for w in [1440,768,390,320]:load('index.html',w)
-    assert p.locator('html').get_attribute('data-theme')=='violet'
+    assert p.locator('html').get_attribute('data-theme')=='rlyeh'
     p.locator('.dock summary').click()
     p.locator('#theme').click()
-    assert p.locator('[data-palette]').count()==16
+    assert p.locator('[data-palette]').count()==17
     assert p.locator('#palettePicker select').bounding_box()['x']>=p.locator('#palettePicker').bounding_box()['x']
     p.locator('[data-palette=venom] + .pstar').click()
     p.locator('#palettePicker select').select_option('random')
     assert p.locator('html').get_attribute('data-theme')=='venom'
     p.locator('[data-palette=venom] + .pstar').click()
-    for theme,expected in {'ember':'rgb(98, 232, 213)','abyss':'rgb(255, 150, 120)','violet':'rgb(255, 209, 102)'}.items():
+    for theme,expected in {'rlyeh':'rgb(217, 232, 164)','ember':'rgb(98, 232, 213)','abyss':'rgb(255, 150, 120)','violet':'rgb(255, 209, 102)'}.items():
         p.locator('[data-palette='+theme+']').click()
         p.wait_for_timeout(400)
         assert p.locator('html').get_attribute('data-theme')==theme

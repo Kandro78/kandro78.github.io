@@ -1,6 +1,7 @@
 // Name, background, panel, primary, highlight, artwork hue, particle motion.
 (()=>{
 const palettes=[
+  ["R'lyeh","070e12","112123","72ae99","d9e8a4",153,"sea"],
   ["Violet","140e20","271936","ab62f3","ffd166",286,"rise"],
   ["Ember","0b0d12","181c25","ff364a","62e8d5",0,"rise"],
   ["Abyss","061621","0c2634","20aac3","ff9678",188,"bubble"],
@@ -18,8 +19,82 @@ const palettes=[
   ["Christmas","051810","103324","45bb83","ff958c",150,"snow"],
   ["New Year","090e29","1a244b","85acff","ffda76",223,"spark"]
 ].map(([name,bg,panel,primary,accent,hue,motion])=>({
- name,id:name.toLowerCase().replaceAll(' ','-'),bg:'#'+bg,panel:'#'+panel,primary:'#'+primary,accent:'#'+accent,hue,motion
+ name,id:name.toLowerCase().replace("'",'').replaceAll(' ','-'),bg:'#'+bg,panel:'#'+panel,primary:'#'+primary,accent:'#'+accent,hue,motion
 }))
+// R'lyeh uses the hero's existing animation clock and pause control.
+const sigils=['M-6 7L0 -9L6 7M-5 2L5 2M0 2V10','M0 -10V10M-6 -6L0 0L6 -6M-5 6L0 2L5 6','M0 -9L6 0L0 9L-6 0ZM0 -9V9','M-5 -8V8L5 -2L-5 -6M5 8L0 3'].map(d=>new Path2D(d))
+const bolt=new Path2D('M0 0L-9 12L-7 14L-19 25L-14 24L-28 43M-9 12L-15 13L-23 20')
+function sea(ctx,w,h,t){
+ if(!w||!h)return
+ ctx.save()
+ ctx.globalCompositeOperation='screen'
+ function mist(x,y,rx,ry,c){
+  ctx.save();ctx.translate(x,y);ctx.scale(rx,ry)
+  const g=ctx.createRadialGradient(0,0,0,0,0,1)
+  g.addColorStop(0,c);g.addColorStop(1,'transparent')
+  ctx.fillStyle=g;ctx.fillRect(-1,-1,2,2);ctx.restore()
+ }
+ for(let i=0;i<14;i++){
+  const u=(i*.382+t*(i%2?.009:.015))%1
+  const x=w*(1.6*u-.3),y=h*(.81+.08*Math.sin(t*.26+9*i))
+  mist(x,y,w*(.17+.05*Math.sin(i)),h*(.09+.055*Math.cos(t*.2+i)),i%2?'#9783ba33':'#87b6aa2b')
+ }
+ const cx=w*(w<730?.5:.68),cy=h*.47,r=Math.min(h*.45,w*.29)
+ ctx.strokeStyle='#d9e8a4';ctx.lineWidth=1.15
+ for(let i=0;i<17;i++){
+  const a=i*.185-1.48
+  ctx.save();ctx.translate(cx+r*Math.sin(a),cy-r*Math.cos(a));ctx.rotate(a)
+  ctx.globalAlpha=.2+.1*Math.sin(t*.65+i*1.7)
+  const scale=Math.min(1,r/155);ctx.scale(scale,scale)
+  ctx.stroke(sigils[i%4]);ctx.restore()
+ }
+ for(let i=0;i<48;i++){
+  const u=(i*.618+t*(.011+(i%5)*.003))%1
+  const x=w*(.5+.48*Math.sin(16*i+.02*t)) + 8*Math.sin(t*.4+i),y=h*(1-u)
+  ctx.globalAlpha=Math.sin(u*Math.PI)*(.48+.26*Math.sin(i+t))
+  const s=2+i%4
+  mist(x,y,s*1.7,s*1.7,'#77f1cb99')
+  ctx.fillStyle='#e2f8bd';ctx.beginPath();ctx.arc(x,y,s*.28,0,Math.PI*2);ctx.fill()
+ }
+ const f=(t+12)%23
+ if(f<1.1){
+  ctx.globalAlpha=.55*Math.sin(f*Math.PI/1.1)
+  mist(w*.89,0,w*.22,h*.58,'#b3c9ff70')
+  ctx.translate(w*.94,0);ctx.scale(h/175,h/175)
+  ctx.strokeStyle='#d5efffbb';ctx.lineWidth=.55;ctx.stroke(bolt)
+ }
+ ctx.restore()
+}
+window.k78Sea=sea
+function privateSea(){
+ const header=document.querySelector('body>header')
+ if(!header)return
+ const layer=document.createElement('canvas')
+ layer.setAttribute('aria-hidden','true')
+ layer.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:-1;width:100%;height:100%'
+ header.append(layer)
+ const ctx=layer.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
+ let frame,visible=true,last=0
+ function paint(ms){
+  if(!reduce.matches)frame=requestAnimationFrame(paint)
+  if(ms&&ms-last<65)return
+  last=ms
+  ctx.clearRect(0,0,layer.width,layer.height)
+  sea(ctx,layer.width,layer.height,ms/1000)
+ }
+ function reset(){
+  cancelAnimationFrame(frame)
+  layer.hidden=active.id!=='rlyeh'
+  if(layer.hidden||!visible||document.hidden)return
+  layer.width=header.clientWidth;layer.height=header.clientHeight;paint(0)
+ }
+ new ResizeObserver(reset).observe(header)
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;reset()}).observe(header)
+ window.addEventListener('k78palette',reset)
+ document.addEventListener('visibilitychange',reset)
+ reduce.addEventListener('change',reset)
+ reset()
+}
 const root=document.documentElement
 const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem('k78-'+key))??fallback}catch{return fallback}}
 const save=(key,value)=>{try{localStorage.setItem('k78-'+key,JSON.stringify(value))}catch{if(note)note.textContent=t('Storage unavailable','Speicher nicht verfügbar')}}
@@ -27,7 +102,7 @@ const t=(en,de)=>read('language','en')==='de'?de:en
 const find=id=>palettes.find(p=>p.id===id)
 const saved=read('theme-favorites',[])
 const favorites=new Set(Array.isArray(saved)?saved.filter(find):[])
-let chosen=find(read('theme','violet'))||palettes[0]
+let chosen=find(read('theme','rlyeh'))||palettes[0]
 let mode=read('theme-mode','manual')
 if(!['manual','random','clock','season'].includes(mode))mode='manual'
 let active,note,picker,select,trigger,grid,showFavorites=false
@@ -60,7 +135,9 @@ function apply(p){
  '--complement-hover':p.id==='violet'?'#ffe3a1':'color-mix(in srgb,'+p.accent+' 68%,white)',
  '--art':p.id==='monochrome'?'grayscale(1)':p.id==='obsidian'?'grayscale(1) brightness(.53)':'hue-rotate('+p.hue+'deg)',
  '--light':p.primary,'--eye':p.accent}
- if(palettes.indexOf(p)>2){
+ if(p.id==='rlyeh'){
+  Object.assign(vars,{'--accent':'#90bcaa','--edge':'#2e4641','--light':'#76ac96','--art':'hue-rotate(153deg) saturate(.47) brightness(.92)','--complement-hover':'#ebf3c6'})
+ }else if(!['violet','ember','abyss'].includes(p.id)){
   vars['--accent']='color-mix(in srgb,'+p.primary+' 60%,white)'
   vars['--edge']='color-mix(in srgb,'+p.primary+' 30%,'+p.panel+')'
  }
@@ -87,6 +164,7 @@ document.addEventListener('visibilitychange',update)
 document.addEventListener('DOMContentLoaded',()=>{
  trigger=document.querySelector('#theme,#privateTheme')
  if(!trigger)return
+ if(trigger.id==='privateTheme')privateSea()
  const style=document.createElement('style')
  style.textContent=`
  html[data-theme] .scene{filter:var(--art)}
