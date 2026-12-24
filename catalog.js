@@ -140,7 +140,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2132,
+    "downloads": 2133,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -164,7 +164,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1108,
+    "uniqueDownloads": 1109,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -561,7 +561,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 976,
+    "downloads": 977,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -588,7 +588,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 732,
+    "uniqueDownloads": 733,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -617,7 +617,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3473,
+    "downloads": 3475,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -638,7 +638,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 70,
-    "uniqueDownloads": 1831,
+    "uniqueDownloads": 1833,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -721,7 +721,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2024,
+    "downloads": 2026,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -1026,7 +1026,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1292,
+    "downloads": 1294,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1048,7 +1048,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1104,
+    "uniqueDownloads": 1106,
     "features": [
       "Weapons",
       "Gold",
@@ -1314,7 +1314,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10732,
+    "subs": 10735,
     "reviewCompatibility": true,
     "endorsements": 70,
     "favorites": 726,
@@ -1503,7 +1503,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10513,
+    "downloads": 10514,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1529,7 +1529,7 @@ const catalog = [
     "subs": 10097,
     "endorsements": 89,
     "favorites": 582,
-    "uniqueDownloads": 5668,
+    "uniqueDownloads": 5669,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1760,7 +1760,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 647,
+    "downloads": 648,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1765,
+    "subs": 1766,
     "endorsements": 20,
     "favorites": 126,
     "uniqueDownloads": 1899,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3211,
+    "subs": 3212,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 561,
@@ -2308,7 +2308,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1646,
+    "downloads": 1648,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2331,7 +2331,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1260,
+    "uniqueDownloads": 1261,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2356,7 +2356,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 527,
+    "downloads": 528,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2378,7 +2378,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 458,
+    "uniqueDownloads": 459,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2586,7 +2586,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 73,
+    "downloads": 74,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2606,7 +2606,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 69,
+    "uniqueDownloads": 70,
     "features": [
       "Companions",
       "Restored content"
