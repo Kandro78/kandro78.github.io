@@ -1027,7 +1027,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1313,
+    "downloads": 1314,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1049,7 +1049,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1123,
+    "uniqueDownloads": 1124,
     "features": [
       "Weapons",
       "Gold",
@@ -1315,7 +1315,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10916,
+    "subs": 10917,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 737,
@@ -1505,7 +1505,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10614,
+    "downloads": 10621,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1526,10 +1526,10 @@ const catalog = [
       "- Show All Parties no longer crashes the game with War Sails. Every party on land is still visible, however far away; ships only show within your spotting range."
     ],
     "steamOK": true,
-    "subs": 10170,
+    "subs": 10171,
     "endorsements": 89,
     "favorites": 587,
-    "uniqueDownloads": 5699,
+    "uniqueDownloads": 5700,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1607,7 +1607,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 995,
+    "subs": 996,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2376,
@@ -1863,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2330,
+    "subs": 2331,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2154,
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1790,
+    "subs": 1791,
     "endorsements": 21,
     "favorites": 127,
     "uniqueDownloads": 1923,
@@ -2049,7 +2049,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 826,
+    "downloads": 827,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2070,10 +2070,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3263,
+    "subs": 3265,
     "endorsements": 11,
     "favorites": 123,
-    "uniqueDownloads": 568,
+    "uniqueDownloads": 569,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2205,7 +2205,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1941,
+    "downloads": 1942,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2227,7 +2227,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1385,
+    "uniqueDownloads": 1386,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1720,
+    "downloads": 1724,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2337,7 +2337,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1312,
+    "uniqueDownloads": 1315,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2596,7 +2596,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 80,
+    "downloads": 81,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2616,7 +2616,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 75,
+    "uniqueDownloads": 76,
     "features": [
       "Companions",
       "Restored content"
