@@ -12,11 +12,14 @@ assert {p.stem for p in pages}==page_keys(data)
 for m in data[1:]:
     assert Path('assets/'+m['art']+'.webp').is_file()
     assert any(m[k] for k in ('nexus','steam','repo'))
+with Image.open(root/'assets/k78-crest.png') as face:
+    assert face.size==(144,144) and face.mode=='RGBA' and face.getpixel((0,0))[3]==0
 for page in pages:
     text=page.read_text(encoding='utf8')
     for link in re.findall(r'(?:href|src)="([^"]+)"',text):
         if link!='/' and not urlparse(link).scheme and not link.startswith('#'):assert Path(link.split('#')[0]).is_file(),(page,link)
-    assert 'assets/k78-crest.png' in text and 'assets/icon192.png' in text,page
+    assert 'sizes="144x144" href="assets/k78-crest.png"' in text and 'assets/icon192.png' in text,page
+    assert '<img src="assets/k78-crest.png"' in text,page
     assert 'og:image' in text
     assert Image.open(root/'social'/(page.stem+'.jpg')).size==(1200,630)
 import xml.etree.ElementTree as ET
