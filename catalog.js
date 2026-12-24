@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2171,
+    "downloads": 2175,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1130,
+    "uniqueDownloads": 1133,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2049,
+    "downloads": 2051,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -745,7 +745,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1685,
+    "uniqueDownloads": 1686,
     "features": [
       "Weapons",
       "Achievements"
@@ -1505,7 +1505,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10610,
+    "downloads": 10611,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1797,7 +1797,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1346,
+    "downloads": 1347,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1822,7 +1822,7 @@ const catalog = [
     "subs": 462,
     "endorsements": 9,
     "favorites": 60,
-    "uniqueDownloads": 1114,
+    "uniqueDownloads": 1115,
     "features": [
       "Inventory",
       "Gold",
@@ -1988,7 +1988,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2949,
+    "downloads": 2950,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2009,10 +2009,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1789,
+    "subs": 1788,
     "endorsements": 21,
     "favorites": 126,
-    "uniqueDownloads": 1920,
+    "uniqueDownloads": 1921,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3262,
+    "subs": 3263,
     "endorsements": 11,
     "favorites": 123,
     "uniqueDownloads": 568,
@@ -2274,7 +2274,7 @@ const catalog = [
       "Added separate Day Speed and Night Speed sliders to the World tab.",
       "Both game versions (IL2CPP and Mono) get this update."
     ],
-    "endorsements": 9,
+    "endorsements": 10,
     "uniqueDownloads": 619,
     "features": [
       "God mode",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1711,
+    "downloads": 1717,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2337,7 +2337,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1306,
+    "uniqueDownloads": 1310,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2362,7 +2362,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 544,
+    "downloads": 546,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2384,7 +2384,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 474,
+    "uniqueDownloads": 476,
     "features": [
       "God mode",
       "Infinite stamina",
