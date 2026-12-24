@@ -884,7 +884,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1367,
+    "subs": 1368,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 865,
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1036,
+    "downloads": 1038,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 632,
+    "uniqueDownloads": 633,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2411,7 +2411,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 421,
+    "downloads": 422,
     "scan": "unverified",
     "category": "Patches",
     "art": "1238040",
@@ -2448,12 +2448,12 @@ const catalog = [
     "key": "da2-cheatmenu",
     "game": "Dragon Age II",
     "title": "Cheat Menu",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "date": "2026-12-24",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 239,
+    "downloads": 240,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2465,14 +2465,16 @@ const catalog = [
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over an older version. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T07:02:03Z",
+      "2026-12-24T21:49:25Z",
       10,
-      3,
+      4,
       0
     ],
     "changes": [
-      "- Fixed: with a 4GB-patched DragonAge2.exe the menu opened, but its cheats and values did not work.",
-      "- Works together with Native Controller Framework."
+      "- Fixed: added inventory slots were lost when the game sets up Hawke's class, as in the prologue. The menu now puts them back.",
+      "- Fixed: with Gold gained or Experience gained changed, loading a save could count the loaded gold or experience as a gain and multiply it.",
+      "- Fixed: Damage dealt, Damage taken and Party speed were too strong or too weak for characters with damage resistance or speed bonuses.",
+      "- The message after adding or removing inventory slots shows how many really changed."
     ],
     "endorsements": 7,
     "uniqueDownloads": 183,
@@ -2542,7 +2544,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 216,
+    "downloads": 218,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2567,7 +2569,7 @@ const catalog = [
       "- The key hint at the bottom of the menu names the Tab key too."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 189,
+    "uniqueDownloads": 190,
     "features": [
       "God mode",
       "Infinite stamina",
