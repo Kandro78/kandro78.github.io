@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2229,
+    "downloads": 2230,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3522,
+    "downloads": 3524,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1875,
+    "uniqueDownloads": 1876,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2374,
+    "downloads": 2376,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1407,
+    "uniqueDownloads": 1408,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -969,7 +969,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 746,
+    "subs": 747,
     "endorsements": 15,
     "favorites": 40,
     "uniqueDownloads": 1062,
@@ -1118,7 +1118,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2046,
+    "downloads": 2048,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
@@ -1142,7 +1142,7 @@ const catalog = [
     "subs": 1732,
     "endorsements": 27,
     "favorites": 132,
-    "uniqueDownloads": 1463,
+    "uniqueDownloads": 1464,
     "features": [
       "God mode",
       "Teleport",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8746,
+    "downloads": 8748,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11176,
+    "subs": 11182,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 743,
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1310,
+    "subs": 1311,
     "endorsements": 12,
     "favorites": 163,
     "uniqueDownloads": 523,
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10804,
+    "downloads": 10811,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10317,
+    "subs": 10322,
     "endorsements": 92,
     "favorites": 596,
-    "uniqueDownloads": 5773,
+    "uniqueDownloads": 5776,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1682,13 +1682,13 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.3",
-    "date": "2026-12-24",
+    "version": "2.5.4",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10063,
-    "scan": "cleared",
+    "downloads": 10066,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1699,17 +1699,17 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T19:03:21Z",
+      "2026-12-25T16:01:32Z",
       12,
-      56,
+      58,
       0
     ],
     "changes": [
-      "Player tab: Fixed No-Clip. It switched itself off as soon as the menu closed. It now lets you fly through walls and stays on through loading screens until you switch it off or load a save."
+      "World tab: The Collectibles Tracker and the Interactive Map now teleport you right to the Unusual Gem that Skyrim patch 1.4 moved from Elenwen's Solar to Reeking Cave. Before, you landed in the cave but far away from the gem. The tracker now lists it under Reeking Cave."
     ],
     "endorsements": 144,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3674,
+    "uniqueDownloads": 3675,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1758,7 +1758,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 662,
+    "downloads": 663,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1778,7 +1778,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 580,
+    "uniqueDownloads": 581,
     "features": [
       "First person",
       "Jump height",
@@ -1861,7 +1861,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2349,
+    "subs": 2350,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2171,
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1825,
+    "subs": 1824,
     "endorsements": 22,
     "favorites": 132,
     "uniqueDownloads": 1947,
@@ -2047,7 +2047,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 845,
+    "downloads": 846,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2068,10 +2068,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3368,
+    "subs": 3369,
     "endorsements": 11,
     "favorites": 125,
-    "uniqueDownloads": 582,
+    "uniqueDownloads": 583,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1966,
+    "downloads": 1967,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1404,
+    "uniqueDownloads": 1405,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1109,
+    "downloads": 1110,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 666,
+    "uniqueDownloads": 667,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1809,
+    "downloads": 1812,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2336,7 +2336,7 @@ const catalog = [
       "If your save is already stuck, pick Nameless King on the Bosses page once and beat him again. The fog then clears as usual."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1376,
+    "uniqueDownloads": 1378,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2361,7 +2361,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 578,
+    "downloads": 579,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2383,7 +2383,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 506,
+    "uniqueDownloads": 507,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2411,7 +2411,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 442,
+    "downloads": 445,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2433,7 +2433,7 @@ const catalog = [
       "- Install over 1.1.0 into the same folder; two files are new, none was removed."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 314,
+    "uniqueDownloads": 316,
     "features": [
       "Inventory",
       "Armor",
@@ -2453,7 +2453,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 258,
+    "downloads": 259,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2628,7 +2628,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 11,
+    "downloads": 20,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2639,7 +2639,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 7,
+    "uniqueDownloads": 13,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
