@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3545,
+    "subs": 3547,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1376,
@@ -1000,7 +1000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1899,
+    "downloads": 1900,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1021,7 +1021,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1608,
+    "uniqueDownloads": 1609,
     "features": [
       "Weapons",
       "Resources",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1733,
+    "subs": 1734,
     "endorsements": 27,
     "favorites": 132,
     "uniqueDownloads": 1467,
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6528,
+    "downloads": 6529,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11194,
+    "subs": 11195,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 744,
@@ -1439,9 +1439,9 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1313,
+    "subs": 1315,
     "endorsements": 12,
-    "favorites": 163,
+    "favorites": 164,
     "uniqueDownloads": 523,
     "features": [
       "Inventory",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10824,
+    "downloads": 10830,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10326,
+    "subs": 10327,
     "endorsements": 93,
     "favorites": 599,
-    "uniqueDownloads": 5783,
+    "uniqueDownloads": 5785,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1608,7 +1608,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1004,
+    "subs": 1005,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2411,
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3377,
+    "subs": 3379,
     "endorsements": 11,
     "favorites": 126,
     "uniqueDownloads": 583,
@@ -2362,7 +2362,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 580,
+    "downloads": 581,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2384,7 +2384,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 508,
+    "uniqueDownloads": 509,
     "features": [
       "God mode",
       "Infinite stamina",
