@@ -155,6 +155,9 @@
     "n:taintedgrail-cheatmenu:25280177506413:1.2.2",
     "n:taintedgrail-cheatmenu:25280177506414:1.2.2",
     "n:taintedgrail-cheatmenu:25280177506415:1.2.2",
+    "n:taintedgrail-cheatmenu:25280177506417:1.2.3",
+    "n:taintedgrail-cheatmenu:25280177506418:1.2.3",
+    "n:taintedgrail-cheatmenu:25280177506419:1.2.3",
     "n:tww3-cheatmenu:20259360737867:2.0.3",
     "n:underrail-cheatmenu:12597139079464:3.3.0",
     "n:underrail-cheatmenu:12597139079465:3.3.0",
@@ -176,7 +179,9 @@
     "w:kenshi-2270:6277036266325354936:2.0.0",
     "w:projectzomboid-477:5600244498228334432:1.3.1"
   ],
-  "retry": [],
+  "retry": [
+    "kcd2-cheatmenu"
+  ],
   "since": {
     "k78-cheathub": "2026-12-22T07:13:59Z",
     "poe1-treeoverlay": "2026-11-01T23:28:08Z"

@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 420,
+    "githubDownloads": 421,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3001,
+    "subs": 3002,
     "favorites": 136,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3162,
+    "downloads": 3164,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1709,
+    "subs": 1710,
     "endorsements": 25,
     "favorites": 130,
     "uniqueDownloads": 1462,
@@ -1287,13 +1287,13 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.6.0",
-    "date": "2026-12-21",
+    "version": "3.7.0",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 8643,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1304,20 +1304,19 @@ const catalog = [
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T22:14:43Z",
+      "2026-12-25T04:55:17Z",
       17,
-      24,
+      25,
       0
     ],
     "changes": [
-      "- Make a separate manual save before using Refund point. It resets all perks and relearns the others. Leave the controls alone until the menu returns. The mod does not make a backup.",
-      "- Henry > Stats & Skills lets you lower individual levels without losing XP or perks. Lower levels apply across saves and restarts. Reset restores your earned level. Reset All clears every lowered level.",
-      "- Henry > Individual Perks lists 268 perks in 20 groups. Gold checks show learned perks as soon as you load a save. Press + twice to add a perk for free or - twice to remove it without a refund.",
-      "- To get a point back for an eligible perk you bought, press - once, choose Refund point and confirm with \"I saved. Refund\". The menu restores tracked free perks at no cost. Lowered levels, missing prerequisites or unexpected point totals can block a refund.",
-      "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
+      "NPCs > Custom Fighter: choose each armour piece, the weapon and the shield for your own fighters. All 16 slots can also be set to Random or None.",
+      "Start from a Bandit, Cuman, elite or lord's soldier, or press Randomize. Set enemy or ally, Elite, damage taken, damage dealt and the face, then spawn 1, 3, 5 or 10.",
+      "Three save slots keep your fighters between sessions.",
+      "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11001,
+    "subs": 11004,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 741,
@@ -1348,7 +1347,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1797891298
+    "steamUpdated": 1798174533
   },
   {
     "key": "kcd2-skiplogos",
@@ -1440,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1293,
+    "subs": 1294,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 516,
@@ -1688,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9962,
+    "downloads": 9965,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1710,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3640,
+    "uniqueDownloads": 3641,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2069,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3313,
+    "subs": 3314,
     "endorsements": 11,
     "favorites": 124,
     "uniqueDownloads": 575,
@@ -2100,7 +2099,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 961,
+    "downloads": 962,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2246,13 +2245,13 @@ const catalog = [
     "key": "taintedgrail-cheatmenu",
     "game": "Tainted Grail: The Fall of Avalon",
     "title": "Cheat Menu",
-    "version": "1.2.2",
-    "date": "2026-12-24",
+    "version": "1.2.3",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1084,
-    "scan": "cleared",
+    "downloads": 1086,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
     "shots": [
@@ -2263,19 +2262,18 @@ const catalog = [
     "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T20:57:53Z",
-      9,
-      9,
+      "2026-12-25T04:54:57Z",
+      10,
+      12,
       0
     ],
     "changes": [
-      "Day Speed and Night Speed now go down to 0.05x.",
-      "Numbers typed into a slider's value box are kept to two decimals and no longer jump to the nearest slider step.",
-      "No Encumbrance and Extra Carry Capacity no longer make every hit train Light Armor. Hits now train Light, Medium or Heavy Armor by the armor you wear.",
+      "No Encumbrance no longer adds 100,000 to your carry limit. It removes the Overencumbered effect itself, so the inventory keeps showing your real weight and your real limit.",
+      "The equipment screen also keeps your real armor weight and limit while No Encumbrance is on. Armor still has no weight penalties.",
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 649,
+    "uniqueDownloads": 651,
     "features": [
       "God mode",
       "Infinite stamina",
