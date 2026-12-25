@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3021,
+    "subs": 3022,
     "favorites": 137,
     "steamUpdated": 1797166004,
     "features": [
@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1575,
+    "downloads": 1576,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1326,
+    "uniqueDownloads": 1327,
     "features": [
       "First person",
       "Third person",
@@ -794,7 +794,7 @@ const catalog = [
     ],
     "steamOK": true,
     "subs": 3529,
-    "endorsements": 23,
+    "endorsements": 24,
     "favorites": 126,
     "uniqueDownloads": 1370,
     "features": [
@@ -948,7 +948,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1413,
+    "downloads": 1414,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6512,
+    "downloads": 6515,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4352,
+    "uniqueDownloads": 4354,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 492,
+    "downloads": 494,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 404,
+    "uniqueDownloads": 406,
     "features": [
       "Inventory",
       "First person",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8695,
+    "downloads": 8703,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11091,
+    "subs": 11099,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 743,
-    "uniqueDownloads": 5387,
+    "uniqueDownloads": 5391,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1365,7 +1365,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 222,
+    "subs": 223,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10752,
+    "downloads": 10763,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10267,
+    "subs": 10271,
     "endorsements": 92,
     "favorites": 593,
-    "uniqueDownloads": 5751,
+    "uniqueDownloads": 5754,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10020,
+    "downloads": 10025,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3657,
+    "uniqueDownloads": 3658,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1817,7 +1817,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 463,
+    "subs": 464,
     "endorsements": 9,
     "favorites": 60,
     "uniqueDownloads": 1121,
@@ -1861,7 +1861,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2344,
+    "subs": 2345,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2170,
@@ -1889,7 +1889,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 830,
+    "downloads": 831,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -2007,9 +2007,9 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1810,
+    "subs": 1813,
     "endorsements": 21,
-    "favorites": 129,
+    "favorites": 130,
     "uniqueDownloads": 1939,
     "features": [
       "God mode",
@@ -2068,9 +2068,9 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3338,
+    "subs": 3340,
     "endorsements": 11,
-    "favorites": 124,
+    "favorites": 125,
     "uniqueDownloads": 577,
     "features": [
       "God mode",
@@ -2152,7 +2152,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 221,
+    "downloads": 222,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "3265700",
@@ -2177,7 +2177,7 @@ const catalog = [
     ],
     "endorsements": 2,
     "reviewCompatibility": true,
-    "uniqueDownloads": 177,
+    "uniqueDownloads": 178,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1962,
+    "downloads": 1963,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1401,
+    "uniqueDownloads": 1402,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1093,
+    "downloads": 1095,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 657,
+    "uniqueDownloads": 659,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1779,
+    "downloads": 1784,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2336,7 +2336,7 @@ const catalog = [
       "If your save is already stuck, pick Nameless King on the Bosses page once and beat him again. The fog then clears as usual."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1354,
+    "uniqueDownloads": 1358,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2361,7 +2361,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 567,
+    "downloads": 570,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2383,7 +2383,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 495,
+    "uniqueDownloads": 498,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2453,7 +2453,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 253,
+    "downloads": 254,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
