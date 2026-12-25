@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2193,
+    "downloads": 2195,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1142,
+    "uniqueDownloads": 1143,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -562,7 +562,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 982,
+    "downloads": 983,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -589,7 +589,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 736,
+    "uniqueDownloads": 737,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3496,
+    "downloads": 3497,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1853,
+    "uniqueDownloads": 1854,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1450,7 +1450,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1288,
+    "subs": 1289,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 515,
@@ -1517,7 +1517,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10667,
+    "downloads": 10670,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,10 +1538,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10212,
+    "subs": 10214,
     "endorsements": 90,
     "favorites": 589,
-    "uniqueDownloads": 5715,
+    "uniqueDownloads": 5716,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1597,7 +1597,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2839,
+    "downloads": 2840,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1622,7 +1622,7 @@ const catalog = [
     "subs": 997,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2385,
+    "uniqueDownloads": 2386,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1769,7 +1769,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 652,
+    "downloads": 653,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1789,7 +1789,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 573,
+    "uniqueDownloads": 574,
     "features": [
       "First person",
       "Jump height",
@@ -1997,7 +1997,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2964,
+    "downloads": 2965,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2021,7 +2021,7 @@ const catalog = [
     "subs": 1800,
     "endorsements": 21,
     "favorites": 127,
-    "uniqueDownloads": 1930,
+    "uniqueDownloads": 1931,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2058,7 +2058,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 831,
+    "downloads": 832,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2079,10 +2079,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3292,
+    "subs": 3293,
     "endorsements": 11,
     "favorites": 124,
-    "uniqueDownloads": 572,
+    "uniqueDownloads": 573,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2214,7 +2214,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1948,
+    "downloads": 1949,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2236,7 +2236,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1391,
+    "uniqueDownloads": 1392,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2324,7 +2324,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1746,
+    "downloads": 1748,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2347,7 +2347,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1331,
+    "uniqueDownloads": 1333,
     "features": [
       "Infinite stamina",
       "Equipment",
