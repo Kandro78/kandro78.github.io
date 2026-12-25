@@ -1586,7 +1586,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2863,
+    "downloads": 2864,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1611,7 +1611,7 @@ const catalog = [
     "subs": 1004,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2408,
+    "uniqueDownloads": 2409,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3369,
+    "subs": 3370,
     "endorsements": 11,
     "favorites": 125,
     "uniqueDownloads": 583,
