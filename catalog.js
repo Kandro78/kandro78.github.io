@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3050,
+    "subs": 3051,
     "favorites": 138,
     "steamUpdated": 1797166004,
     "features": [
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3566,
+    "subs": 3567,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1381,
@@ -836,7 +836,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/714",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836299905",
     "repo": "",
-    "downloads": 139,
+    "downloads": 143,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -876,7 +876,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1786,
+    "downloads": 1787,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -898,7 +898,7 @@ const catalog = [
     "subs": 1406,
     "endorsements": 39,
     "favorites": 64,
-    "uniqueDownloads": 885,
+    "uniqueDownloads": 886,
     "features": [
       "Reputation",
       "Followers",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1740,
+    "subs": 1741,
     "endorsements": 27,
     "favorites": 132,
     "uniqueDownloads": 1476,
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6546,
+    "downloads": 6547,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4372,
+    "uniqueDownloads": 4373,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8795,
+    "downloads": 8798,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11246,
+    "subs": 11252,
     "reviewCompatibility": true,
     "endorsements": 74,
-    "favorites": 750,
-    "uniqueDownloads": 5446,
+    "favorites": 752,
+    "uniqueDownloads": 5447,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10858,
+    "downloads": 10861,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1530,7 +1530,7 @@ const catalog = [
     "subs": 10370,
     "endorsements": 93,
     "favorites": 599,
-    "uniqueDownloads": 5793,
+    "uniqueDownloads": 5795,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10163,
+    "downloads": 10167,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1839,
+    "subs": 1840,
     "endorsements": 22,
     "favorites": 133,
     "uniqueDownloads": 1955,
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3396,
+    "subs": 3397,
     "endorsements": 11,
     "favorites": 126,
     "uniqueDownloads": 589,
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1974,
+    "downloads": 1975,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1412,
+    "uniqueDownloads": 1413,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1841,
+    "downloads": 1843,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2337,7 +2337,7 @@ const catalog = [
       "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1391,
+    "uniqueDownloads": 1393,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2412,7 +2412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 457,
+    "downloads": 458,
     "scan": "unverified",
     "category": "Patches",
     "art": "1238040",
@@ -2432,7 +2432,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 326,
+    "uniqueDownloads": 327,
     "features": [
       "Inventory",
       "Armor",
@@ -2592,7 +2592,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 98,
+    "downloads": 99,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2612,7 +2612,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 92,
+    "uniqueDownloads": 93,
     "features": [
       "Companions",
       "Restored content"
