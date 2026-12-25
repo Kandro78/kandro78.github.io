@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2192,
+    "downloads": 2193,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -396,7 +396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1570,
+    "downloads": 1571,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -416,7 +416,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1321,
+    "uniqueDownloads": 1322,
     "features": [
       "First person",
       "Third person",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2352,
+    "downloads": 2353,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1394,
+    "uniqueDownloads": 1395,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -717,38 +717,47 @@ const catalog = [
     "key": "g1r-achievementswithmods",
     "game": "Gothic 1 Remake",
     "title": "Achievements With Mods",
-    "version": "1.0.3",
-    "date": "2026-12-24",
+    "version": "2.0.0",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2072,
-    "scan": "cleared",
+    "downloads": 2074,
+    "scan": "unverified",
     "category": "Utilities",
     "art": "1297900",
     "shots": [
       "gallery-31658203939494-3948"
     ],
-    "note": "Extract into the game folder (creates G1R\\Mods\\Kandro78-AchievementsWithMods), then tick the mod in the Mod Management UI.",
+    "note": "Press F10 in the game to see your achievements. Extract into the game folder, overwrite if prompted, tick Achievements With Mods once in the Mod Management UI. If you used the Marvin Mode file, switch on Count Marvin Mode saves under Settings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T20:35:50Z",
+      "2026-12-25T00:27:12Z",
       1,
-      5,
+      6,
       0
     ],
     "changes": [
-      "Fixed \"Learn all the lessons\" not counting new lessons while mods are on, which also blocked \"Get all achievements\". The game stops adding to its lesson list when a mod is loaded, so the mod now keeps a list of its own across playthroughs.",
-      "Lessons from an earlier playthrough with mods: load a save from it once and they count."
+      "New window (F10, or LT + X on a controller): all 42 achievements with title, description, progress by the game's own rules and whether they are unlocked.",
+      "Lists what is still missing for lessons, maps, weapons, creatures and quests.",
+      "Six hidden achievements stay masked until you reveal them.",
+      "Shows whether achievements unlock in the current save, and why not if they don't.",
+      "New setting \"Count Marvin Mode saves\", off by default. It replaces the separate Marvin Mode file: if you used that file, switch the setting on.",
+      "Unlocks that Steam did not confirm are sent again every minute.",
+      "One more check when the game ends, so the achievements for finishing chapter 6 are not missed.",
+      "The key for the window can be changed. All texts in the game's 10 languages.",
+      "1.0.3 is still available under Old files in case the update gives you trouble."
     ],
     "steamOK": false,
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1697,
+    "uniqueDownloads": 1698,
     "features": [
       "Weapons",
-      "Achievements"
+      "Quests",
+      "Achievements",
+      "Translations"
     ],
     "reviewCompatibility": true
   },
@@ -782,7 +791,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3515,
+    "subs": 3516,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1363,
@@ -884,7 +893,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1374,
+    "subs": 1375,
     "endorsements": 38,
     "favorites": 64,
     "uniqueDownloads": 865,
@@ -1316,7 +1325,7 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10968,
+    "subs": 10966,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
@@ -1506,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10664,
+    "downloads": 10667,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1530,7 +1539,7 @@ const catalog = [
     "subs": 10212,
     "endorsements": 90,
     "favorites": 589,
-    "uniqueDownloads": 5714,
+    "uniqueDownloads": 5715,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1586,7 +1595,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2837,
+    "downloads": 2839,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1608,10 +1617,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 996,
+    "subs": 997,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2384,
+    "uniqueDownloads": 2385,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1817,7 +1826,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 462,
+    "subs": 463,
     "endorsements": 9,
     "favorites": 60,
     "uniqueDownloads": 1117,
@@ -2047,7 +2056,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 830,
+    "downloads": 831,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2524,7 +2533,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 131,
+    "subs": 132,
     "endorsements": 1,
     "favorites": 15,
     "uniqueDownloads": 28,
@@ -2597,7 +2606,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 83,
+    "downloads": 85,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2617,7 +2626,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 77,
+    "uniqueDownloads": 79,
     "features": [
       "Companions",
       "Restored content"
