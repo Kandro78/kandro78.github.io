@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3155,
+    "downloads": 3156,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2334,
+    "uniqueDownloads": 2335,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2195,
+    "downloads": 2196,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1143,
+    "uniqueDownloads": 1144,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3497,
+    "downloads": 3499,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1854,
+    "uniqueDownloads": 1856,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2353,
+    "downloads": 2354,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1395,
+    "uniqueDownloads": 1396,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3516,
+    "subs": 3517,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1364,
@@ -1113,13 +1113,13 @@ const catalog = [
     "key": "kenshi-2270",
     "game": "Kenshi",
     "title": "Cheat Menu",
-    "version": "2.0.0",
-    "date": "2026-12-18",
+    "version": "2.0.1",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
     "downloads": 2038,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
     "shots": [
@@ -1130,27 +1130,16 @@ const catalog = [
     "note": "Extract into the Kenshi\\mods folder (ends up in mods\\CheatMenu), then tick CheatMenu in the launcher's Mods tab. Requires RE_Kenshi.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-18T15:27:48Z",
+      "2026-12-25T01:06:57Z",
       13,
-      37,
+      39,
       0
     ],
     "changes": [
-      "Balance window replaces Game rules: damage dealt and taken, move speed, skill XP (x0 freezes skills), construction, production and research speed and all survival rules, each both ways",
-      "Balance presets Vanilla, Story, Power fantasy, Hard, Brutal, Fast progress and 3 slots of your own",
-      "Search and favorites: press / with the menu open; right-click a row to pin it; Delete resets a row; Shift-click steps a multiplier back",
-      "Tidier main window: quick cheats and one list of windows, Search and favorites first; menu key and HUD button settings moved to Options, setting cats to an amount moved to Squad",
-      "Cheat Menu button above the speed buttons (Options: Hide HUD button)",
-      "A line at the top of the menu says what the last button did; category buttons show how many rows are on; the last open window opens again",
-      "World and travel: 5 saved positions; Travel to town shows each place's type",
-      "Base and research: learn any single research",
-      "Item spawner: pin items to the top of their list",
-      "Experimental: Advanced options (the game's own new-game settings) mid-game, freeze the time of day",
-      "Kill, despawn, mass limb removal, ruin buildings and wars need a second click",
-      "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
+      "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1702,
+    "subs": 1703,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1460,
@@ -1173,7 +1162,8 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1797607689
+    "steamUpdated": 1798160828,
+    "reviewCompatibility": true
   },
   {
     "key": "kcd1-cheatmenu",
@@ -1302,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8622,
+    "downloads": 8625,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1327,11 +1317,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10967,
+    "subs": 10970,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
-    "uniqueDownloads": 5344,
+    "uniqueDownloads": 5346,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1450,7 +1440,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1289,
+    "subs": 1290,
     "endorsements": 12,
     "favorites": 162,
     "uniqueDownloads": 515,
@@ -1517,7 +1507,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10670,
+    "downloads": 10671,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,7 +1528,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10214,
+    "subs": 10215,
     "endorsements": 90,
     "favorites": 589,
     "uniqueDownloads": 5716,
@@ -1619,7 +1609,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 997,
+    "subs": 998,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2386,
@@ -1698,7 +1688,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9915,
+    "downloads": 9919,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1720,7 +1710,7 @@ const catalog = [
     ],
     "endorsements": 142,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3626,
+    "uniqueDownloads": 3627,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1851,7 +1841,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2492,
+    "downloads": 2494,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1875,7 +1865,7 @@ const catalog = [
     "subs": 2338,
     "endorsements": 11,
     "favorites": 92,
-    "uniqueDownloads": 2163,
+    "uniqueDownloads": 2165,
     "features": [
       "God mode",
       "Teleport",
@@ -2079,7 +2069,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3293,
+    "subs": 3299,
     "endorsements": 11,
     "favorites": 124,
     "uniqueDownloads": 573,
@@ -2261,7 +2251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1050,
+    "downloads": 1053,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2556,7 +2546,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 221,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2568,7 +2558,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T00:35:31Z",
-      7,
+      13,
       3,
       0
     ],
