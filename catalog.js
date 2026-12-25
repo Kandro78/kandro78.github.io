@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3524,
+    "subs": 3525,
     "endorsements": 23,
     "favorites": 126,
     "uniqueDownloads": 1368,
@@ -1000,7 +1000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1883,
+    "downloads": 1884,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1021,7 +1021,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1592,
+    "uniqueDownloads": 1593,
     "features": [
       "Weapons",
       "Resources",
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6505,
+    "downloads": 6510,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4348,
+    "uniqueDownloads": 4351,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8679,
+    "downloads": 8684,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1320,7 +1320,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 743,
-    "uniqueDownloads": 5380,
+    "uniqueDownloads": 5381,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1439,9 +1439,9 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1299,
+    "subs": 1298,
     "endorsements": 12,
-    "favorites": 162,
+    "favorites": 163,
     "uniqueDownloads": 518,
     "features": [
       "Inventory",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10741,
+    "downloads": 10744,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10259,
+    "subs": 10263,
     "endorsements": 92,
     "favorites": 591,
-    "uniqueDownloads": 5748,
+    "uniqueDownloads": 5749,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10009,
+    "downloads": 10012,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3654,
+    "uniqueDownloads": 3655,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1812,
+    "subs": 1811,
     "endorsements": 21,
     "favorites": 129,
     "uniqueDownloads": 1938,
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3332,
+    "subs": 3333,
     "endorsements": 11,
     "favorites": 124,
     "uniqueDownloads": 577,
@@ -2203,7 +2203,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1961,
+    "downloads": 1962,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2225,7 +2225,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1400,
+    "uniqueDownloads": 1401,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1091,
+    "downloads": 1092,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 656,
+    "uniqueDownloads": 657,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2309,13 +2309,13 @@ const catalog = [
     "key": "ds3-cheatmenu",
     "game": "Dark Souls III",
     "title": "Cheat Menu",
-    "version": "2.3.2",
-    "date": "2026-12-24",
+    "version": "2.3.3",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
     "downloads": 1777,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
@@ -2326,15 +2326,14 @@ const catalog = [
     "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T05:39:25Z",
+      "2026-12-25T09:55:37Z",
       17,
-      3,
+      4,
       0
     ],
     "changes": [
-      "Fixed Status Immunity doing the opposite: it filled the poison, toxic, bleed, curse and frost bars, so the next hit gave you the status at once. The bars now stay empty, also against single hits stronger than your resistance.",
-      "Fixed Restore HP/FP/Stam filling the same status bars. It now empties them.",
-      "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
+      "Fixed Refight and Revive All Bosses on the Nameless King: his second death didn't count, so the fog stayed up and you were locked in the arena, even after a restart.",
+      "If your save is already stuck, pick Nameless King on the Bosses page once and beat him again. The fog then clears as usual."
     ],
     "endorsements": 17,
     "uniqueDownloads": 1353,
