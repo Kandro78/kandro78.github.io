@@ -64,8 +64,8 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3002,
-    "favorites": 136,
+    "subs": 3003,
+    "favorites": 137,
     "steamUpdated": 1797166004,
     "features": [
       "God mode",
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3165,
+    "downloads": 3167,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2336,
+    "uniqueDownloads": 2337,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2203,
+    "downloads": 2205,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1150,
+    "uniqueDownloads": 1151,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -857,7 +857,7 @@ const catalog = [
     "steamOK": true,
     "subs": 164,
     "endorsements": 1,
-    "favorites": 6,
+    "favorites": 5,
     "uniqueDownloads": 122,
     "features": [
       "Experience",
@@ -876,7 +876,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1762,
+    "downloads": 1765,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -898,7 +898,7 @@ const catalog = [
     "subs": 1377,
     "endorsements": 38,
     "favorites": 64,
-    "uniqueDownloads": 865,
+    "uniqueDownloads": 868,
     "features": [
       "Reputation",
       "Followers",
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1335,
+    "downloads": 1336,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1061,7 +1061,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1143,
+    "uniqueDownloads": 1144,
     "features": [
       "Weapons",
       "Gold",
@@ -1118,7 +1118,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2044,
+    "downloads": 2046,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1711,
+    "subs": 1715,
     "endorsements": 25,
     "favorites": 130,
     "uniqueDownloads": 1463,
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6486,
+    "downloads": 6487,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4341,
+    "uniqueDownloads": 4342,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 480,
+    "downloads": 481,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 396,
+    "uniqueDownloads": 397,
     "features": [
       "Inventory",
       "First person",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8646,
+    "downloads": 8647,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11010,
+    "subs": 11014,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 741,
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10239,
+    "subs": 10240,
     "endorsements": 91,
     "favorites": 590,
     "uniqueDownloads": 5729,
@@ -1641,7 +1641,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 108,
+    "downloads": 109,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "8930",
@@ -1662,7 +1662,7 @@ const catalog = [
       "First release."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 98,
+    "uniqueDownloads": 99,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9968,
+    "downloads": 9970,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3642,
+    "uniqueDownloads": 3643,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1758,7 +1758,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 655,
+    "downloads": 656,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1778,7 +1778,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 576,
+    "uniqueDownloads": 577,
     "features": [
       "First person",
       "Jump height",
@@ -1795,7 +1795,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1351,
+    "downloads": 1352,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1889,7 +1889,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 829,
+    "downloads": 830,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1911,7 +1911,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 568,
+    "uniqueDownloads": 569,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3317,
+    "subs": 3319,
     "endorsements": 11,
     "favorites": 124,
     "uniqueDownloads": 575,
@@ -2099,7 +2099,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 962,
+    "downloads": 963,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2122,7 +2122,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 423,
+    "uniqueDownloads": 424,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1091,
+    "downloads": 1094,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2273,7 +2273,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 652,
+    "uniqueDownloads": 653,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2312,7 +2312,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1765,
+    "downloads": 1767,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2335,7 +2335,7 @@ const catalog = [
       "The Burn Bone Shard row opened the game's Alter Appearance screen instead of burning a shard. The row is now called Alter Appearance."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1348,
+    "uniqueDownloads": 1350,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2452,7 +2452,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 248,
+    "downloads": 249,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2543,7 +2543,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 223,
+    "downloads": 224,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2564,7 +2564,7 @@ const catalog = [
       "New on the Player tab: Health Regeneration and Mana Regeneration, from 1 to 100 points per second. Left/Right picks the amount, +0/s is off."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 192,
+    "uniqueDownloads": 193,
     "features": [
       "God mode",
       "Infinite stamina",
