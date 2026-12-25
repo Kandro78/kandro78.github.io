@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1731,
+    "subs": 1732,
     "endorsements": 27,
     "favorites": 132,
     "uniqueDownloads": 1464,
@@ -1861,7 +1861,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2350,
+    "subs": 2351,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2172,
@@ -2068,9 +2068,9 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3372,
+    "subs": 3374,
     "endorsements": 11,
-    "favorites": 125,
+    "favorites": 126,
     "uniqueDownloads": 583,
     "features": [
       "God mode",
