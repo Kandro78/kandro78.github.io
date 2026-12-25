@@ -1000,7 +1000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1881,
+    "downloads": 1883,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1021,7 +1021,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 1591,
+    "uniqueDownloads": 1592,
     "features": [
       "Weapons",
       "Resources",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10727,
+    "downloads": 10729,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1530,7 +1530,7 @@ const catalog = [
     "subs": 10250,
     "endorsements": 92,
     "favorites": 590,
-    "uniqueDownloads": 5740,
+    "uniqueDownloads": 5741,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2263,7 +2263,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T08:08:18Z",
-      10,
+      9,
       15,
       0
     ],
