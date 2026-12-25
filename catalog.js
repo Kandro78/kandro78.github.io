@@ -1528,7 +1528,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10216,
+    "subs": 10217,
     "endorsements": 90,
     "favorites": 589,
     "uniqueDownloads": 5716,
@@ -1862,7 +1862,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2338,
+    "subs": 2339,
     "endorsements": 11,
     "favorites": 92,
     "uniqueDownloads": 2165,
