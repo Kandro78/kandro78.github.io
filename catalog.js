@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8625,
+    "downloads": 8627,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1321,7 +1321,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
-    "uniqueDownloads": 5346,
+    "uniqueDownloads": 5347,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1528,7 +1528,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10215,
+    "subs": 10216,
     "endorsements": 90,
     "favorites": 589,
     "uniqueDownloads": 5716,
@@ -1688,7 +1688,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 9919,
+    "downloads": 9922,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1708,9 +1708,9 @@ const catalog = [
     "changes": [
       "Player tab: Fixed No-Clip. It switched itself off as soon as the menu closed. It now lets you fly through walls and stays on through loading screens until you switch it off or load a save."
     ],
-    "endorsements": 142,
+    "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3627,
+    "uniqueDownloads": 3629,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1890,7 +1890,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 826,
+    "downloads": 827,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1912,7 +1912,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 565,
+    "uniqueDownloads": 566,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2251,7 +2251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1053,
+    "downloads": 1058,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2275,7 +2275,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 638,
+    "uniqueDownloads": 639,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2545,20 +2545,20 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 221,
+    "downloads": 222,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
-      "gallery-24923695218823-773",
-      "gallery-24923695218823-774",
-      "gallery-24923695218823-775"
+      "gallery-24923695218823-779",
+      "gallery-24923695218823-780",
+      "gallery-24923695218823-781"
     ],
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T00:35:31Z",
-      13,
+      7,
       3,
       0
     ],
