@@ -723,17 +723,19 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
     "downloads": 2074,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
     "shots": [
-      "gallery-31658203939494-3948"
+      "gallery-31658203939494-4253",
+      "gallery-31658203939494-4255",
+      "gallery-31658203939494-4256"
     ],
     "note": "Press F10 in the game to see your achievements. Extract into the game folder, overwrite if prompted, tick Achievements With Mods once in the Mod Management UI. If you used the Marvin Mode file, switch on Count Marvin Mode saves under Settings.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T00:27:12Z",
-      1,
+      7,
       6,
       0
     ],
@@ -770,7 +772,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2037,
+    "downloads": 2038,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -794,7 +796,7 @@ const catalog = [
     "subs": 3516,
     "endorsements": 23,
     "favorites": 126,
-    "uniqueDownloads": 1363,
+    "uniqueDownloads": 1364,
     "features": [
       "God mode",
       "Infinite mana",
@@ -1148,7 +1150,7 @@ const catalog = [
       "Fixed: the menu key fired while typing in a text box; damage taken x0 left stun damage"
     ],
     "steamOK": true,
-    "subs": 1701,
+    "subs": 1702,
     "endorsements": 25,
     "favorites": 127,
     "uniqueDownloads": 1460,
@@ -1300,7 +1302,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8620,
+    "downloads": 8622,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1325,11 +1327,11 @@ const catalog = [
       "- If interrupted, reopen the menu with F8. Press your choice twice to confirm either Restore original perks or Finish refund. If recovery fails, reload your manual save without saving again."
     ],
     "steamOK": true,
-    "subs": 10966,
+    "subs": 10967,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 740,
-    "uniqueDownloads": 5342,
+    "uniqueDownloads": 5344,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2259,7 +2261,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1048,
+    "downloads": 1050,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2283,7 +2285,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 637,
+    "uniqueDownloads": 638,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2420,7 +2422,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 428,
+    "downloads": 430,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2442,7 +2444,7 @@ const catalog = [
       "- Install over 1.1.0 into the same folder; two files are new, none was removed."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 307,
+    "uniqueDownloads": 309,
     "features": [
       "Inventory",
       "Armor",
@@ -2548,13 +2550,13 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.2.1",
-    "date": "2026-12-24",
+    "version": "0.3.0",
+    "date": "2026-12-25",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
     "downloads": 221,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2565,17 +2567,13 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T06:53:46Z",
+      "2026-12-25T00:35:31Z",
       7,
-      2,
+      3,
       0
     ],
     "changes": [
-      "- Damage and One-Hit Kills now work on every hit. Before, the game often ignored them.",
-      "- No Stagger now works: hits no longer interrupt you. You still take damage unless God Mode is on.",
-      "- Strength, Agility, Endurance, Vitality, Radiance and Inferno now change what depends on them, such as max health, max stamina and equip load. Your level changes with them.",
-      "- The Tab key now switches to the next tab, for keyboards without Page Up/Page Down. Page Up and Page Down still work.",
-      "- The key hint at the bottom of the menu names the Tab key too."
+      "New on the Player tab: Health Regeneration and Mana Regeneration, from 1 to 100 points per second. Left/Right picks the amount, +0/s is off."
     ],
     "endorsements": 2,
     "uniqueDownloads": 192,
