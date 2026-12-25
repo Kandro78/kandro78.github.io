@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2104,
+    "downloads": 2106,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -754,7 +754,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1717,
+    "uniqueDownloads": 1718,
     "features": [
       "Weapons",
       "Quests",
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10327,
+    "subs": 10329,
     "endorsements": 93,
     "favorites": 596,
     "uniqueDownloads": 5781,
@@ -1608,7 +1608,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1005,
+    "subs": 1004,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2410,
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1828,
+    "subs": 1827,
     "endorsements": 22,
     "favorites": 133,
     "uniqueDownloads": 1947,
