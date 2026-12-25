@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2376,
+    "downloads": 2377,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1408,
+    "uniqueDownloads": 1409,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -876,7 +876,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1779,
+    "downloads": 1780,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -898,7 +898,7 @@ const catalog = [
     "subs": 1392,
     "endorsements": 39,
     "favorites": 64,
-    "uniqueDownloads": 878,
+    "uniqueDownloads": 879,
     "features": [
       "Reputation",
       "Followers",
@@ -948,7 +948,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1417,
+    "downloads": 1418,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -972,7 +972,7 @@ const catalog = [
     "subs": 748,
     "endorsements": 15,
     "favorites": 40,
-    "uniqueDownloads": 1062,
+    "uniqueDownloads": 1063,
     "features": [
       "God mode",
       "Fast travel",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11187,
+    "subs": 11190,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 744,
@@ -1527,7 +1527,7 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10329,
+    "subs": 10330,
     "endorsements": 93,
     "favorites": 596,
     "uniqueDownloads": 5781,
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1827,
+    "subs": 1828,
     "endorsements": 22,
     "favorites": 133,
     "uniqueDownloads": 1947,
@@ -2502,7 +2502,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/759",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856877668",
     "repo": "",
-    "downloads": 32,
+    "downloads": 33,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2527,7 +2527,7 @@ const catalog = [
     "subs": 140,
     "endorsements": 1,
     "favorites": 15,
-    "uniqueDownloads": 30,
+    "uniqueDownloads": 31,
     "features": [
       "Crafting",
       "Achievements",
@@ -2544,7 +2544,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 248,
+    "downloads": 250,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2565,7 +2565,7 @@ const catalog = [
       "New on the Player tab: Health Regeneration and Mana Regeneration, from 1 to 100 points per second. Left/Right picks the amount, +0/s is off."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 208,
+    "uniqueDownloads": 209,
     "features": [
       "God mode",
       "Infinite stamina",
