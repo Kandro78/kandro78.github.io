@@ -1299,13 +1299,13 @@ const catalog = [
     "shots": [
       "gallery-31293131722506-27668",
       "gallery-31293131722506-27669",
-      "gallery-31293131722506-27670"
+      "gallery-31293131722506-27671"
     ],
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T04:55:17Z",
-      17,
+      18,
       25,
       0
     ],
@@ -2255,15 +2255,15 @@ const catalog = [
     "category": "Cheat menus",
     "art": "1466060",
     "shots": [
-      "gallery-25280177504676-2531",
       "gallery-25280177504676-2533",
-      "gallery-25280177504676-2534"
+      "gallery-25280177504676-2534",
+      "gallery-25280177504676-2535"
     ],
     "note": "Full package including BepInEx 6.0.0-be.791 IL2CPP. Extract into the game folder next to Fall of Avalon.exe (or install with Vortex).",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-25T04:54:57Z",
-      10,
+      9,
       12,
       0
     ],
