@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3180,
+    "downloads": 3181,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2346,
+    "uniqueDownloads": 2347,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2219,
+    "downloads": 2222,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 31,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1159,
+    "uniqueDownloads": 1160,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3533,
+    "subs": 3535,
     "endorsements": 24,
     "favorites": 126,
     "uniqueDownloads": 1370,
@@ -948,7 +948,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1415,
+    "downloads": 1416,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -969,7 +969,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 747,
+    "subs": 746,
     "endorsements": 15,
     "favorites": 40,
     "uniqueDownloads": 1061,
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1336,
+    "downloads": 1337,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1061,7 +1061,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1145,
+    "uniqueDownloads": 1146,
     "features": [
       "Weapons",
       "Gold",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1723,
+    "subs": 1724,
     "endorsements": 27,
     "favorites": 131,
     "uniqueDownloads": 1461,
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6517,
+    "downloads": 6520,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4354,
+    "uniqueDownloads": 4355,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1225,7 +1225,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 430,
+    "downloads": 431,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -1242,7 +1242,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 12,
-    "uniqueDownloads": 392,
+    "uniqueDownloads": 393,
     "features": []
   },
   {
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8721,
+    "downloads": 8730,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11127,
+    "subs": 11136,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 744,
-    "uniqueDownloads": 5400,
+    "uniqueDownloads": 5407,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1417,7 +1417,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 750,
+    "downloads": 751,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1442,7 +1442,7 @@ const catalog = [
     "subs": 1303,
     "endorsements": 12,
     "favorites": 163,
-    "uniqueDownloads": 520,
+    "uniqueDownloads": 521,
     "features": [
       "Inventory",
       "Crafting",
@@ -1461,7 +1461,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 532,
+    "downloads": 533,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1482,7 +1482,7 @@ const catalog = [
       "Fixed for game version 1.2.76: adding and removing wand slots works again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 397,
+    "uniqueDownloads": 398,
     "features": [
       "Infinite health",
       "Coins",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10771,
+    "downloads": 10777,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10292,
+    "subs": 10297,
     "endorsements": 92,
     "favorites": 595,
-    "uniqueDownloads": 5757,
+    "uniqueDownloads": 5761,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10036,
+    "downloads": 10042,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 143,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3665,
+    "uniqueDownloads": 3667,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1986,7 +1986,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 2979,
+    "downloads": 2983,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2007,10 +2007,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1813,
+    "subs": 1814,
     "endorsements": 22,
     "favorites": 131,
-    "uniqueDownloads": 1941,
+    "uniqueDownloads": 1944,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3349,
+    "subs": 3352,
     "endorsements": 11,
     "favorites": 125,
     "uniqueDownloads": 578,
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1096,
+    "downloads": 1099,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 660,
+    "uniqueDownloads": 661,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2314,7 +2314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1794,
+    "downloads": 1797,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2336,7 +2336,7 @@ const catalog = [
       "If your save is already stuck, pick Nameless King on the Bosses page once and beat him again. The fog then clears as usual."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 1365,
+    "uniqueDownloads": 1368,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2617,6 +2617,65 @@ const catalog = [
     "features": [
       "Companions",
       "Restored content"
+    ]
+  },
+  {
+    "key": "dao-nx7165",
+    "game": "Dragon Age: Origins",
+    "title": "Awakening Community Patch",
+    "version": "1.0.0",
+    "date": "2026-12-25",
+    "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "47810",
+    "shots": [
+      "gallery-601295428605-91718",
+      "gallery-601295428605-91719",
+      "gallery-601295428605-91720"
+    ],
+    "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Inventory",
+      "Equipment",
+      "Weapons",
+      "Armor",
+      "Armour",
+      "Crafting",
+      "Gold",
+      "Money",
+      "Level up",
+      "Experience",
+      "Attributes",
+      "Companions",
+      "Quests",
+      "Achievements",
+      "Movement speed",
+      "Health",
+      "Stamina",
+      "Hunger",
+      "Thirst",
+      "Fatigue",
+      "Lockpicking",
+      "Stealth",
+      "Translations",
+      "Bug fixes"
+    ],
+    "stamp": [
+      "2026-12-25T13:03:51Z",
+      4,
+      2,
+      0
+    ],
+    "changes": [
+      "First release: 445 bug fixes, listed on the mod page."
     ]
   }
 ];
