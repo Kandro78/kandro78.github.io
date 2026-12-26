@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 338,
+    "downloads": 339,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
@@ -32,7 +32,7 @@ const catalog = [
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
-    "uniqueDownloads": 278,
+    "uniqueDownloads": 279,
     "features": [
       "Teleport",
       "Waypoints",
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3086,
+    "subs": 3088,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3252,
+    "downloads": 3253,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -434,7 +434,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1134",
     "steam": "",
     "repo": "",
-    "downloads": 353,
+    "downloads": 354,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -456,7 +456,7 @@ const catalog = [
       "The 1.0.0 plugin files remain available as classic optional files for setups without SKSE."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 247,
+    "uniqueDownloads": 248,
     "features": [
       "Inventory",
       "Carry weight",
@@ -536,7 +536,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 300,
+    "subs": 301,
     "endorsements": 1,
     "favorites": 10,
     "uniqueDownloads": 173,
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2398,
+    "downloads": 2399,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1420,
+    "uniqueDownloads": 1421,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2183,
+    "downloads": 2184,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -754,7 +754,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1758,
+    "uniqueDownloads": 1759,
     "features": [
       "Weapons",
       "Quests",
@@ -895,7 +895,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1425,
+    "subs": 1427,
     "endorsements": 39,
     "favorites": 65,
     "uniqueDownloads": 893,
@@ -1001,7 +1001,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1929,
+    "downloads": 1930,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1022,7 +1022,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1635,
+    "uniqueDownloads": 1636,
     "features": [
       "Weapons",
       "Resources",
@@ -1040,7 +1040,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1377,
+    "downloads": 1378,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1062,7 +1062,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1183,
+    "uniqueDownloads": 1184,
     "features": [
       "Weapons",
       "Gold",
@@ -1140,7 +1140,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1804,
+    "subs": 1806,
     "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1497,
@@ -1317,7 +1317,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11495,
+    "subs": 11499,
     "reviewCompatibility": true,
     "endorsements": 76,
     "favorites": 761,
@@ -1531,7 +1531,7 @@ const catalog = [
     "steamOK": true,
     "subs": 10545,
     "endorsements": 94,
-    "favorites": 605,
+    "favorites": 606,
     "uniqueDownloads": 5851,
     "features": [
       "God mode",
@@ -1588,7 +1588,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2903,
+    "downloads": 2904,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1613,7 +1613,7 @@ const catalog = [
     "subs": 1016,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2442,
+    "uniqueDownloads": 2443,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3451,
+    "subs": 3452,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 597,
@@ -2525,7 +2525,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 145,
+    "subs": 144,
     "endorsements": 1,
     "favorites": 16,
     "uniqueDownloads": 31,
