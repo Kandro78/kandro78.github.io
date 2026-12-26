@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3094,
+    "subs": 3096,
     "favorites": 140,
     "steamUpdated": 1797166004,
     "features": [
@@ -725,7 +725,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2207,
+    "downloads": 2214,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -757,7 +757,7 @@ const catalog = [
     "subs": null,
     "endorsements": 40,
     "favorites": null,
-    "uniqueDownloads": 1779,
+    "uniqueDownloads": 1784,
     "features": [
       "Weapons",
       "Quests",
@@ -952,7 +952,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1441,
+    "downloads": 1442,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -965,7 +965,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-26T20:58:15Z",
-      13,
+      11,
       5,
       0
     ],
@@ -1144,7 +1144,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1821,
+    "subs": 1822,
     "endorsements": 28,
     "favorites": 135,
     "uniqueDownloads": 1502,
