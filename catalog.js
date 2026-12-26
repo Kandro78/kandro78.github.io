@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3084,
+    "subs": 3083,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3242,
+    "downloads": 3243,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -1317,7 +1317,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11439,
+    "subs": 11440,
     "reviewCompatibility": true,
     "endorsements": 75,
     "favorites": 760,
@@ -1529,7 +1529,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10516,
+    "subs": 10517,
     "endorsements": 94,
     "favorites": 604,
     "uniqueDownloads": 5836,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3443,
+    "subs": 3444,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 596,
@@ -2688,7 +2688,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 4,
+    "downloads": 5,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2713,7 +2713,7 @@ const catalog = [
       "Sprint",
       "Translations"
     ],
-    "uniqueDownloads": 4,
+    "uniqueDownloads": 5,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2736,7 +2736,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 25,
+    "downloads": 32,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2747,7 +2747,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 25,
+    "uniqueDownloads": 32,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
