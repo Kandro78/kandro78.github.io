@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3221,
+    "downloads": 3222,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2364,
+    "uniqueDownloads": 2365,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2392,
+    "downloads": 2393,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1367,
+    "downloads": 1368,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1061,7 +1061,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1173,
+    "uniqueDownloads": 1174,
     "features": [
       "Weapons",
       "Gold",
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 507,
+    "downloads": 509,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 418,
+    "uniqueDownloads": 420,
     "features": [
       "Inventory",
       "First person",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11379,
+    "subs": 11380,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 757,
@@ -1528,7 +1528,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10484,
+    "subs": 10485,
     "endorsements": 94,
     "favorites": 602,
     "uniqueDownloads": 5819,
@@ -2100,7 +2100,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 969,
+    "downloads": 970,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
