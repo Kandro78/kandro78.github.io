@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2330,
+    "downloads": 2334,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -398,7 +398,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1605,
+    "downloads": 1607,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -418,7 +418,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1353,
+    "uniqueDownloads": 1355,
     "features": [
       "First person",
       "Third person",
@@ -878,7 +878,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1817,
+    "downloads": 1818,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -1319,7 +1319,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11544,
+    "subs": 11545,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 763,
@@ -1612,7 +1612,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1020,
+    "subs": 1021,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2448,
@@ -2547,7 +2547,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 278,
+    "downloads": 279,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2568,7 +2568,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 226,
+    "uniqueDownloads": 227,
     "features": [
       "God mode",
       "Infinite stamina",
