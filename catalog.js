@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3548,
+    "downloads": 3549,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1893,
+    "uniqueDownloads": 1894,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2153,
+    "downloads": 2155,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3592,
+    "subs": 3593,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1384,
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11376,
+    "subs": 11379,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 757,
@@ -1507,7 +1507,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 10924,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1519,7 +1519,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-26T07:38:29Z",
-      12,
+      11,
       15,
       0
     ],
