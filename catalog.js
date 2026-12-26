@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3077,
+    "subs": 3081,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3222,
+    "downloads": 3225,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2365,
+    "uniqueDownloads": 2366,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -670,7 +670,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2393,
+    "downloads": 2394,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -691,7 +691,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1416,
+    "uniqueDownloads": 1417,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -895,7 +895,7 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1419,
+    "subs": 1420,
     "endorsements": 39,
     "favorites": 64,
     "uniqueDownloads": 891,
@@ -1000,7 +1000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1917,
+    "downloads": 1918,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1021,7 +1021,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1626,
+    "uniqueDownloads": 1627,
     "features": [
       "Weapons",
       "Resources",
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1368,
+    "downloads": 1369,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1061,7 +1061,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1174,
+    "uniqueDownloads": 1175,
     "features": [
       "Weapons",
       "Gold",
@@ -1139,8 +1139,8 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1786,
-    "endorsements": 27,
+    "subs": 1789,
+    "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1490,
     "features": [
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6568,
+    "downloads": 6571,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4387,
+    "uniqueDownloads": 4389,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 509,
+    "downloads": 510,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 420,
+    "uniqueDownloads": 421,
     "features": [
       "Inventory",
       "First person",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8861,
+    "downloads": 8869,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11380,
+    "subs": 11392,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 757,
-    "uniqueDownloads": 5485,
+    "uniqueDownloads": 5492,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1332,
+    "subs": 1334,
     "endorsements": 12,
     "favorites": 168,
     "uniqueDownloads": 530,
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10924,
+    "downloads": 10935,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1528,10 +1528,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10485,
+    "subs": 10487,
     "endorsements": 94,
-    "favorites": 602,
-    "uniqueDownloads": 5819,
+    "favorites": 604,
+    "uniqueDownloads": 5822,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1609,7 +1609,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1008,
+    "subs": 1009,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2428,
@@ -1688,7 +1688,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10310,
+    "downloads": 10316,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1710,7 +1710,7 @@ const catalog = [
     ],
     "endorsements": 147,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3740,
+    "uniqueDownloads": 3743,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1862,7 +1862,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2371,
+    "subs": 2372,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2179,
@@ -2069,7 +2069,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3434,
+    "subs": 3435,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 593,
@@ -2204,7 +2204,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1988,
+    "downloads": 1989,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2226,7 +2226,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 14,
-    "uniqueDownloads": 1424,
+    "uniqueDownloads": 1425,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2251,7 +2251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1188,
+    "downloads": 1194,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2275,7 +2275,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 698,
+    "uniqueDownloads": 699,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2315,7 +2315,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1888,
+    "downloads": 1892,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2338,7 +2338,7 @@ const catalog = [
       "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1427,
+    "uniqueDownloads": 1431,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2363,7 +2363,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 603,
+    "downloads": 604,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2385,7 +2385,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 525,
+    "uniqueDownloads": 526,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2413,7 +2413,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 484,
+    "downloads": 485,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2433,7 +2433,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 337,
+    "uniqueDownloads": 338,
     "features": [
       "Inventory",
       "Armor",
@@ -2544,7 +2544,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 260,
+    "downloads": 262,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2593,7 +2593,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 105,
+    "downloads": 106,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2613,7 +2613,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 99,
+    "uniqueDownloads": 100,
     "features": [
       "Companions",
       "Restored content"
@@ -2628,7 +2628,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 45,
+    "downloads": 48,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2639,7 +2639,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 32,
+    "uniqueDownloads": 34,
     "endorsements": 1,
     "nexusStatus": "published",
     "features": [
