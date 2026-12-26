@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3233,
+    "downloads": 3234,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2369,
+    "uniqueDownloads": 2370,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2162,
+    "downloads": 2169,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -754,7 +754,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1750,
+    "uniqueDownloads": 1751,
     "features": [
       "Weapons",
       "Quests",
@@ -1039,7 +1039,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1369,
+    "downloads": 1370,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1061,7 +1061,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1175,
+    "uniqueDownloads": 1176,
     "features": [
       "Weapons",
       "Gold",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1793,
+    "subs": 1794,
     "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1494,
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 512,
+    "downloads": 513,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 423,
+    "uniqueDownloads": 424,
     "features": [
       "Inventory",
       "First person",
@@ -1316,7 +1316,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11416,
+    "subs": 11418,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 759,
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1337,
+    "subs": 1339,
     "endorsements": 12,
     "favorites": 169,
     "uniqueDownloads": 531,
@@ -1528,7 +1528,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10503,
+    "subs": 10505,
     "endorsements": 94,
     "favorites": 604,
     "uniqueDownloads": 5827,
@@ -1862,7 +1862,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2375,
+    "subs": 2376,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2180,
@@ -2069,7 +2069,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3439,
+    "subs": 3440,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 595,
@@ -2723,6 +2723,51 @@ const catalog = [
     ],
     "changes": [
       "First release.",
+      "First release."
+    ]
+  },
+  {
+    "key": "n3474-nx28281",
+    "game": "Baldur's Gate 3",
+    "title": "Baldur's Gate 3 Cheat Menu",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "gallery-14920716414585-247401",
+    "shots": [
+      "gallery-14920716414585-247401",
+      "gallery-14920716414585-247402",
+      "gallery-14920716414585-247403"
+    ],
+    "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Waypoints",
+      "Gold",
+      "Experience",
+      "Achievements",
+      "Movement speed",
+      "No fall damage",
+      "One hit kills",
+      "Invisibility",
+      "Revive",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-26T10:24:26Z",
+      13,
+      1,
+      0
+    ],
+    "changes": [
       "First release."
     ]
   }
