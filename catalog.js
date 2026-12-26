@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3076,
+    "subs": 3075,
     "favorites": 138,
     "steamUpdated": 1797166004,
     "features": [
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2285,
+    "downloads": 2286,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 32,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1201,
+    "uniqueDownloads": 1202,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3542,
+    "downloads": 3543,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1890,
+    "uniqueDownloads": 1891,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3587,
+    "subs": 3591,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1386,
@@ -836,7 +836,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/714",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836299905",
     "repo": "",
-    "downloads": 147,
+    "downloads": 148,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -855,10 +855,10 @@ const catalog = [
       "Fixed: F8 and the menu's other keys could stop working after the game let go of the hero and took him over again."
     ],
     "steamOK": true,
-    "subs": 169,
+    "subs": 170,
     "endorsements": 1,
     "favorites": 6,
-    "uniqueDownloads": 129,
+    "uniqueDownloads": 130,
     "features": [
       "Experience",
       "Achievements",
@@ -876,7 +876,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1791,
+    "downloads": 1792,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -895,10 +895,10 @@ const catalog = [
       "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
     ],
     "steamOK": true,
-    "subs": 1417,
+    "subs": 1418,
     "endorsements": 39,
     "favorites": 64,
-    "uniqueDownloads": 888,
+    "uniqueDownloads": 889,
     "features": [
       "Reputation",
       "Followers",
@@ -1139,7 +1139,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1778,
+    "subs": 1777,
     "endorsements": 27,
     "favorites": 133,
     "uniqueDownloads": 1489,
@@ -1174,7 +1174,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6565,
+    "downloads": 6568,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1196,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4387,
+    "uniqueDownloads": 4390,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8844,
+    "downloads": 8851,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11345,
+    "subs": 11356,
     "reviewCompatibility": true,
     "endorsements": 74,
     "favorites": 757,
-    "uniqueDownloads": 5476,
+    "uniqueDownloads": 5480,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1365,7 +1365,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 224,
+    "subs": 225,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1439,7 +1439,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1332,
+    "subs": 1331,
     "endorsements": 12,
     "favorites": 166,
     "uniqueDownloads": 531,
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10904,
+    "downloads": 10908,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1527,10 +1527,10 @@ const catalog = [
       "- With the Traits of Calradia mod loaded, the Character tab has a searchable list of all its traits with Give and Remove buttons. A new trait replaces its opposite."
     ],
     "steamOK": true,
-    "subs": 10465,
+    "subs": 10466,
     "endorsements": 93,
     "favorites": 600,
-    "uniqueDownloads": 5810,
+    "uniqueDownloads": 5812,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1608,7 +1608,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1007,
+    "subs": 1008,
     "endorsements": 20,
     "favorites": 38,
     "uniqueDownloads": 2425,
@@ -1641,7 +1641,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 114,
+    "downloads": 115,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "8930",
@@ -1662,7 +1662,7 @@ const catalog = [
       "First release."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 103,
+    "uniqueDownloads": 104,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -1687,7 +1687,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10273,
+    "downloads": 10276,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1709,7 +1709,7 @@ const catalog = [
     ],
     "endorsements": 147,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3723,
+    "uniqueDownloads": 3724,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1861,8 +1861,8 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2368,
-    "endorsements": 11,
+    "subs": 2370,
+    "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2179,
     "features": [
@@ -2007,7 +2007,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1852,
+    "subs": 1853,
     "endorsements": 22,
     "favorites": 137,
     "uniqueDownloads": 1967,
@@ -2068,7 +2068,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3432,
+    "subs": 3431,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 594,
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1164,
+    "downloads": 1168,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2274,7 +2274,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 698,
+    "uniqueDownloads": 701,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2362,7 +2362,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 604,
+    "downloads": 605,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2384,7 +2384,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 526,
+    "uniqueDownloads": 527,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2412,7 +2412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 483,
+    "downloads": 484,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2432,7 +2432,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 335,
+    "uniqueDownloads": 336,
     "features": [
       "Inventory",
       "Armor",
@@ -2452,7 +2452,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 279,
+    "downloads": 280,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2627,7 +2627,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 50,
+    "downloads": 52,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2638,7 +2638,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 35,
+    "uniqueDownloads": 36,
     "endorsements": 1,
     "nexusStatus": "published",
     "features": [
