@@ -1140,7 +1140,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1805,
+    "subs": 1804,
     "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1497,
@@ -1175,7 +1175,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6599,
+    "downloads": 6602,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1197,7 +1197,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4408,
+    "uniqueDownloads": 4410,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1507,7 +1507,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11013,
+    "downloads": 11019,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1532,7 +1532,7 @@ const catalog = [
     "subs": 10545,
     "endorsements": 94,
     "favorites": 605,
-    "uniqueDownloads": 5849,
+    "uniqueDownloads": 5851,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1891,7 +1891,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 851,
+    "downloads": 852,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1913,7 +1913,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 583,
+    "uniqueDownloads": 584,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2009,7 +2009,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1874,
+    "subs": 1875,
     "endorsements": 22,
     "favorites": 137,
     "uniqueDownloads": 1976,
@@ -2070,7 +2070,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3450,
+    "subs": 3451,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 597,
@@ -2205,7 +2205,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1999,
+    "downloads": 2000,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2227,7 +2227,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1435,
+    "uniqueDownloads": 1436,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2316,7 +2316,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1915,
+    "downloads": 1918,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2339,7 +2339,7 @@ const catalog = [
       "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1448,
+    "uniqueDownloads": 1451,
     "features": [
       "Infinite stamina",
       "Equipment",
