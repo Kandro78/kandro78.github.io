@@ -755,7 +755,7 @@ const catalog = [
     ],
     "steamOK": false,
     "subs": null,
-    "endorsements": 39,
+    "endorsements": 40,
     "favorites": null,
     "uniqueDownloads": 1776,
     "features": [
@@ -796,7 +796,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3629,
+    "subs": 3630,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1391,
@@ -1143,7 +1143,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1820,
+    "subs": 1818,
     "endorsements": 28,
     "favorites": 135,
     "uniqueDownloads": 1501,
@@ -1320,7 +1320,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11566,
+    "subs": 11568,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 763,
@@ -1532,7 +1532,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10607,
+    "subs": 10608,
     "endorsements": 95,
     "favorites": 610,
     "uniqueDownloads": 5882,
@@ -1866,7 +1866,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2393,
+    "subs": 2392,
     "endorsements": 12,
     "favorites": 94,
     "uniqueDownloads": 2183,
@@ -2735,7 +2735,7 @@ const catalog = [
     "key": "n3474-nx28281",
     "game": "Baldur's Gate 3",
     "title": "Baldur's Gate 3 Cheat Menu",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
@@ -2768,14 +2768,13 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-26T17:46:33Z",
+      "2026-12-26T19:57:29Z",
       13,
-      2,
+      3,
       0
     ],
     "changes": [
-      "The menu can be opened with any key: Settings > Key that opens the menu, then press the key",
-      "Support for Mod Configuration Menu (optional): the key is on its Hotkeys page"
+      "Fixed: Change appearance no longer opens for companions and other characters whose looks the game locks. Confirming in that screen replaced their hair and skin colour with default ones. The menu now says that their looks are locked."
     ]
   }
 ];
