@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3081,
+    "subs": 3082,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3225,
+    "downloads": 3226,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2285,
+    "downloads": 2287,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 32,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1201,
+    "uniqueDownloads": 1203,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -618,7 +618,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3549,
+    "downloads": 3550,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +639,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1894,
+    "uniqueDownloads": 1895,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2155,
+    "downloads": 2157,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -754,7 +754,7 @@ const catalog = [
     "subs": null,
     "endorsements": 38,
     "favorites": null,
-    "uniqueDownloads": 1746,
+    "uniqueDownloads": 1747,
     "features": [
       "Weapons",
       "Quests",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3593,
+    "subs": 3594,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1384,
@@ -1118,7 +1118,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2079,
+    "downloads": 2081,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1139,10 +1139,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1789,
+    "subs": 1793,
     "endorsements": 28,
     "favorites": 133,
-    "uniqueDownloads": 1490,
+    "uniqueDownloads": 1492,
     "features": [
       "God mode",
       "Teleport",
@@ -1254,7 +1254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 510,
+    "downloads": 512,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1275,7 +1275,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 421,
+    "uniqueDownloads": 423,
     "features": [
       "Inventory",
       "First person",
@@ -1292,7 +1292,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8869,
+    "downloads": 8870,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1316,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11392,
+    "subs": 11395,
     "reviewCompatibility": true,
     "endorsements": 74,
-    "favorites": 757,
-    "uniqueDownloads": 5492,
+    "favorites": 759,
+    "uniqueDownloads": 5493,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1417,7 +1417,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 763,
+    "downloads": 764,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1439,10 +1439,10 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1334,
+    "subs": 1335,
     "endorsements": 12,
     "favorites": 168,
-    "uniqueDownloads": 530,
+    "uniqueDownloads": 531,
     "features": [
       "Inventory",
       "Crafting",
@@ -1506,7 +1506,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10935,
+    "downloads": 10942,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1528,10 +1528,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10487,
+    "subs": 10491,
     "endorsements": 94,
     "favorites": 604,
-    "uniqueDownloads": 5822,
+    "uniqueDownloads": 5825,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1587,7 +1587,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2885,
+    "downloads": 2888,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1612,7 +1612,7 @@ const catalog = [
     "subs": 1009,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2428,
+    "uniqueDownloads": 2430,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1642,7 +1642,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 114,
+    "downloads": 115,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "8930",
@@ -1663,7 +1663,7 @@ const catalog = [
       "First release."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 103,
+    "uniqueDownloads": 104,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -1688,7 +1688,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10316,
+    "downloads": 10318,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1708,7 +1708,7 @@ const catalog = [
     "changes": [
       "World tab: The Collectibles Tracker and the Interactive Map now teleport you right to the Unusual Gem that Skyrim patch 1.4 moved from Elenwen's Solar to Reeking Cave. Before, you landed in the cave but far away from the gem. The tracker now lists it under Reeking Cave."
     ],
-    "endorsements": 147,
+    "endorsements": 148,
     "reviewCompatibility": true,
     "uniqueDownloads": 3743,
     "features": [
@@ -1862,7 +1862,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2372,
+    "subs": 2373,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2179,
@@ -2100,7 +2100,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 970,
+    "downloads": 971,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2123,7 +2123,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 427,
+    "uniqueDownloads": 428,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2251,7 +2251,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1194,
+    "downloads": 1195,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2275,7 +2275,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 699,
+    "uniqueDownloads": 700,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2315,7 +2315,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1892,
+    "downloads": 1893,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2338,7 +2338,7 @@ const catalog = [
       "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1431,
+    "uniqueDownloads": 1432,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2413,7 +2413,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 485,
+    "downloads": 487,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2433,7 +2433,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 338,
+    "uniqueDownloads": 340,
     "features": [
       "Inventory",
       "Armor",
@@ -2476,7 +2476,7 @@ const catalog = [
       "- Fixed: Damage dealt, Damage taken and Party speed were too strong or too weak for characters with damage resistance or speed bonuses.",
       "- The message after adding or removing inventory slots shows how many really changed."
     ],
-    "endorsements": 7,
+    "endorsements": 8,
     "uniqueDownloads": 199,
     "reviewCompatibility": true,
     "features": [
@@ -2593,7 +2593,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 106,
+    "downloads": 108,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2613,7 +2613,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 100,
+    "uniqueDownloads": 101,
     "features": [
       "Companions",
       "Restored content"
