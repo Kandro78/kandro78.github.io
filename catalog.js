@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3088,
+    "subs": 3090,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3259,
+    "downloads": 3260,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2381,
+    "uniqueDownloads": 2382,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -141,7 +141,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2314,
+    "downloads": 2316,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -165,7 +165,7 @@ const catalog = [
     ],
     "endorsements": 32,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1217,
+    "uniqueDownloads": 1218,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -276,31 +276,31 @@ const catalog = [
     "key": "enderal-lootgoblin",
     "game": "Enderal Special Edition",
     "title": "Loot Goblin",
-    "version": "1.2.0",
-    "date": "2026-11-07",
+    "version": "1.3.0",
+    "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1135",
     "steam": "",
     "repo": "",
     "downloads": 103,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "976620",
     "shots": [
       "gallery-15826954486895-10609",
       "gallery-15826954486895-10706"
     ],
-    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Loot Goblin MCM.esp.",
+    "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable Enderal - Loot Goblin MCM.esp. Updating resets your settings: keep your own LootGoblin.ini to avoid that.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-11-07T02:35:07Z",
+      "2026-12-26T15:39:51Z",
       3,
-      4,
+      6,
       0
     ],
     "changes": [
-      "Coin purses now count as Gold (renamed \"Gold and coin purses\" in the settings page) and are picked up even when Plant Vacuum is installed. Purses in someone else's house stay put while \"Other people's things\" is on.",
-      "New \"Gems\" switch for diamonds, rubies and other gemstones (they used to be under Other).",
-      "New \"Jewelry\" switch for rings, necklaces and circlets (they used to be under Equipment)."
+      "New \"Dead bodies\" switch: takes the items off corpses in range. Off by default.",
+      "New \"Chests and containers\" switch: empties chests, barrels and other containers in range. Off by default.",
+      "Both follow the Pick up categories and leave quest items alone. Locked containers, other people's containers, merchant stock and containers you keep things in are left alone."
     ],
     "endorsements": 3,
     "uniqueDownloads": 69,
@@ -311,8 +311,10 @@ const catalog = [
       "Crafting",
       "Gold",
       "Quests",
-      "Weightless"
-    ]
+      "Weightless",
+      "Lockpicking"
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "enderal-passiveregen",
@@ -618,7 +620,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3557,
+    "downloads": 3559,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -639,7 +641,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1902,
+    "uniqueDownloads": 1904,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -793,7 +795,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3614,
+    "subs": 3616,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1391,
@@ -876,7 +878,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1812,
+    "downloads": 1813,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -895,7 +897,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1428,
+    "subs": 1429,
     "endorsements": 39,
     "favorites": 65,
     "uniqueDownloads": 894,
@@ -934,7 +936,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 261,
+    "subs": 260,
     "endorsements": null,
     "favorites": 20,
     "uniqueDownloads": null,
@@ -1001,7 +1003,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1930,
+    "downloads": 1932,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1022,7 +1024,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1636,
+    "uniqueDownloads": 1638,
     "features": [
       "Weapons",
       "Resources",
@@ -1040,7 +1042,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1378,
+    "downloads": 1381,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1062,7 +1064,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1184,
+    "uniqueDownloads": 1187,
     "features": [
       "Weapons",
       "Gold",
@@ -1140,7 +1142,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1805,
+    "subs": 1806,
     "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1497,
@@ -1175,7 +1177,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6603,
+    "downloads": 6604,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1197,7 +1199,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4411,
+    "uniqueDownloads": 4412,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1255,7 +1257,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 522,
+    "downloads": 525,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1293,7 +1295,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8924,
+    "downloads": 8927,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1317,11 +1319,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11516,
+    "subs": 11526,
     "reviewCompatibility": true,
     "endorsements": 76,
-    "favorites": 761,
-    "uniqueDownloads": 5531,
+    "favorites": 762,
+    "uniqueDownloads": 5534,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1366,7 +1368,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 228,
+    "subs": 229,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1462,7 +1464,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 552,
+    "downloads": 553,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1483,7 +1485,7 @@ const catalog = [
       "Fixed for game version 1.2.76: adding and removing wand slots works again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 411,
+    "uniqueDownloads": 412,
     "features": [
       "Infinite health",
       "Coins",
@@ -1507,7 +1509,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11027,
+    "downloads": 11033,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1529,10 +1531,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10551,
+    "subs": 10561,
     "endorsements": 94,
     "favorites": 606,
-    "uniqueDownloads": 5854,
+    "uniqueDownloads": 5857,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1588,7 +1590,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2904,
+    "downloads": 2905,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1610,10 +1612,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1018,
+    "subs": 1017,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2443,
+    "uniqueDownloads": 2444,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1689,7 +1691,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10381,
+    "downloads": 10382,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1819,7 +1821,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 463,
+    "subs": 464,
     "endorsements": 9,
     "favorites": 61,
     "uniqueDownloads": 1128,
@@ -1863,7 +1865,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2386,
+    "subs": 2385,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2181,
@@ -1988,7 +1990,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3024,
+    "downloads": 3026,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2009,10 +2011,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1875,
+    "subs": 1877,
     "endorsements": 22,
     "favorites": 137,
-    "uniqueDownloads": 1977,
+    "uniqueDownloads": 1978,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2070,7 +2072,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3456,
+    "subs": 3458,
     "endorsements": 11,
     "favorites": 127,
     "uniqueDownloads": 597,
@@ -2101,7 +2103,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 979,
+    "downloads": 980,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2124,7 +2126,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 430,
+    "uniqueDownloads": 431,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2205,7 +2207,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2000,
+    "downloads": 2001,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2227,7 +2229,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1436,
+    "uniqueDownloads": 1437,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2316,7 +2318,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1922,
+    "downloads": 1923,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2339,7 +2341,7 @@ const catalog = [
       "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1454,
+    "uniqueDownloads": 1455,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2359,13 +2361,13 @@ const catalog = [
     "key": "ds2-cheatmenu",
     "game": "Dark Souls II: Scholar of the First Sin",
     "title": "Cheat Menu",
-    "version": "1.1.1",
-    "date": "2026-12-21",
+    "version": "1.1.2",
+    "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
     "downloads": 617,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
     "shots": [
@@ -2376,14 +2378,13 @@ const catalog = [
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T15:15:04Z",
+      "2026-12-26T15:39:44Z",
       10,
-      2,
+      3,
       0
     ],
     "changes": [
-      "DS2 now always starts offline with the menu installed. Steam can stay online.",
-      "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
+      "The menu and all cheats now stay off while Seamless Co-op is loaded, because it is online play. Start DS2 without Seamless to use the menu."
     ],
     "endorsements": 3,
     "uniqueDownloads": 537,
@@ -2403,7 +2404,8 @@ const catalog = [
       "Noclip",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "da2-communitypatch",
@@ -2545,7 +2547,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 272,
+    "downloads": 274,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2566,7 +2568,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 224,
+    "uniqueDownloads": 225,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2736,7 +2738,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 54,
+    "downloads": 59,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2747,7 +2749,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 54,
+    "uniqueDownloads": 59,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
