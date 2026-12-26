@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3093,
+    "subs": 3094,
     "favorites": 140,
     "steamUpdated": 1797166004,
     "features": [
@@ -725,7 +725,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2205,
+    "downloads": 2207,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -757,7 +757,7 @@ const catalog = [
     "subs": null,
     "endorsements": 40,
     "favorites": null,
-    "uniqueDownloads": 1778,
+    "uniqueDownloads": 1779,
     "features": [
       "Weapons",
       "Quests",
@@ -898,7 +898,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1442,
+    "subs": 1443,
     "endorsements": 39,
     "favorites": 66,
     "uniqueDownloads": 899,
@@ -1320,7 +1320,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11577,
+    "subs": 11579,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 764,
@@ -1511,7 +1511,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11094,
+    "downloads": 11097,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1533,7 +1533,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10621,
+    "subs": 10624,
     "endorsements": 95,
     "favorites": 610,
     "uniqueDownloads": 5883,
@@ -1867,7 +1867,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2393,
+    "subs": 2394,
     "endorsements": 12,
     "favorites": 94,
     "uniqueDownloads": 2183,
@@ -2013,7 +2013,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1895,
+    "subs": 1896,
     "endorsements": 22,
     "favorites": 138,
     "uniqueDownloads": 1990,
@@ -2074,7 +2074,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3483,
+    "subs": 3484,
     "endorsements": 11,
     "favorites": 128,
     "uniqueDownloads": 601,
@@ -2369,7 +2369,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 636,
+    "downloads": 637,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2454,13 +2454,13 @@ const catalog = [
     "key": "da2-cheatmenu",
     "game": "Dragon Age II",
     "title": "Cheat Menu",
-    "version": "0.2.2",
-    "date": "2026-12-24",
+    "version": "0.2.3",
+    "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
     "downloads": 303,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
@@ -2471,16 +2471,14 @@ const catalog = [
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over an older version. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T21:49:25Z",
+      "2026-12-26T20:39:33Z",
       10,
-      4,
+      5,
       0
     ],
     "changes": [
-      "- Fixed: added inventory slots were lost when the game sets up Hawke's class, as in the prologue. The menu now puts them back.",
-      "- Fixed: with Gold gained or Experience gained changed, loading a save could count the loaded gold or experience as a gain and multiply it.",
-      "- Fixed: Damage dealt, Damage taken and Party speed were too strong or too weak for characters with damage resistance or speed bonuses.",
-      "- The message after adding or removing inventory slots shows how many really changed."
+      "- Fixed: Kill all hostiles now counts as a normal kill. Before, reinforcements never came and the game was not told that a whole group was dead, so a quest waiting for that could get stuck.",
+      "- A fight with reinforcements can take more than one press."
     ],
     "endorsements": 8,
     "uniqueDownloads": 214,
