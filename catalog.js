@@ -796,7 +796,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3630,
+    "subs": 3631,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1391,
@@ -1004,7 +1004,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1935,
+    "downloads": 1937,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1025,7 +1025,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1641,
+    "uniqueDownloads": 1643,
     "features": [
       "Weapons",
       "Resources",
@@ -1320,7 +1320,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11570,
+    "subs": 11573,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 764,
@@ -1465,7 +1465,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 554,
+    "downloads": 556,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1486,7 +1486,7 @@ const catalog = [
       "Fixed for game version 1.2.76: adding and removing wand slots works again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 413,
+    "uniqueDownloads": 415,
     "features": [
       "Infinite health",
       "Coins",
@@ -1510,7 +1510,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11090,
+    "downloads": 11094,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1532,10 +1532,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10617,
+    "subs": 10618,
     "endorsements": 95,
     "favorites": 610,
-    "uniqueDownloads": 5882,
+    "uniqueDownloads": 5883,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1866,7 +1866,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2392,
+    "subs": 2393,
     "endorsements": 12,
     "favorites": 94,
     "uniqueDownloads": 2183,
@@ -2073,7 +2073,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3480,
+    "subs": 3481,
     "endorsements": 11,
     "favorites": 128,
     "uniqueDownloads": 601,
@@ -2368,7 +2368,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 633,
+    "downloads": 636,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2389,7 +2389,7 @@ const catalog = [
       "The menu and all cheats now stay off while Seamless Co-op is loaded, because it is online play. Start DS2 without Seamless to use the menu."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 547,
+    "uniqueDownloads": 550,
     "features": [
       "God mode",
       "Infinite stamina",
