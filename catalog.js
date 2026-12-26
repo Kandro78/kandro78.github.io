@@ -673,7 +673,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2402,
+    "downloads": 2403,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -694,7 +694,7 @@ const catalog = [
       "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
     ],
     "endorsements": 37,
-    "uniqueDownloads": 1423,
+    "uniqueDownloads": 1424,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -898,7 +898,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1443,
+    "subs": 1444,
     "endorsements": 39,
     "favorites": 66,
     "uniqueDownloads": 899,
@@ -952,7 +952,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1440,
+    "downloads": 1441,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -976,7 +976,7 @@ const catalog = [
     "subs": 765,
     "endorsements": 15,
     "favorites": 40,
-    "uniqueDownloads": 1082,
+    "uniqueDownloads": 1083,
     "features": [
       "God mode",
       "Fast travel",
@@ -1320,7 +1320,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11579,
+    "subs": 11578,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 764,
@@ -1369,7 +1369,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 230,
+    "subs": 231,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1421,7 +1421,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 771,
+    "downloads": 772,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1535,7 +1535,7 @@ const catalog = [
     "steamOK": true,
     "subs": 10624,
     "endorsements": 95,
-    "favorites": 610,
+    "favorites": 611,
     "uniqueDownloads": 5883,
     "features": [
       "God mode",
@@ -1592,7 +1592,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2912,
+    "downloads": 2914,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1614,10 +1614,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1023,
+    "subs": 1024,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2451,
+    "uniqueDownloads": 2453,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2053,7 +2053,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 870,
+    "downloads": 871,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2077,7 +2077,7 @@ const catalog = [
     "subs": 3484,
     "endorsements": 11,
     "favorites": 128,
-    "uniqueDownloads": 601,
+    "uniqueDownloads": 602,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2812,6 +2812,50 @@ const catalog = [
     "stamp": [
       "2026-12-26T20:09:05Z",
       10,
+      1,
+      0
+    ],
+    "changes": [
+      "First release."
+    ]
+  },
+  {
+    "key": "n4333-nx12095",
+    "game": "Elden Ring",
+    "title": "Elden Ring Cheat Menu",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "gallery-18610093305663-82489",
+    "shots": [
+      "gallery-18610093305663-82489",
+      "gallery-18610093305663-82490",
+      "gallery-18610093305663-82491"
+    ],
+    "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Infinite stamina",
+      "Crafting",
+      "Level up",
+      "Attributes",
+      "Time of day",
+      "Bosses",
+      "One hit kills",
+      "Stamina",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-26T20:41:27Z",
+      11,
       1,
       0
     ],
