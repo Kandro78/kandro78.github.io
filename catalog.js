@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3090,
+    "subs": 3091,
     "favorites": 139,
     "steamUpdated": 1797166004,
     "features": [
@@ -620,7 +620,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3559,
+    "downloads": 3561,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -641,7 +641,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1904,
+    "uniqueDownloads": 1905,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -672,7 +672,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2399,
+    "downloads": 2400,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -795,7 +795,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3616,
+    "subs": 3617,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1391,
@@ -972,7 +972,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 760,
+    "subs": 761,
     "endorsements": 15,
     "favorites": 40,
     "uniqueDownloads": 1077,
@@ -1420,7 +1420,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 768,
+    "downloads": 769,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1531,8 +1531,8 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10561,
-    "endorsements": 94,
+    "subs": 10562,
+    "endorsements": 95,
     "favorites": 606,
     "uniqueDownloads": 5857,
     "features": [
