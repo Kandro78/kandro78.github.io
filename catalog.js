@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3260,
+    "downloads": 3261,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -112,7 +112,7 @@ const catalog = [
       "Fixed: God mode did not stop damage while the Second Heart cyberware was installed."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2382,
+    "uniqueDownloads": 2383,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -1042,7 +1042,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1381,
+    "downloads": 1382,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1064,7 +1064,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1187,
+    "uniqueDownloads": 1188,
     "features": [
       "Weapons",
       "Gold",
@@ -1228,7 +1228,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 435,
+    "downloads": 436,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -1245,7 +1245,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 12,
-    "uniqueDownloads": 397,
+    "uniqueDownloads": 398,
     "features": []
   },
   {
@@ -1319,7 +1319,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11526,
+    "subs": 11528,
     "reviewCompatibility": true,
     "endorsements": 76,
     "favorites": 762,
@@ -1442,7 +1442,7 @@ const catalog = [
       "Picking an option in the quick chat menu (hold Alt, then 1-4, a click or a controller button) now hands the camera to the game. This should fix the black loading screen when trading through the quick menu (not tested in game yet, please report if it still happens)."
     ],
     "steamOK": true,
-    "subs": 1356,
+    "subs": 1357,
     "endorsements": 12,
     "favorites": 170,
     "uniqueDownloads": 535,
@@ -1531,7 +1531,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10562,
+    "subs": 10561,
     "endorsements": 95,
     "favorites": 606,
     "uniqueDownloads": 5857,
@@ -1590,7 +1590,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2905,
+    "downloads": 2906,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1615,7 +1615,7 @@ const catalog = [
     "subs": 1017,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2444,
+    "uniqueDownloads": 2445,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1865,7 +1865,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2385,
+    "subs": 2386,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2181,
@@ -2011,7 +2011,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1877,
+    "subs": 1876,
     "endorsements": 22,
     "favorites": 137,
     "uniqueDownloads": 1978,
@@ -2103,7 +2103,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 980,
+    "downloads": 981,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2126,7 +2126,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 431,
+    "uniqueDownloads": 432,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2738,7 +2738,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 59,
+    "downloads": 60,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2749,7 +2749,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 59,
+    "uniqueDownloads": 60,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
