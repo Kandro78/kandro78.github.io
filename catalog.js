@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3277,
+    "downloads": 3280,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2393,
+    "uniqueDownloads": 2394,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -265,7 +265,7 @@ const catalog = [
       0
     ],
     "changes": [],
-    "endorsements": 9,
+    "endorsements": 10,
     "uniqueDownloads": 328,
     "features": [
       "Fast travel",
@@ -898,7 +898,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1444,
+    "subs": 1445,
     "endorsements": 39,
     "favorites": 66,
     "uniqueDownloads": 899,
@@ -1533,7 +1533,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10624,
+    "subs": 10625,
     "endorsements": 95,
     "favorites": 611,
     "uniqueDownloads": 5883,
@@ -1867,7 +1867,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2394,
+    "subs": 2395,
     "endorsements": 12,
     "favorites": 94,
     "uniqueDownloads": 2183,
@@ -2739,7 +2739,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 95,
+    "downloads": 99,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2750,7 +2750,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 82,
+    "uniqueDownloads": 86,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2785,7 +2785,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 2,
+    "downloads": 5,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2796,7 +2796,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 2,
+    "uniqueDownloads": 5,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
