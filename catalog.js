@@ -1295,7 +1295,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8943,
+    "downloads": 8944,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1319,11 +1319,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11545,
+    "subs": 11546,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 763,
-    "uniqueDownloads": 5539,
+    "uniqueDownloads": 5540,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1691,7 +1691,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10407,
+    "downloads": 10412,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1713,7 +1713,7 @@ const catalog = [
     ],
     "endorsements": 149,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3776,
+    "uniqueDownloads": 3778,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1893,7 +1893,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 854,
+    "downloads": 855,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1915,7 +1915,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 586,
+    "uniqueDownloads": 587,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2254,7 +2254,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1233,
+    "downloads": 1236,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2278,7 +2278,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 724,
+    "uniqueDownloads": 725,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2313,13 +2313,13 @@ const catalog = [
     "key": "ds3-cheatmenu",
     "game": "Dark Souls III",
     "title": "Cheat Menu",
-    "version": "2.4.1",
-    "date": "2026-12-25",
+    "version": "2.5.0",
+    "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1936,
-    "scan": "cleared",
+    "downloads": 1939,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
@@ -2330,18 +2330,19 @@ const catalog = [
     "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-25T17:06:15Z",
+      "2026-12-26T17:50:05Z",
       17,
-      5,
+      6,
       0
     ],
     "changes": [
-      "New No Enemies toggle on the Enemies and Bosses page: regular enemies vanish from the world so you can explore in peace, the wyverns on the High Wall and in Lothric Castle included. They come back when you turn it off. The setting is saved.",
-      "Bosses stay, because their arenas would lock you in without them. NPCs, invaders and a few human fighters such as the Sword Master near Firelink Shrine stay too.",
-      "While it is on, enemies you would need to kill for an item or a quest are gone as well. Turn it off for those."
+      "Control Target now works with mouse and keyboard: left and right click attack, with Shift held two more attacks, and keys 1 to 7 seven more. Before, only a controller could attack.",
+      "New Attack row under Control Target: Left/Right picks any attack the enemy has, including ones no controller button reaches, and confirm performs it. Middle click or L3 repeats it without the menu. On the Lothric Knight with the sword, attack 3021 is the knight's own weapon buff.",
+      "Clicks and keys don't attack while the menu or one of the game's screens is open.",
+      "The new word is an AI translation in all 13 languages; corrections are welcome."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1465,
+    "uniqueDownloads": 1467,
     "features": [
       "Infinite stamina",
       "Equipment",
