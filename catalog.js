@@ -722,7 +722,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2173,
+    "downloads": 2174,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -793,7 +793,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3603,
+    "subs": 3605,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1387,
@@ -871,13 +871,13 @@ const catalog = [
     "key": "g1r-unofficialpatch",
     "game": "Gothic 1 Remake",
     "title": "Unofficial Patch",
-    "version": "1.0.32",
-    "date": "2026-12-21",
+    "version": "1.0.33",
+    "date": "2026-12-26",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
     "downloads": 1795,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
     "shots": [
@@ -886,13 +886,13 @@ const catalog = [
     "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T15:18:48Z",
+      "2026-12-26T12:01:58Z",
       2,
-      23,
+      24,
       0
     ],
     "changes": [
-      "Fixed a bug at the Free Mine where Jackal could think you were blocking his path and never start the conversation before the fight."
+      "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
     "subs": 1420,
@@ -907,7 +907,8 @@ const catalog = [
       "Difficulty",
       "Translations"
     ],
-    "steamUpdated": 1797866936
+    "steamUpdated": 1798286530,
+    "reviewCompatibility": true
   },
   {
     "key": "g1r-unofficialpatch-tweaks",
@@ -926,9 +927,9 @@ const catalog = [
     "note": "Optional add-on for G1R Unofficial Patch 1.0.27+: closed exploits and design changes. New in 1.0.11: a Fire Mage thrown out of the Old Camp can join the Water Mages without becoming a mercenary. Extract into the game folder and enable both mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-21T15:18:48Z",
+      "2026-12-26T12:01:58Z",
       2,
-      23,
+      24,
       0
     ],
     "changes": [],
@@ -1139,7 +1140,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1799,
+    "subs": 1800,
     "endorsements": 28,
     "favorites": 133,
     "uniqueDownloads": 1494,
@@ -1174,7 +1175,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6584,
+    "downloads": 6586,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1196,7 +1197,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4400,
+    "uniqueDownloads": 4401,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1292,7 +1293,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8899,
+    "downloads": 8902,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1316,11 +1317,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11431,
+    "subs": 11439,
     "reviewCompatibility": true,
     "endorsements": 75,
     "favorites": 760,
-    "uniqueDownloads": 5512,
+    "uniqueDownloads": 5515,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1506,7 +1507,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 10980,
+    "downloads": 10985,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1528,10 +1529,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10515,
+    "subs": 10516,
     "endorsements": 94,
     "favorites": 604,
-    "uniqueDownloads": 5833,
+    "uniqueDownloads": 5836,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1587,7 +1588,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2895,
+    "downloads": 2896,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1612,7 +1613,7 @@ const catalog = [
     "subs": 1011,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2436,
+    "uniqueDownloads": 2437,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1642,7 +1643,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/civilisationv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 116,
+    "downloads": 117,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "8930",
@@ -1663,7 +1664,7 @@ const catalog = [
       "First release."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 104,
+    "uniqueDownloads": 105,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -1688,7 +1689,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10348,
+    "downloads": 10355,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1710,7 +1711,7 @@ const catalog = [
     ],
     "endorsements": 148,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3751,
+    "uniqueDownloads": 3753,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1759,7 +1760,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 673,
+    "downloads": 674,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1779,7 +1780,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 589,
+    "uniqueDownloads": 590,
     "features": [
       "First person",
       "Jump height",
@@ -1862,7 +1863,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2381,
+    "subs": 2380,
     "endorsements": 12,
     "favorites": 93,
     "uniqueDownloads": 2181,
@@ -1890,7 +1891,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 848,
+    "downloads": 849,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -1912,7 +1913,7 @@ const catalog = [
       "New: Fall damage row on the Player tab (Normal, 75%, 50%, 25%, 10%) for less fall damage without turning it off. The percentages are approximate."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 580,
+    "uniqueDownloads": 581,
     "features": [
       "God mode",
       "Unlimited magicka",
@@ -2204,7 +2205,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 1994,
+    "downloads": 1995,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2226,7 +2227,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1430,
+    "uniqueDownloads": 1431,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2251,7 +2252,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1208,
+    "downloads": 1209,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2275,7 +2276,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 707,
+    "uniqueDownloads": 708,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2315,7 +2316,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1902,
+    "downloads": 1903,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2363,7 +2364,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 607,
+    "downloads": 608,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2385,7 +2386,7 @@ const catalog = [
       "Removed Force Offline on Launch from Settings. The game ignores old ForceOffline entries in both INI files."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 529,
+    "uniqueDownloads": 530,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2628,7 +2629,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 56,
+    "downloads": 57,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2639,8 +2640,8 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 41,
-    "endorsements": 1,
+    "uniqueDownloads": 42,
+    "endorsements": 2,
     "nexusStatus": "published",
     "features": [
       "Inventory",
