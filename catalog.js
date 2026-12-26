@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 432,
+    "githubDownloads": 433,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3094,
+    "subs": 3093,
     "favorites": 140,
     "steamUpdated": 1797166004,
     "features": [
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2348,
+    "downloads": 2349,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 32,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1225,
+    "uniqueDownloads": 1226,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -621,7 +621,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3567,
+    "downloads": 3568,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -642,7 +642,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 72,
-    "uniqueDownloads": 1910,
+    "uniqueDownloads": 1911,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -879,7 +879,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1821,
+    "downloads": 1824,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -901,7 +901,7 @@ const catalog = [
     "subs": 1441,
     "endorsements": 39,
     "favorites": 66,
-    "uniqueDownloads": 897,
+    "uniqueDownloads": 898,
     "features": [
       "Reputation",
       "Followers",
@@ -973,7 +973,7 @@ const catalog = [
       "Items tab: supplies, crates and other big items that the game only lets you carry on your head now land at your feet instead of in the inventory, where they could not be used or turned in. Wood still goes into the inventory, since recipes take it from there."
     ],
     "steamOK": true,
-    "subs": 764,
+    "subs": 765,
     "endorsements": 15,
     "favorites": 40,
     "uniqueDownloads": 1082,
@@ -1122,7 +1122,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2095,
+    "downloads": 2098,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1143,10 +1143,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1818,
+    "subs": 1819,
     "endorsements": 28,
     "favorites": 135,
-    "uniqueDownloads": 1501,
+    "uniqueDownloads": 1502,
     "features": [
       "God mode",
       "Teleport",
@@ -1258,7 +1258,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 532,
+    "downloads": 533,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1279,7 +1279,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 432,
+    "uniqueDownloads": 433,
     "features": [
       "Inventory",
       "First person",
@@ -1296,7 +1296,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8956,
+    "downloads": 8958,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1320,11 +1320,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11568,
+    "subs": 11570,
     "reviewCompatibility": true,
     "endorsements": 77,
-    "favorites": 763,
-    "uniqueDownloads": 5547,
+    "favorites": 764,
+    "uniqueDownloads": 5548,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1532,7 +1532,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10608,
+    "subs": 10617,
     "endorsements": 95,
     "favorites": 610,
     "uniqueDownloads": 5882,
@@ -1591,7 +1591,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2911,
+    "downloads": 2912,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1616,7 +1616,7 @@ const catalog = [
     "subs": 1023,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2450,
+    "uniqueDownloads": 2451,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1692,7 +1692,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10429,
+    "downloads": 10434,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1714,7 +1714,7 @@ const catalog = [
     ],
     "endorsements": 149,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3785,
+    "uniqueDownloads": 3788,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1991,7 +1991,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3039,
+    "downloads": 3041,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2015,7 +2015,7 @@ const catalog = [
     "subs": 1895,
     "endorsements": 22,
     "favorites": 138,
-    "uniqueDownloads": 1988,
+    "uniqueDownloads": 1990,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2052,7 +2052,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 869,
+    "downloads": 870,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2073,7 +2073,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3476,
+    "subs": 3480,
     "endorsements": 11,
     "favorites": 128,
     "uniqueDownloads": 601,
@@ -2104,7 +2104,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 982,
+    "downloads": 983,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2127,7 +2127,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 432,
+    "uniqueDownloads": 433,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2255,7 +2255,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1250,
+    "downloads": 1253,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2279,7 +2279,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 732,
+    "uniqueDownloads": 735,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2418,7 +2418,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 514,
+    "downloads": 515,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2507,7 +2507,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/759",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856877668",
     "repo": "",
-    "downloads": 34,
+    "downloads": 35,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2529,10 +2529,10 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 146,
+    "subs": 147,
     "endorsements": 1,
     "favorites": 16,
-    "uniqueDownloads": 32,
+    "uniqueDownloads": 33,
     "features": [
       "Crafting",
       "Achievements",
@@ -2549,7 +2549,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 280,
+    "downloads": 282,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2570,7 +2570,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 228,
+    "uniqueDownloads": 229,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2598,7 +2598,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 119,
+    "downloads": 120,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2618,7 +2618,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 111,
+    "uniqueDownloads": 112,
     "features": [
       "Companions",
       "Restored content"
@@ -2633,7 +2633,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 88,
+    "downloads": 91,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2644,7 +2644,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 64,
+    "uniqueDownloads": 67,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2740,7 +2740,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 87,
+    "downloads": 88,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2751,7 +2751,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 80,
+    "uniqueDownloads": 81,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2775,6 +2775,49 @@ const catalog = [
     ],
     "changes": [
       "Fixed: Change appearance no longer opens for companions and other characters whose looks the game locks. Confirming in that screen replaced their hair and skin colour with default ones. The menu now says that their looks are locked."
+    ]
+  },
+  {
+    "key": "n2763-nx3080",
+    "game": "Sekiro: Shadows Die Twice",
+    "title": "Sekiro Cheat Menu",
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "gallery-11866994641928-22777",
+    "shots": [
+      "gallery-11866994641928-22777",
+      "gallery-11866994641928-22778",
+      "gallery-11866994641928-22779"
+    ],
+    "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Skill points",
+      "Skills",
+      "Experience",
+      "Stats",
+      "Achievements",
+      "One hit kills",
+      "Health",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-26T20:09:05Z",
+      10,
+      1,
+      0
+    ],
+    "changes": [
+      "First release."
     ]
   }
 ];
