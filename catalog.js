@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3354,
+    "downloads": 3358,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2422,
+    "uniqueDownloads": 2424,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -673,7 +673,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2422,
+    "downloads": 2423,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "22380",
@@ -726,7 +726,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2249,
+    "downloads": 2252,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -758,7 +758,7 @@ const catalog = [
     "subs": null,
     "endorsements": 42,
     "favorites": null,
-    "uniqueDownloads": 1812,
+    "uniqueDownloads": 1815,
     "features": [
       "Weapons",
       "Quests",
@@ -953,7 +953,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1455,
+    "downloads": 1456,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -1145,7 +1145,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1856,
+    "subs": 1857,
     "endorsements": 28,
     "favorites": 136,
     "uniqueDownloads": 1515,
@@ -1260,7 +1260,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 548,
+    "downloads": 549,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1281,7 +1281,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 15,
-    "uniqueDownloads": 441,
+    "uniqueDownloads": 442,
     "features": [
       "Inventory",
       "First person",
@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11788,
+    "subs": 11791,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 775,
@@ -1445,7 +1445,7 @@ const catalog = [
       "- In sword fights the mouse's up and down is not inverted in third person, because the game uses that movement to pick your stance."
     ],
     "steamOK": true,
-    "subs": 1415,
+    "subs": 1416,
     "endorsements": 13,
     "favorites": 175,
     "uniqueDownloads": 544,
@@ -1535,7 +1535,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10772,
+    "subs": 10774,
     "endorsements": 95,
     "favorites": 618,
     "uniqueDownloads": 5920,
@@ -1594,7 +1594,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2937,
+    "downloads": 2938,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1619,7 +1619,7 @@ const catalog = [
     "subs": 1028,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2472,
+    "uniqueDownloads": 2473,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1766,7 +1766,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 680,
+    "downloads": 681,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1786,7 +1786,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 596,
+    "uniqueDownloads": 597,
     "features": [
       "First person",
       "Jump height",
@@ -1954,7 +1954,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thesettlers4/mods/6",
     "steam": "",
     "repo": "",
-    "downloads": 49,
+    "downloads": 50,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "15436112461830-0",
@@ -1976,7 +1976,7 @@ const catalog = [
       "Fixed: at some menu sizes the text was slightly too big for its space."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 45,
+    "uniqueDownloads": 46,
     "features": [
       "God mode",
       "Resources",
@@ -2015,7 +2015,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1919,
+    "subs": 1920,
     "endorsements": 22,
     "favorites": 140,
     "uniqueDownloads": 2006,
@@ -2055,7 +2055,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 883,
+    "downloads": 884,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2079,7 +2079,7 @@ const catalog = [
     "subs": 3548,
     "endorsements": 11,
     "favorites": 131,
-    "uniqueDownloads": 611,
+    "uniqueDownloads": 612,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2691,7 +2691,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 11,
+    "downloads": 12,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2716,7 +2716,7 @@ const catalog = [
       "Sprint",
       "Translations"
     ],
-    "uniqueDownloads": 11,
+    "uniqueDownloads": 12,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2739,7 +2739,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 134,
+    "downloads": 139,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2750,7 +2750,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 110,
+    "uniqueDownloads": 112,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2800,7 +2800,7 @@ const catalog = [
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
     "uniqueDownloads": 45,
-    "endorsements": 0,
+    "endorsements": 1,
     "nexusStatus": "published",
     "features": [
       "Skill points",
@@ -2826,13 +2826,13 @@ const catalog = [
     "key": "n4333-nx12095",
     "game": "Elden Ring",
     "title": "Elden Ring Cheat Menu",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
     "downloads": 135,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
     "shots": [
@@ -2857,15 +2857,15 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-27T09:29:31Z",
+      "2026-12-27T11:24:38Z",
       11,
-      2,
+      3,
       0
     ],
     "changes": [
-      "Boss names on the Bosses page now show in the game's language instead of always in English.",
-      "Searching for controllers no longer runs on the game's own thread, which could cause a very short hitch every 2 seconds without a controller.",
-      "Cheats switch off cleanly when you leave to the title screen and come back on with the next loaded save."
+      "Give All of a Kind and the item list no longer hand out a second Spectral Steed Whistle, Flask of Wondrous Physick or multiplayer finger.",
+      "The menu comes back on the same page after you close a grace menu, a merchant menu or the item browser.",
+      "Esc closes the game's tutorial boxes while the menu is open. Before, giving all key items could leave you stuck on one with a keyboard."
     ]
   }
 ];
