@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3123,
+    "subs": 3124,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -514,7 +514,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
     "repo": "",
-    "downloads": 217,
+    "downloads": 219,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "236850",
@@ -542,7 +542,7 @@ const catalog = [
     "subs": 305,
     "endorsements": 1,
     "favorites": 10,
-    "uniqueDownloads": 181,
+    "uniqueDownloads": 182,
     "features": [
       "God mode",
       "Gold",
@@ -1006,7 +1006,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1981,
+    "downloads": 1984,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1027,7 +1027,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1680,
+    "uniqueDownloads": 1681,
     "features": [
       "Weapons",
       "Resources",
@@ -1145,7 +1145,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1884,
+    "subs": 1883,
     "endorsements": 28,
     "favorites": 138,
     "uniqueDownloads": 1526,
@@ -1298,7 +1298,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9133,
+    "downloads": 9138,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1326,7 +1326,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 780,
-    "uniqueDownloads": 5660,
+    "uniqueDownloads": 5665,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1513,7 +1513,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11298,
+    "downloads": 11305,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1534,10 +1534,10 @@ const catalog = [
       "Fixed: entering the tavern district crashed the game when Recruit & Upgrade Cost (Party tab) was at 0% and the town had mercenaries for hire. Hiring a recruit now costs at least 1 denar at that setting."
     ],
     "steamOK": true,
-    "subs": 10888,
+    "subs": 10891,
     "endorsements": 95,
     "favorites": 625,
-    "uniqueDownloads": 5960,
+    "uniqueDownloads": 5963,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1694,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10599,
+    "downloads": 10601,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1716,7 +1716,7 @@ const catalog = [
     ],
     "endorsements": 149,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3860,
+    "uniqueDownloads": 3862,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1847,7 +1847,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2532,
+    "downloads": 2533,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1868,10 +1868,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2442,
+    "subs": 2441,
     "endorsements": 12,
     "favorites": 94,
-    "uniqueDownloads": 2200,
+    "uniqueDownloads": 2201,
     "features": [
       "God mode",
       "Teleport",
@@ -2014,7 +2014,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1945,
+    "subs": 1946,
     "endorsements": 23,
     "favorites": 141,
     "uniqueDownloads": 2021,
@@ -2257,7 +2257,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1359,
+    "downloads": 1360,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2322,7 +2322,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2096,
+    "downloads": 2097,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2345,7 +2345,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1563,
+    "uniqueDownloads": 1564,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2833,7 +2833,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 273,
+    "downloads": 279,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2844,7 +2844,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 219,
+    "uniqueDownloads": 224,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -2868,6 +2868,47 @@ const catalog = [
       "Give All of a Kind and the item list no longer hand out a second Spectral Steed Whistle, Flask of Wondrous Physick or multiplayer finger.",
       "The menu comes back on the same page after you close a grace menu, a merchant menu or the item browser.",
       "Esc closes the game's tutorial boxes while the menu is open. Before, giving all key items could leave you stuck on one with a keyboard."
+    ]
+  },
+  {
+    "key": "da2-nx4789",
+    "game": "Dragon Age II",
+    "title": "Dragon Age II Wave Overhaul",
+    "version": "1.1.0",
+    "date": "2026-12-27",
+    "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "1238040",
+    "shots": [
+      "gallery-605590393525-59587",
+      "gallery-605590393525-59588",
+      "gallery-605590393525-59589"
+    ],
+    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\xinput1_3.dll and packages\\core\\override\\DA2 Wave Overhaul. Load a save and press F7.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Experience",
+      "Companions",
+      "Quests",
+      "Bosses",
+      "Health",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-27T19:34:46Z",
+      9,
+      2,
+      0
+    ],
+    "changes": [
+      "First release."
     ]
   }
 ];
