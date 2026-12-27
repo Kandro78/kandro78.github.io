@@ -797,7 +797,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3700,
+    "subs": 3701,
     "endorsements": 24,
     "favorites": 128,
     "uniqueDownloads": 1417,
@@ -899,7 +899,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1509,
+    "subs": 1510,
     "endorsements": 40,
     "favorites": 67,
     "uniqueDownloads": 919,
