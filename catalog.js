@@ -1534,7 +1534,7 @@ const catalog = [
       "Fixed: entering the tavern district crashed the game when Recruit & Upgrade Cost (Party tab) was at 0% and the town had mercenaries for hire. Hiring a recruit now costs at least 1 denar at that setting."
     ],
     "steamOK": true,
-    "subs": 10925,
+    "subs": 10927,
     "endorsements": 96,
     "favorites": 628,
     "uniqueDownloads": 5975,
