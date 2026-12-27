@@ -668,13 +668,13 @@ const catalog = [
     "key": "fnv-cheatmenu",
     "game": "Fallout: New Vegas",
     "title": "Cheat Menu",
-    "version": "1.8.2",
-    "date": "2026-12-20",
+    "version": "1.8.3",
+    "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
     "downloads": 2417,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "22380",
     "shots": [
@@ -682,16 +682,16 @@ const catalog = [
       "gallery-558345848831-624730",
       "gallery-558345848831-624732"
     ],
-    "note": "Install with Vortex or MO2. Needs xNVSE.",
+    "note": "Install with Vortex or MO2, or extract the zip and copy the Menus and NVSE folders into the game's Data folder. Needs xNVSE 6 or newer.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-20T20:07:13Z",
+      "2026-12-27T09:35:14Z",
       9,
-      16,
+      17,
       0
     ],
     "changes": [
-      "Movement speed changes on the Player tab now take effect as soon as you close the menu. You no longer need to crouch and stand up first."
+      "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 37,
     "uniqueDownloads": 1431,
@@ -714,7 +714,8 @@ const catalog = [
       "Thirst",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "g1r-achievementswithmods",
@@ -1321,10 +1322,10 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11757,
+    "subs": 11759,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 771,
+    "favorites": 772,
     "uniqueDownloads": 5601,
     "features": [
       "God mode",
@@ -1534,7 +1535,7 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10760,
+    "subs": 10762,
     "endorsements": 95,
     "favorites": 617,
     "uniqueDownloads": 5917,
@@ -2075,7 +2076,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3536,
+    "subs": 3537,
     "endorsements": 11,
     "favorites": 131,
     "uniqueDownloads": 610,
