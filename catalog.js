@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11964,
+    "subs": 11966,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 781,
@@ -1689,13 +1689,13 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.4",
-    "date": "2026-12-25",
+    "version": "2.5.5",
+    "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
     "downloads": 10621,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
     "shots": [
@@ -1706,13 +1706,14 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-25T16:01:32Z",
+      "2026-12-27T22:17:25Z",
       12,
-      58,
+      60,
       0
     ],
     "changes": [
-      "World tab: The Collectibles Tracker and the Interactive Map now teleport you right to the Unusual Gem that Skyrim patch 1.4 moved from Elenwen's Solar to Reeking Cave. Before, you landed in the cave but far away from the gem. The tracker now lists it under Reeking Cave."
+      "Fixed a crash that could happen after using the menu, often while another menu was loading. It comes from a bug in Skyrim: when the memory shared by all menus is full, the game can crash. The mod now corrects this on Skyrim 1.6 and 1.7.",
+      "The menu now frees its memory when you close it. Before, it kept about 15 MB until you quit the game."
     ],
     "endorsements": 150,
     "reviewCompatibility": true,
