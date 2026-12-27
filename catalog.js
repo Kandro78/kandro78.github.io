@@ -796,7 +796,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3661,
+    "subs": 3662,
     "endorsements": 24,
     "favorites": 128,
     "uniqueDownloads": 1403,
@@ -1005,7 +1005,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1960,
+    "downloads": 1961,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1026,7 +1026,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1663,
+    "uniqueDownloads": 1664,
     "features": [
       "Weapons",
       "Resources",
@@ -1179,7 +1179,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6656,
+    "downloads": 6657,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1201,7 +1201,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 80,
-    "uniqueDownloads": 4451,
+    "uniqueDownloads": 4452,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1321,7 +1321,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11756,
+    "subs": 11757,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 771,
@@ -2075,7 +2075,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3535,
+    "subs": 3536,
     "endorsements": 11,
     "favorites": 131,
     "uniqueDownloads": 610,
@@ -2316,13 +2316,13 @@ const catalog = [
     "key": "ds3-cheatmenu",
     "game": "Dark Souls III",
     "title": "Cheat Menu",
-    "version": "2.5.0",
-    "date": "2026-12-26",
+    "version": "2.5.1",
+    "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
     "downloads": 2023,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
@@ -2333,16 +2333,14 @@ const catalog = [
     "note": "Copy dinput8.dll next to DarkSoulsIII.exe. Needs game version 1.15.2 or 1.15.0.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-26T17:50:05Z",
+      "2026-12-27T09:31:28Z",
       17,
-      6,
+      7,
       0
     ],
     "changes": [
-      "Control Target now works with mouse and keyboard: left and right click attack, with Shift held two more attacks, and keys 1 to 7 seven more. Before, only a controller could attack.",
-      "New Attack row under Control Target: Left/Right picks any attack the enemy has, including ones no controller button reaches, and confirm performs it. Middle click or L3 repeats it without the menu. On the Lothric Knight with the sword, attack 3021 is the knight's own weapon buff.",
-      "Clicks and keys don't attack while the menu or one of the game's screens is open.",
-      "The new word is an AI translation in all 13 languages; corrections are welcome."
+      "Fixed small stutters that could show up even while the menu was closed. A memory check and the search for controllers ran on the game's own thread and could hold up a frame by up to 10 ms while the average frame rate stayed the same.",
+      "A controller switched on while the game is running can now take about 3 seconds until it opens the menu."
     ],
     "endorsements": 20,
     "uniqueDownloads": 1517,
@@ -2784,8 +2782,8 @@ const catalog = [
     "key": "n2763-nx3080",
     "game": "Sekiro: Shadows Die Twice",
     "title": "Sekiro Cheat Menu",
-    "version": "1.0.0",
-    "date": "2026-12-26",
+    "version": "1.0.1",
+    "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
@@ -2814,13 +2812,13 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-26T20:09:05Z",
+      "2026-12-27T09:31:02Z",
       10,
-      1,
+      2,
       0
     ],
     "changes": [
-      "First release."
+      "Fixed: the menu did not open when Mod Engine or another DLL loader loaded it."
     ]
   },
   {
@@ -2833,7 +2831,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 109,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
     "shots": [
