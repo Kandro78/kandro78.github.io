@@ -1145,7 +1145,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1865,
+    "subs": 1867,
     "endorsements": 28,
     "favorites": 136,
     "uniqueDownloads": 1520,
@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11826,
+    "subs": 11828,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 775,
@@ -2076,7 +2076,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3560,
+    "subs": 3561,
     "endorsements": 11,
     "favorites": 131,
     "uniqueDownloads": 614,
@@ -2783,13 +2783,13 @@ const catalog = [
     "key": "n2763-nx3080",
     "game": "Sekiro: Shadows Die Twice",
     "title": "Sekiro Cheat Menu",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
     "downloads": 61,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
     "shots": [
@@ -2813,13 +2813,13 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-27T09:31:02Z",
+      "2026-12-27T13:18:12Z",
       10,
-      2,
+      3,
       0
     ],
     "changes": [
-      "Fixed: the menu did not open when Mod Engine or another DLL loader loaded it."
+      "The game is now paused while the menu is open, also in the item list and on the skill and prosthetic tool screens opened from it."
     ]
   },
   {
