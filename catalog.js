@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 439,
+    "githubDownloads": 440,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2417,
+    "downloads": 2418,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 35,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1259,
+    "uniqueDownloads": 1260,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -399,7 +399,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1629,
+    "downloads": 1630,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -419,7 +419,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1374,
+    "uniqueDownloads": 1375,
     "features": [
       "First person",
       "Third person",
@@ -1180,7 +1180,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6681,
+    "downloads": 6685,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1202,7 +1202,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 80,
-    "uniqueDownloads": 4468,
+    "uniqueDownloads": 4470,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1298,7 +1298,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9084,
+    "downloads": 9087,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1322,11 +1322,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11854,
+    "subs": 11859,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 777,
-    "uniqueDownloads": 5632,
+    "uniqueDownloads": 5633,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1371,7 +1371,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 235,
+    "subs": 234,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1508,13 +1508,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.4.0",
-    "date": "2026-12-26",
+    "version": "2.4.1",
+    "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11210,
-    "scan": "cleared",
+    "downloads": 11213,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1525,20 +1525,19 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-26T07:38:29Z",
+      "2026-12-27T14:52:31Z",
       11,
-      15,
+      16,
       0
     ],
     "changes": [
-      "- Items tab: new mod filter. Each click on the button shows only the items of the next mod.",
-      "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
+      "Fixed: starting a new campaign crashed the game when Extra Learning Cap (Character tab) was not at 0. The High-Power Sandbox preset sets it too."
     ],
     "steamOK": true,
     "subs": 10815,
     "endorsements": 95,
     "favorites": 622,
-    "uniqueDownloads": 5931,
+    "uniqueDownloads": 5934,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1557,7 +1556,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798184121,
+    "steamUpdated": 1798383165,
     "reviewCompatibility": true
   },
   {
@@ -1695,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10561,
+    "downloads": 10562,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1717,7 +1716,7 @@ const catalog = [
     ],
     "endorsements": 149,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3840,
+    "uniqueDownloads": 3841,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1994,7 +1993,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3072,
+    "downloads": 3073,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2018,7 +2017,7 @@ const catalog = [
     "subs": 1927,
     "endorsements": 22,
     "favorites": 141,
-    "uniqueDownloads": 2012,
+    "uniqueDownloads": 2013,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2258,7 +2257,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1333,
+    "downloads": 1334,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2369,7 +2368,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 679,
+    "downloads": 681,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2390,7 +2389,7 @@ const catalog = [
       "The menu and all cheats now stay off while Seamless Co-op is loaded, because it is online play. Start DS2 without Seamless to use the menu."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 579,
+    "uniqueDownloads": 581,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2419,7 +2418,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 548,
+    "downloads": 549,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2439,7 +2438,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 378,
+    "uniqueDownloads": 379,
     "features": [
       "Inventory",
       "Armor",
@@ -2632,7 +2631,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 137,
+    "downloads": 139,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2643,7 +2642,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 104,
+    "uniqueDownloads": 105,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -2831,7 +2830,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 185,
+    "downloads": 193,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2842,7 +2841,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 148,
+    "uniqueDownloads": 154,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
