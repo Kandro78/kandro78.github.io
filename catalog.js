@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3423,
+    "downloads": 3426,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2456,
+    "uniqueDownloads": 2457,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -1260,7 +1260,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 561,
+    "downloads": 562,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1281,7 +1281,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 15,
-    "uniqueDownloads": 454,
+    "uniqueDownloads": 455,
     "features": [
       "Inventory",
       "First person",
@@ -1869,7 +1869,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2444,
+    "subs": 2443,
     "endorsements": 13,
     "favorites": 94,
     "uniqueDownloads": 2204,
@@ -2076,7 +2076,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3600,
+    "subs": 3601,
     "endorsements": 12,
     "favorites": 134,
     "uniqueDownloads": 620,
