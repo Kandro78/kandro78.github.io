@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3322,
+    "downloads": 3330,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 2407,
+    "uniqueDownloads": 2411,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2375,
+    "downloads": 2378,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -164,9 +164,9 @@ const catalog = [
       "- Feastday pranks are marked as gifts that lower approval.",
       "- New text in all 9 languages (AI translations; corrections welcome)."
     ],
-    "endorsements": 32,
+    "endorsements": 33,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1240,
+    "uniqueDownloads": 1242,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -621,7 +621,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3583,
+    "downloads": 3584,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -642,7 +642,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 73,
-    "uniqueDownloads": 1921,
+    "uniqueDownloads": 1922,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -725,7 +725,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2231,
+    "downloads": 2233,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -757,7 +757,7 @@ const catalog = [
     "subs": null,
     "endorsements": 41,
     "favorites": null,
-    "uniqueDownloads": 1799,
+    "uniqueDownloads": 1801,
     "features": [
       "Weapons",
       "Quests",
@@ -796,7 +796,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3651,
+    "subs": 3652,
     "endorsements": 24,
     "favorites": 127,
     "uniqueDownloads": 1399,
@@ -898,7 +898,7 @@ const catalog = [
       "Fixed a bug in the Sleeper Temple where you could not save after killing Varrag Unhilqt, because some of his skeletons had fallen through the arena floor and were still fighting below. They now die once he is dead. Skeletons left in the arena still have to be killed before you can save."
     ],
     "steamOK": true,
-    "subs": 1458,
+    "subs": 1459,
     "endorsements": 40,
     "favorites": 67,
     "uniqueDownloads": 905,
@@ -1044,7 +1044,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1390,
+    "downloads": 1393,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1066,7 +1066,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 18,
-    "uniqueDownloads": 1196,
+    "uniqueDownloads": 1199,
     "features": [
       "Weapons",
       "Gold",
@@ -1144,7 +1144,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1831,
+    "subs": 1832,
     "endorsements": 28,
     "favorites": 137,
     "uniqueDownloads": 1507,
@@ -1179,7 +1179,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6638,
+    "downloads": 6639,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1201,7 +1201,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 79,
-    "uniqueDownloads": 4435,
+    "uniqueDownloads": 4436,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1259,7 +1259,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 541,
+    "downloads": 542,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1280,7 +1280,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 13,
-    "uniqueDownloads": 438,
+    "uniqueDownloads": 439,
     "features": [
       "Inventory",
       "First person",
@@ -1297,7 +1297,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 8988,
+    "downloads": 8994,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1321,11 +1321,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11636,
+    "subs": 11638,
     "reviewCompatibility": true,
     "endorsements": 77,
     "favorites": 768,
-    "uniqueDownloads": 5572,
+    "uniqueDownloads": 5577,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1444,9 +1444,9 @@ const catalog = [
       "- In sword fights the mouse's up and down is not inverted in third person, because the game uses that movement to pick your stance."
     ],
     "steamOK": true,
-    "subs": 1382,
+    "subs": 1384,
     "endorsements": 13,
-    "favorites": 172,
+    "favorites": 173,
     "uniqueDownloads": 540,
     "features": [
       "Inventory",
@@ -1512,7 +1512,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11138,
+    "downloads": 11139,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1534,10 +1534,10 @@ const catalog = [
       "- Fixed: saves made with Show All Parties on kept every party and ship on the map visible, even after the switch was off or the menu was removed. With War Sails, a save from version 2.2.0 or older could then crash the game shortly after loading. The menu now cleans such a save while it loads, and new saves no longer carry this over."
     ],
     "steamOK": true,
-    "subs": 10690,
+    "subs": 10697,
     "endorsements": 95,
     "favorites": 614,
-    "uniqueDownloads": 5902,
+    "uniqueDownloads": 5903,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1593,7 +1593,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2920,
+    "downloads": 2925,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1615,10 +1615,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1027,
+    "subs": 1025,
     "endorsements": 20,
     "favorites": 38,
-    "uniqueDownloads": 2459,
+    "uniqueDownloads": 2461,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1694,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10479,
+    "downloads": 10483,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1716,7 +1716,7 @@ const catalog = [
     ],
     "endorsements": 149,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3811,
+    "uniqueDownloads": 3814,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1868,7 +1868,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2410,
+    "subs": 2411,
     "endorsements": 12,
     "favorites": 94,
     "uniqueDownloads": 2190,
@@ -2054,7 +2054,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 878,
+    "downloads": 879,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2075,10 +2075,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3510,
+    "subs": 3511,
     "endorsements": 11,
     "favorites": 131,
-    "uniqueDownloads": 607,
+    "uniqueDownloads": 608,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2257,7 +2257,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1284,
+    "downloads": 1288,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2281,7 +2281,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 755,
+    "uniqueDownloads": 758,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2321,7 +2321,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 1993,
+    "downloads": 2001,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2345,7 +2345,7 @@ const catalog = [
       "The new word is an AI translation in all 13 languages; corrections are welcome."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1500,
+    "uniqueDownloads": 1503,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2370,7 +2370,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 653,
+    "downloads": 655,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2391,7 +2391,7 @@ const catalog = [
       "The menu and all cheats now stay off while Seamless Co-op is loaded, because it is online play. Start DS2 without Seamless to use the menu."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 559,
+    "uniqueDownloads": 561,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2420,7 +2420,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 527,
+    "downloads": 528,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2440,7 +2440,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 366,
+    "uniqueDownloads": 367,
     "features": [
       "Inventory",
       "Armor",
@@ -2460,7 +2460,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 315,
+    "downloads": 316,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2482,7 +2482,7 @@ const catalog = [
       "- A fight with reinforcements can take more than one press."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 219,
+    "uniqueDownloads": 220,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2633,7 +2633,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 108,
+    "downloads": 110,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2644,7 +2644,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 82,
+    "uniqueDownloads": 84,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -2692,7 +2692,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 10,
+    "downloads": 11,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2705,7 +2705,7 @@ const catalog = [
     "reviewCompatibility": true,
     "steamApp": "1297900",
     "steamOK": true,
-    "subs": 5,
+    "subs": 6,
     "favorites": 1,
     "steamUpdated": 1798215236,
     "features": [
@@ -2717,7 +2717,7 @@ const catalog = [
       "Sprint",
       "Translations"
     ],
-    "uniqueDownloads": 10,
+    "uniqueDownloads": 11,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2740,7 +2740,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 122,
+    "downloads": 124,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2751,7 +2751,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 105,
+    "uniqueDownloads": 107,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2786,7 +2786,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 25,
+    "downloads": 28,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2797,7 +2797,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 25,
+    "uniqueDownloads": 28,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2829,7 +2829,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 92,
+    "downloads": 96,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2840,7 +2840,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 80,
+    "uniqueDownloads": 84,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
