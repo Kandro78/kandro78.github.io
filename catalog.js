@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2448,
+    "downloads": 2449,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -399,7 +399,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1637,
+    "downloads": 1638,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -419,7 +419,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1381,
+    "uniqueDownloads": 1382,
     "features": [
       "First person",
       "Third person",
@@ -565,7 +565,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 1017,
+    "downloads": 1018,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -592,7 +592,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 763,
+    "uniqueDownloads": 764,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1006,7 +1006,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 1987,
+    "downloads": 1989,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1027,7 +1027,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1682,
+    "uniqueDownloads": 1684,
     "features": [
       "Weapons",
       "Resources",
@@ -1180,7 +1180,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6718,
+    "downloads": 6719,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1202,7 +1202,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 80,
-    "uniqueDownloads": 4493,
+    "uniqueDownloads": 4494,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1298,7 +1298,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9162,
+    "downloads": 9164,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1322,11 +1322,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11974,
+    "subs": 11979,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 782,
-    "uniqueDownloads": 5683,
+    "favorites": 783,
+    "uniqueDownloads": 5684,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1445,7 +1445,7 @@ const catalog = [
       "- In sword fights the mouse's up and down is not inverted in third person, because the game uses that movement to pick your stance."
     ],
     "steamOK": true,
-    "subs": 1430,
+    "subs": 1432,
     "endorsements": 13,
     "favorites": 177,
     "uniqueDownloads": 551,
@@ -1508,13 +1508,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.4.2",
+    "version": "2.5.0",
     "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11337,
-    "scan": "unverified",
+    "downloads": 11343,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1525,19 +1525,19 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T17:17:32Z",
+      "2026-12-27T22:59:25Z",
       11,
-      17,
+      18,
       0
     ],
     "changes": [
-      "Fixed: entering the tavern district crashed the game when Recruit & Upgrade Cost (Party tab) was at 0% and the town had mercenaries for hire. Hiring a recruit now costs at least 1 denar at that setting."
+      "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 10929,
+    "subs": 10932,
     "endorsements": 96,
     "favorites": 629,
-    "uniqueDownloads": 5976,
+    "uniqueDownloads": 5978,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1556,7 +1556,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798391860,
+    "steamUpdated": 1798412382,
     "reviewCompatibility": true
   },
   {
@@ -1694,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10622,
+    "downloads": 10637,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "489830",
@@ -1717,7 +1717,7 @@ const catalog = [
     ],
     "endorsements": 151,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3875,
+    "uniqueDownloads": 3877,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1869,7 +1869,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2443,
+    "subs": 2444,
     "endorsements": 13,
     "favorites": 94,
     "uniqueDownloads": 2204,
@@ -1994,7 +1994,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3091,
+    "downloads": 3092,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2018,7 +2018,7 @@ const catalog = [
     "subs": 1957,
     "endorsements": 23,
     "favorites": 141,
-    "uniqueDownloads": 2029,
+    "uniqueDownloads": 2030,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2258,7 +2258,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1375,
+    "downloads": 1376,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2324,7 +2324,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2124,
+    "downloads": 2125,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2347,7 +2347,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1575,
+    "uniqueDownloads": 1576,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2551,7 +2551,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 310,
+    "downloads": 311,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2572,7 +2572,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 249,
+    "uniqueDownloads": 250,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2850,7 +2850,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 329,
+    "downloads": 334,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2861,7 +2861,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 266,
+    "uniqueDownloads": 271,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
