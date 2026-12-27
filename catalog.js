@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 11906,
+    "subs": 11908,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 778,
@@ -1508,7 +1508,7 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.4.1",
+    "version": "2.4.2",
     "date": "2026-12-27",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
@@ -1525,13 +1525,13 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T14:52:31Z",
+      "2026-12-27T17:17:32Z",
       11,
-      16,
+      17,
       0
     ],
     "changes": [
-      "Fixed: starting a new campaign crashed the game when Extra Learning Cap (Character tab) was not at 0. The High-Power Sandbox preset sets it too."
+      "Fixed: entering the tavern district crashed the game when Recruit & Upgrade Cost (Party tab) was at 0% and the town had mercenaries for hire. Hiring a recruit now costs at least 1 denar at that setting."
     ],
     "steamOK": true,
     "subs": 10855,
@@ -1556,7 +1556,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798383165,
+    "steamUpdated": 1798391860,
     "reviewCompatibility": true
   },
   {
@@ -2014,7 +2014,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1938,
+    "subs": 1939,
     "endorsements": 23,
     "favorites": 141,
     "uniqueDownloads": 2016,
@@ -2075,7 +2075,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3574,
+    "subs": 3573,
     "endorsements": 12,
     "favorites": 133,
     "uniqueDownloads": 616,
