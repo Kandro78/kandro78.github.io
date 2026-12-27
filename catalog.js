@@ -938,7 +938,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 263,
+    "subs": 264,
     "endorsements": null,
     "favorites": 20,
     "uniqueDownloads": null,
@@ -1534,7 +1534,7 @@ const catalog = [
       "Fixed: starting a new campaign crashed the game when Extra Learning Cap (Character tab) was not at 0. The High-Power Sandbox preset sets it too."
     ],
     "steamOK": true,
-    "subs": 10852,
+    "subs": 10854,
     "endorsements": 95,
     "favorites": 622,
     "uniqueDownloads": 5945,
