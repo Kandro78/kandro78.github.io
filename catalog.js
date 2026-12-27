@@ -1534,7 +1534,7 @@ const catalog = [
       "Fixed: entering the tavern district crashed the game when Recruit & Upgrade Cost (Party tab) was at 0% and the town had mercenaries for hire. Hiring a recruit now costs at least 1 denar at that setting."
     ],
     "steamOK": true,
-    "subs": 10901,
+    "subs": 10902,
     "endorsements": 95,
     "favorites": 626,
     "uniqueDownloads": 5964,
@@ -2054,7 +2054,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 892,
+    "downloads": 893,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2075,10 +2075,10 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3588,
+    "subs": 3589,
     "endorsements": 12,
     "favorites": 134,
-    "uniqueDownloads": 618,
+    "uniqueDownloads": 619,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2725,7 +2725,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-27T19:58:48Z",
-      15,
+      13,
       2,
       0
     ],
