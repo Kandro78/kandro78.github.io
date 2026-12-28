@@ -188,13 +188,13 @@ const catalog = [
     "key": "enderal-cheatmenu",
     "game": "Enderal Special Edition",
     "title": "Cheat Menu",
-    "version": "1.0.3",
-    "date": "2026-11-23",
+    "version": "1.0.4",
+    "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
     "steam": "",
     "repo": "",
     "downloads": 424,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "976620",
     "shots": [
@@ -205,13 +205,15 @@ const catalog = [
     "note": "Install with your mod manager, or extract the ZIP contents into Enderal SE's Data folder and enable EnderalCheatMenu.esp.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-11-23T20:17:07Z",
+      "2026-12-28T11:51:03Z",
       6,
-      8,
+      10,
       0
     ],
     "changes": [
-      "The title above the item lists in the F8 menu no longer runs into the scroll-up arrow (all languages). The scroll arrows now sit at the right end of the list, and long titles shrink to fit."
+      "Fixed the F8 menu disappearing when you select an item while a mod or the console command SetImageSpace forces a screen color effect on the game.",
+      "Kill nearby enemies and Turn off all cheats ask again after you close and reopen the menu. Before, the first press could already count as the second.",
+      "The Settings tab now shows a menu key you set by hand in the INI. Before, it said F8."
     ],
     "endorsements": 7,
     "uniqueDownloads": 323,
@@ -238,7 +240,8 @@ const catalog = [
       "Water breathing",
       "Hotkeys",
       "Translations"
-    ]
+    ],
+    "reviewCompatibility": true
   },
   {
     "key": "enderal-fasttravel",
@@ -1006,7 +1009,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2003,
+    "downloads": 2004,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1027,7 +1030,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1697,
+    "uniqueDownloads": 1698,
     "features": [
       "Weapons",
       "Resources",
