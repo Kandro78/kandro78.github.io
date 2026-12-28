@@ -1325,7 +1325,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 12188,
+    "subs": 12191,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 792,
@@ -1439,7 +1439,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-28T14:12:00Z",
-      11,
+      19,
       11,
       0
     ],
