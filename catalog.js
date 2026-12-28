@@ -899,7 +899,7 @@ const catalog = [
       "Fixed a bug where traders got new goods twice. After a new chapter began, the first time you loaded a save added that chapter's new goods to the traders' stock again. It happens in the unmodded game too. Mods that add goods to a trader in several chapters made it easier to notice. Goods that are already doubled in your save are not removed."
     ],
     "steamOK": true,
-    "subs": 1517,
+    "subs": 1518,
     "endorsements": 40,
     "favorites": 67,
     "uniqueDownloads": 928,
@@ -1145,7 +1145,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1916,
+    "subs": 1915,
     "endorsements": 28,
     "favorites": 140,
     "uniqueDownloads": 1542,
@@ -1180,7 +1180,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6748,
+    "downloads": 6749,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1513,7 +1513,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11427,
+    "downloads": 11432,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1537,7 +1537,7 @@ const catalog = [
     "subs": 11046,
     "endorsements": 98,
     "favorites": 636,
-    "uniqueDownloads": 6008,
+    "uniqueDownloads": 6010,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1689,12 +1689,12 @@ const catalog = [
     "key": "skyrimse-cheatmenu",
     "game": "Skyrim Special Edition",
     "title": "Cheat Menu",
-    "version": "2.5.5",
-    "date": "2026-12-27",
+    "version": "2.5.6",
+    "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10798,
+    "downloads": 10800,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1706,14 +1706,14 @@ const catalog = [
     "note": "Install with your mod manager or copy the SKSE and Interface folders into your game's Data folder. Use SKSE and the Address Library for your game version. Load a save and press F8 or L3 + R3.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T22:17:25Z",
+      "2026-12-28T11:48:20Z",
       12,
-      60,
+      62,
       0
     ],
     "changes": [
-      "Fixed a crash that could happen after using the menu, often while another menu was loading. It comes from a bug in Skyrim: when the memory shared by all menus is full, the game can crash. The mod now corrects this on Skyrim 1.6 and 1.7.",
-      "The menu now frees its memory when you close it. Before, it kept about 15 MB until you quit the game."
+      "Fixed the whole menu disappearing when you select an item while a mod or the console command SetImageSpace forces a screen color effect on the game (not in VR).",
+      "New switch Settings > 3D Item Preview. Turn it off if the menu still disappears when you select an item."
     ],
     "endorsements": 155,
     "reviewCompatibility": true,
@@ -1803,7 +1803,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1386,
+    "downloads": 1387,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1828,7 +1828,7 @@ const catalog = [
     "subs": 474,
     "endorsements": 9,
     "favorites": 62,
-    "uniqueDownloads": 1147,
+    "uniqueDownloads": 1148,
     "features": [
       "Inventory",
       "Gold",
@@ -2211,7 +2211,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2059,
+    "downloads": 2061,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2233,7 +2233,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1483,
+    "uniqueDownloads": 1484,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2324,7 +2324,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2187,
+    "downloads": 2188,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2347,7 +2347,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1613,
+    "uniqueDownloads": 1614,
     "features": [
       "Infinite stamina",
       "Equipment",
