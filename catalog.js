@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 354,
+    "downloads": 355,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
@@ -32,7 +32,7 @@ const catalog = [
     "githubVersion": "1.9.2",
     "endorsements": 4,
     "reviewCompatibility": true,
-    "uniqueDownloads": 290,
+    "uniqueDownloads": 291,
     "features": [
       "Teleport",
       "Waypoints",
@@ -624,7 +624,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3645,
+    "downloads": 3646,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -645,7 +645,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 1970,
+    "uniqueDownloads": 1971,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -676,7 +676,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2498,
+    "downloads": 2499,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -697,7 +697,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 39,
-    "uniqueDownloads": 1461,
+    "uniqueDownloads": 1462,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2390,
+    "downloads": 2391,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1926,
+    "uniqueDownloads": 1927,
     "features": [
       "Weapons",
       "Quests",
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1944,
+    "subs": 1945,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1546,
@@ -1428,7 +1428,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 825,
+    "downloads": 826,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1454,7 +1454,7 @@ const catalog = [
     "subs": 1474,
     "endorsements": 13,
     "favorites": 182,
-    "uniqueDownloads": 564,
+    "uniqueDownloads": 565,
     "features": [
       "Inventory",
       "Crafting",
@@ -1540,7 +1540,7 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11166,
+    "subs": 11167,
     "endorsements": 99,
     "favorites": 642,
     "uniqueDownloads": 6053,
@@ -2082,7 +2082,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3696,
+    "subs": 3697,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 637,
@@ -2906,13 +2906,13 @@ const catalog = [
     "key": "da2-nx4789",
     "game": "Dragon Age II",
     "title": "Dragon Age II Wave Overhaul",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
     "steam": "",
     "repo": "",
     "downloads": 19,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
@@ -2934,13 +2934,13 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-28T14:51:56Z",
+      "2026-12-28T22:20:13Z",
       9,
-      3,
+      4,
       0
     ],
     "changes": [
-      "The Rules page now says beside Health and Damage that they only count for fights with waves until you tick \"Also for fights without waves\"."
+      "An enemy that the game brings into a running fight now gets your Health and Damage settings too. Until now, the abominations that three apostates turn into when they die (Darktown, Sundermount and Wounded Coast) kept the normal values."
     ]
   },
   {
