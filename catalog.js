@@ -797,7 +797,7 @@ const catalog = [
       "Fixed a severe FPS drop when scrolling through All items in large modded lists. Cheat Menu now keeps the text measurements it needs for the current page. I reproduced the issue with Russian item names and Change Stack Size."
     ],
     "steamOK": true,
-    "subs": 3718,
+    "subs": 3719,
     "endorsements": 24,
     "favorites": 128,
     "uniqueDownloads": 1419,
@@ -875,8 +875,8 @@ const catalog = [
     "key": "g1r-unofficialpatch",
     "game": "Gothic 1 Remake",
     "title": "Unofficial Patch",
-    "version": "1.0.34",
-    "date": "2026-12-27",
+    "version": "1.0.35",
+    "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
@@ -890,13 +890,13 @@ const catalog = [
     "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T22:41:45Z",
+      "2026-12-28T09:21:00Z",
       2,
-      25,
+      26,
       0
     ],
     "changes": [
-      "Fixed a bug where Syra, Velaya and Seraphia refused to talk after you wiped out the Ore Barons. They kept treating you as a trespasser, so they could not thank you. Gomez, Raven, Scar, Arto, Bartholo and three castle guards have to be dead for this, not just knocked out. If you hit one of the women yourself, she stays angry for about a day."
+      "Fixed a bug where traders got new goods twice. After a new chapter began, the first time you loaded a save added that chapter's new goods to the traders' stock again. It happens in the unmodded game too. Mods that add goods to a trader in several chapters made it easier to notice. Goods that are already doubled in your save are not removed."
     ],
     "steamOK": true,
     "subs": 1516,
@@ -911,7 +911,7 @@ const catalog = [
       "Difficulty",
       "Translations"
     ],
-    "steamUpdated": 1798411311,
+    "steamUpdated": 1798449671,
     "reviewCompatibility": true
   },
   {
@@ -931,9 +931,9 @@ const catalog = [
     "note": "Optional add-on for G1R Unofficial Patch 1.0.27+: closed exploits and design changes. New in 1.0.11: a Fire Mage thrown out of the Old Camp can join the Water Mages without becoming a mercenary. Extract into the game folder and enable both mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T22:41:45Z",
+      "2026-12-28T09:21:00Z",
       2,
-      25,
+      26,
       0
     ],
     "changes": [],
@@ -1534,7 +1534,7 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11028,
+    "subs": 11029,
     "endorsements": 98,
     "favorites": 634,
     "uniqueDownloads": 6005,
@@ -2015,7 +2015,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1968,
+    "subs": 1969,
     "endorsements": 23,
     "favorites": 142,
     "uniqueDownloads": 2038,
@@ -2055,7 +2055,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 899,
+    "downloads": 900,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2079,7 +2079,7 @@ const catalog = [
     "subs": 3632,
     "endorsements": 12,
     "favorites": 135,
-    "uniqueDownloads": 624,
+    "uniqueDownloads": 625,
     "features": [
       "God mode",
       "Unlimited ammo",
