@@ -1298,7 +1298,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9243,
+    "downloads": 9246,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1322,11 +1322,11 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 12115,
+    "subs": 12117,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 790,
-    "uniqueDownloads": 5744,
+    "uniqueDownloads": 5747,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1445,7 +1445,7 @@ const catalog = [
       "- In sword fights the mouse's up and down is not inverted in third person, because the game uses that movement to pick your stance."
     ],
     "steamOK": true,
-    "subs": 1453,
+    "subs": 1454,
     "endorsements": 13,
     "favorites": 179,
     "uniqueDownloads": 559,
@@ -1513,7 +1513,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11424,
+    "downloads": 11425,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1534,10 +1534,10 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11040,
+    "subs": 11042,
     "endorsements": 98,
     "favorites": 635,
-    "uniqueDownloads": 6006,
+    "uniqueDownloads": 6007,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1694,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10784,
+    "downloads": 10789,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1717,7 +1717,7 @@ const catalog = [
     ],
     "endorsements": 155,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3923,
+    "uniqueDownloads": 3924,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1994,7 +1994,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3109,
+    "downloads": 3110,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2018,7 +2018,7 @@ const catalog = [
     "subs": 1972,
     "endorsements": 23,
     "favorites": 142,
-    "uniqueDownloads": 2039,
+    "uniqueDownloads": 2040,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2211,7 +2211,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2058,
+    "downloads": 2059,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2233,7 +2233,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1482,
+    "uniqueDownloads": 1483,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2372,7 +2372,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 729,
+    "downloads": 730,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2393,7 +2393,7 @@ const catalog = [
       "The menu and all cheats now stay off while Seamless Co-op is loaded, because it is online play. Start DS2 without Seamless to use the menu."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 618,
+    "uniqueDownloads": 619,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2850,7 +2850,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 467,
+    "downloads": 472,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2861,7 +2861,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 382,
+    "uniqueDownloads": 385,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -2932,13 +2932,13 @@ const catalog = [
     "key": "n2432-nx1641",
     "game": "Dark Souls Remastered",
     "title": "Dark Souls Remastered Cheat Menu",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
     "downloads": 11,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
     "shots": [
@@ -2971,13 +2971,15 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-28T00:48:16Z",
+      "2026-12-28T10:59:43Z",
       12,
-      1,
+      2,
       0
     ],
     "changes": [
-      "Initial release."
+      "Damage Dealt has three more steps: 1.1x, 1.2x and 1.3x.",
+      "Fixed: Undo Attribute Changes, or lowering Vitality, could take away all your health and kill the character.",
+      "Simplified Chinese: bonfires are named with the game's own word."
     ]
   }
 ];
