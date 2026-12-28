@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2494,
+    "downloads": 2495,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 35,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1286,
+    "uniqueDownloads": 1287,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -726,7 +726,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2338,
+    "downloads": 2343,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -758,7 +758,7 @@ const catalog = [
     "subs": null,
     "endorsements": 42,
     "favorites": null,
-    "uniqueDownloads": 1885,
+    "uniqueDownloads": 1888,
     "features": [
       "Weapons",
       "Quests",
@@ -776,7 +776,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2104,
+    "downloads": 2105,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -800,7 +800,7 @@ const catalog = [
     "subs": 3722,
     "endorsements": 24,
     "favorites": 128,
-    "uniqueDownloads": 1421,
+    "uniqueDownloads": 1422,
     "features": [
       "God mode",
       "Infinite mana",
@@ -880,7 +880,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1901,
+    "downloads": 1902,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -953,7 +953,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1473,
+    "downloads": 1474,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -977,7 +977,7 @@ const catalog = [
     "subs": 777,
     "endorsements": 17,
     "favorites": 41,
-    "uniqueDownloads": 1104,
+    "uniqueDownloads": 1105,
     "features": [
       "God mode",
       "Fast travel",
@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 12117,
+    "subs": 12118,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 790,
@@ -1534,9 +1534,9 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11042,
+    "subs": 11045,
     "endorsements": 98,
-    "favorites": 635,
+    "favorites": 636,
     "uniqueDownloads": 6007,
     "features": [
       "God mode",
@@ -1869,7 +1869,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2457,
+    "subs": 2458,
     "endorsements": 13,
     "favorites": 94,
     "uniqueDownloads": 2211,
@@ -2076,7 +2076,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3638,
+    "subs": 3639,
     "endorsements": 12,
     "favorites": 135,
     "uniqueDownloads": 629,
@@ -2432,9 +2432,9 @@ const catalog = [
     "note": "Extract the zip into <Dragon Age II folder>\\packages\\core\\override (create \"override\" if it is missing). Updating from 1.1.1: install over it.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-25T21:04:58Z",
+      "2026-12-28T11:06:36Z",
       1,
-      3,
+      4,
       0
     ],
     "changes": [
@@ -2449,7 +2449,8 @@ const catalog = [
       "Gold",
       "Companions",
       "Quests",
-      "Health"
+      "Health",
+      "Translations"
     ],
     "reviewCompatibility": true
   },
@@ -2807,7 +2808,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 215,
+    "downloads": 217,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2818,7 +2819,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 173,
+    "uniqueDownloads": 175,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
@@ -2938,7 +2939,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 11,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
     "shots": [
