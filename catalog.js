@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 355,
+    "downloads": 356,
     "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 451,
+    "githubDownloads": 452,
     "githubVersion": "1.9.2",
     "endorsements": 4,
     "reviewCompatibility": true,
@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3164,
+    "subs": 3165,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3747,
+    "subs": 3748,
     "endorsements": 24,
     "favorites": 130,
     "uniqueDownloads": 1432,
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed a bug where traders got new goods twice. After a new chapter began, the first time you loaded a save added that chapter's new goods to the traders' stock again. It happens in the unmodded game too. Mods that add goods to a trader in several chapters made it easier to notice. Goods that are already doubled in your save are not removed."
     ],
     "steamOK": true,
-    "subs": 1540,
+    "subs": 1541,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 936,
@@ -1330,7 +1330,7 @@ const catalog = [
     "subs": 12289,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 794,
+    "favorites": 795,
     "uniqueDownloads": 5800,
     "features": [
       "God mode",
@@ -1514,13 +1514,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.5.0",
-    "date": "2026-12-27",
+    "version": "2.6.0",
+    "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 11543,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1531,16 +1531,18 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T22:59:25Z",
+      "2026-12-28T23:22:55Z",
       11,
-      18,
+      19,
       0
     ],
     "changes": [
-      "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
+      "New: the Sort button on the Items tab can also sort by tier, highest first.",
+      "Fixed: when another mod adds item types (for example Musket, Pistol and Bullets), the last types in the list on the Items tab could not be selected.",
+      "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11179,
+    "subs": 11183,
     "endorsements": 99,
     "favorites": 642,
     "uniqueDownloads": 6053,
@@ -1562,7 +1564,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798448423,
+    "steamUpdated": 1798500190,
     "reviewCompatibility": true
   },
   {
@@ -1599,7 +1601,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3009,
+    "downloads": 3010,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1624,7 +1626,7 @@ const catalog = [
     "subs": 1043,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2526,
+    "uniqueDownloads": 2527,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1772,7 +1774,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 691,
+    "downloads": 692,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1792,7 +1794,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 607,
+    "uniqueDownloads": 608,
     "features": [
       "First person",
       "Jump height",
