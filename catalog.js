@@ -1431,15 +1431,15 @@ const catalog = [
     "category": "Gameplay",
     "art": "1771300",
     "shots": [
-      "gallery-31293131722632-25782",
-      "gallery-31293131722632-25783",
-      "gallery-31293131722632-25784"
+      "gallery-31293131722632-28260",
+      "gallery-31293131722632-28261",
+      "gallery-31293131722632-28262"
     ],
     "note": "Unzip into the game's Mods folder so you get Mods/third_person/mod.manifest. If Mods has a mod_order.txt, add the line third_person. Start the game with -devmode (Steam: Properties > General > Launch Options).",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-28T14:12:00Z",
-      19,
+      10,
       11,
       0
     ],
@@ -1457,7 +1457,7 @@ const catalog = [
       "- If the update causes problems, 1.3.5 stays under Old files."
     ],
     "steamOK": true,
-    "subs": 1461,
+    "subs": 1462,
     "endorsements": 13,
     "favorites": 179,
     "uniqueDownloads": 560,
@@ -1546,7 +1546,7 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11065,
+    "subs": 11067,
     "endorsements": 99,
     "favorites": 636,
     "uniqueDownloads": 6023,
@@ -1881,7 +1881,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2459,
+    "subs": 2460,
     "endorsements": 13,
     "favorites": 95,
     "uniqueDownloads": 2213,
@@ -2088,7 +2088,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3656,
+    "subs": 3657,
     "endorsements": 12,
     "favorites": 136,
     "uniqueDownloads": 630,
