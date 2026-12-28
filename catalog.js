@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 442,
+    "githubDownloads": 443,
     "githubVersion": "1.9.2",
     "endorsements": 3,
     "reviewCompatibility": true,
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2453,
+    "downloads": 2456,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 35,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1274,
+    "uniqueDownloads": 1275,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -1298,7 +1298,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9176,
+    "downloads": 9177,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1326,7 +1326,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 783,
-    "uniqueDownloads": 5694,
+    "uniqueDownloads": 5695,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1445,7 +1445,7 @@ const catalog = [
       "- In sword fights the mouse's up and down is not inverted in third person, because the game uses that movement to pick your stance."
     ],
     "steamOK": true,
-    "subs": 1436,
+    "subs": 1437,
     "endorsements": 13,
     "favorites": 177,
     "uniqueDownloads": 552,
@@ -1534,7 +1534,7 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 10953,
+    "subs": 10955,
     "endorsements": 96,
     "favorites": 630,
     "uniqueDownloads": 5988,
@@ -1694,7 +1694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 10683,
+    "downloads": 10692,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1717,7 +1717,7 @@ const catalog = [
     ],
     "endorsements": 151,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3890,
+    "uniqueDownloads": 3891,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2258,7 +2258,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1390,
+    "downloads": 1391,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2324,7 +2324,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2134,
+    "downloads": 2135,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2347,7 +2347,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1582,
+    "uniqueDownloads": 1583,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2551,7 +2551,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 316,
+    "downloads": 317,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2572,7 +2572,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 2,
-    "uniqueDownloads": 253,
+    "uniqueDownloads": 254,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2850,7 +2850,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 364,
+    "downloads": 369,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2861,7 +2861,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 295,
+    "uniqueDownloads": 299,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -2926,6 +2926,58 @@ const catalog = [
     ],
     "changes": [
       "First release."
+    ]
+  },
+  {
+    "key": "n2432-nx1641",
+    "game": "Dark Souls Remastered",
+    "title": "Dark Souls Remastered Cheat Menu",
+    "version": "1.0.0",
+    "date": "2026-12-28",
+    "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Cheat menus",
+    "art": "gallery-10445360465513-9929",
+    "shots": [
+      "gallery-10445360465513-9929",
+      "gallery-10445360465513-9930",
+      "gallery-10445360465513-9931"
+    ],
+    "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "God mode",
+      "Infinite stamina",
+      "Item browser",
+      "Equipment",
+      "Weapons",
+      "Armor",
+      "Level up",
+      "Attributes",
+      "Game speed",
+      "No fall damage",
+      "Free camera",
+      "Bosses",
+      "One hit kill",
+      "Durability",
+      "Stamina",
+      "Noclip",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-28T00:48:16Z",
+      12,
+      1,
+      0
+    ],
+    "changes": [
+      "Initial release."
     ]
   }
 ];
