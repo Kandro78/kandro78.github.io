@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3142,
+    "subs": 3143,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -1322,7 +1322,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 12090,
+    "subs": 12092,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 787,
@@ -1954,7 +1954,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thesettlers4/mods/6",
     "steam": "",
     "repo": "",
-    "downloads": 53,
+    "downloads": 54,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "15436112461830-0",
@@ -2694,7 +2694,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 20,
+    "downloads": 21,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2722,7 +2722,7 @@ const catalog = [
       "Revive",
       "Translations"
     ],
-    "uniqueDownloads": 17,
+    "uniqueDownloads": 18,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2807,7 +2807,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 207,
+    "downloads": 208,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2818,7 +2818,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 166,
+    "uniqueDownloads": 167,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
