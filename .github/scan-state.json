@@ -21,7 +21,7 @@
       "retry": 1798492645
     },
     "3829622912": {
-      "content": "8515481184527613618",
+      "content": "213374794056256804",
       "verified": true
     },
     "3830007933": {
@@ -143,6 +143,7 @@
     "n:g1r-achievementswithmods:31658203942281:1.0.3",
     "n:g1r-achievementswithmods:31658203942283:2.0.0",
     "n:g1r-cheatmenu:31658203942268:3.0.2",
+    "n:g1r-cheatmenu:31658203942308:3.1.0",
     "n:g1r-difficultymenu:31658203942223:1.0.1",
     "n:g1r-firstperson:31658203942236:1.0.1",
     "n:g1r-unofficialpatch-tweaks:31658203942248:1.0.11",
@@ -225,6 +226,7 @@
     "n:vampiresurvivors-cheatmenu:18893561135719:1.11.0",
     "n:witcher3-15815:4088808957346:2.1.0",
     "w:brotato-cheatmenu:665834981168309339:1.2.0",
+    "w:g1r-cheatmenu:213374794056256804:Workshop 1798481456",
     "w:g1r-cheatmenu:8515481184527613618:3.0.2",
     "w:g1r-difficultymenu:6847954609163628842:1.0.1",
     "w:g1r-firstperson:4704052733308709904:1.0.1",
