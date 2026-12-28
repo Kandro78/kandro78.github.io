@@ -1326,7 +1326,7 @@ const catalog = [
       "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
     ],
     "steamOK": true,
-    "subs": 12240,
+    "subs": 12241,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 793,
@@ -1882,7 +1882,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2463,
+    "subs": 2461,
     "endorsements": 13,
     "favorites": 95,
     "uniqueDownloads": 2218,
