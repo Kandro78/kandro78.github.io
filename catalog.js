@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3525,
+    "downloads": 3527,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 29,
-    "uniqueDownloads": 2507,
+    "uniqueDownloads": 2509,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2524,
+    "downloads": 2526,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 36,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1299,
+    "uniqueDownloads": 1300,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -402,7 +402,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1657,
+    "downloads": 1658,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -422,7 +422,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1399,
+    "uniqueDownloads": 1400,
     "features": [
       "First person",
       "Third person",
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1946,
+    "subs": 1948,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1546,
@@ -1235,7 +1235,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 444,
+    "downloads": 445,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -1252,7 +1252,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 13,
-    "uniqueDownloads": 404,
+    "uniqueDownloads": 405,
     "features": []
   },
   {
@@ -1264,7 +1264,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 591,
+    "downloads": 592,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1285,7 +1285,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 16,
-    "uniqueDownloads": 482,
+    "uniqueDownloads": 483,
     "features": [
       "Inventory",
       "First person",
@@ -1297,7 +1297,7 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.7.2",
+    "version": "3.7.3",
     "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
@@ -1314,17 +1314,13 @@ const catalog = [
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T22:17:17Z",
+      "2026-12-28T23:27:22Z",
       18,
-      26,
+      27,
       0
     ],
     "changes": [
-      "You can now wash your clothes with Knight's soap too. The game's washing spots only took plain Soap.",
-      "Settings > Key Binding saves again when you already use F8, F6, F9 or H for something else. Before, the game answered every key change with \"There is a conflict between controls!\".",
-      "If you share one of these keys, one press does both things. You can still change the mod's keys on the same page.",
-      "Holding F9 for the Third Person 2.0.0 settings panel now also works when the Cheat Menu loads after Third Person.",
-      "If you also use my Third Person mod, update it to 2.0.1."
+      "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
     "subs": 12289,
@@ -1358,7 +1354,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798496251
+    "steamUpdated": 1798500450
   },
   {
     "key": "kcd2-skiplogos",
@@ -2084,7 +2080,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3700,
+    "subs": 3702,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 638,
@@ -2913,7 +2909,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
     "steam": "",
     "repo": "",
-    "downloads": 22,
+    "downloads": 23,
     "scan": "unverified",
     "category": "Gameplay",
     "art": "1238040",
