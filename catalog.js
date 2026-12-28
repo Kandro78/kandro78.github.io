@@ -1540,7 +1540,7 @@ const catalog = [
       "- New: Sandbox Achievements (Settings tab, off by default). Counts achievements in Sandbox campaigns, which the game itself never does. It needs Allow Achievements, and Include Other Mods if you use other mods. Load or start a campaign after switching it on."
     ],
     "steamOK": true,
-    "subs": 11167,
+    "subs": 11166,
     "endorsements": 99,
     "favorites": 642,
     "uniqueDownloads": 6053,
@@ -1599,7 +1599,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 2999,
+    "downloads": 3008,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -2947,7 +2947,7 @@ const catalog = [
     "key": "n2432-nx1641",
     "game": "Dark Souls Remastered",
     "title": "Dark Souls Remastered Cheat Menu",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
@@ -2986,15 +2986,17 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-28T10:59:43Z",
+      "2026-12-28T22:23:21Z",
       12,
-      2,
+      3,
       0
     ],
     "changes": [
-      "Damage Dealt has three more steps: 1.1x, 1.2x and 1.3x.",
-      "Fixed: Undo Attribute Changes, or lowering Vitality, could take away all your health and kill the character.",
-      "Simplified Chinese: bonfires are named with the game's own word."
+      "With Age of Sunlight installed, its five new bonfires are in the warp list.",
+      "Kindle All Bonfires also reaches areas your character has never entered.",
+      "Attune Magic no longer says \"No magic to attune\" when you have spells.",
+      "Attune Magic also lists the spells that Age of Sunlight adds.",
+      "Upgrading the Pyromancy Flame stops at the last level the running game has, which matters with overhaul mods."
     ]
   }
 ];
