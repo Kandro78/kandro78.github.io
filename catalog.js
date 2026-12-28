@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3162,
+    "subs": 3163,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -1297,13 +1297,13 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.7.0",
-    "date": "2026-12-25",
+    "version": "3.7.2",
+    "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9315,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1314,19 +1314,20 @@ const catalog = [
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-25T04:55:17Z",
+      "2026-12-28T22:17:17Z",
       18,
-      25,
+      26,
       0
     ],
     "changes": [
-      "NPCs > Custom Fighter: choose each armour piece, the weapon and the shield for your own fighters. All 16 slots can also be set to Random or None.",
-      "Start from a Bandit, Cuman, elite or lord's soldier, or press Randomize. Set enemy or ally, Elite, damage taken, damage dealt and the face, then spawn 1, 3, 5 or 10.",
-      "Three save slots keep your fighters between sessions.",
-      "Elite Bandits no longer wear the Kuttenberg bascinet. One of their outfits is new, with the Noble's bascinet and gold-trimmed plate."
+      "You can now wash your clothes with Knight's soap too. The game's washing spots only took plain Soap.",
+      "Settings > Key Binding saves again when you already use F8, F6, F9 or H for something else. Before, the game answered every key change with \"There is a conflict between controls!\".",
+      "If you share one of these keys, one press does both things. You can still change the mod's keys on the same page.",
+      "Holding F9 for the Third Person 2.0.0 settings panel now also works when the Cheat Menu loads after Third Person.",
+      "If you also use my Third Person mod, update it to 2.0.1."
     ],
     "steamOK": true,
-    "subs": 12283,
+    "subs": 12282,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 794,
@@ -1357,7 +1358,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798174533
+    "steamUpdated": 1798496251
   },
   {
     "key": "kcd2-skiplogos",
@@ -1422,7 +1423,7 @@ const catalog = [
     "key": "kcd2-thirdperson",
     "game": "Kingdom Come: Deliverance II",
     "title": "Third Person",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "date": "2026-12-28",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
@@ -1439,23 +1440,15 @@ const catalog = [
     "note": "Unzip into the game's Mods folder so you get Mods/third_person/mod.manifest. If Mods has a mod_order.txt, add the line third_person. Start the game with -devmode (Steam: Properties > General > Launch Options).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T14:12:00Z",
+      "2026-12-28T22:17:23Z",
       10,
-      11,
+      12,
       0
     ],
     "changes": [
-      "- New settings panel in the game: hold F9, or keep RT held after LT + RT. The game keeps running, so every change shows at once.",
-      "- Set the camera's distance, height, shoulder side and field of view. The shoulder side is now remembered after a restart.",
-      "- Choose first or third person on foot, on horseback and in fights.",
-      "- Own distance and height for riding and for fights.",
-      "- Options to start in third person, show a dot in the middle, change the stick speed, switch off looking around with LT, and let Henry turn to where you looked after looking around.",
-      "- The \"DbgCam:ORBIT ENTITY\" text in the corner is gone.",
-      "- On horseback the camera turns with the horse. It used to stay where it was while the horse turned under it.",
-      "- The camera comes back when you ride off after closing a menu.",
-      "- When another mod replaces the key files, the camera now comes back as soon as you close the inventory or map with Esc. Before, Henry had to take a step first.",
-      "- Apart from the fixes above, nothing changes until you change it in the panel.",
-      "- If the update causes problems, 1.3.5 stays under Old files."
+      "Settings > Key Binding saves again when you already use H, F9, F8 or F6 for something else. Before, the game answered every key change with \"There is a conflict between controls!\".",
+      "If you share one of these keys, one press does both things. You can still change the mod's keys on the same page.",
+      "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
     "subs": 1474,
@@ -1469,7 +1462,7 @@ const catalog = [
       "Third person",
       "Translations"
     ],
-    "steamUpdated": 1798467129,
+    "steamUpdated": 1798496258,
     "reviewCompatibility": true
   },
   {
