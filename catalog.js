@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3190,
+    "subs": 3191,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1573,
+    "subs": 1574,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 950,
@@ -1150,7 +1150,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1988,
+    "subs": 1986,
     "endorsements": 27,
     "favorites": 142,
     "uniqueDownloads": 1566,
@@ -1303,7 +1303,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9488,
+    "downloads": 9491,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1329,7 +1329,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 810,
-    "uniqueDownloads": 5876,
+    "uniqueDownloads": 5878,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1517,7 +1517,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11805,
+    "downloads": 11811,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1539,10 +1539,10 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11387,
-    "endorsements": 100,
+    "subs": 11388,
+    "endorsements": 101,
     "favorites": 652,
-    "uniqueDownloads": 6136,
+    "uniqueDownloads": 6138,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1700,7 +1700,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11201,
+    "downloads": 11202,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1875,7 +1875,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2492,
+    "subs": 2493,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2233,
@@ -2085,9 +2085,9 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3797,
+    "subs": 3799,
     "endorsements": 12,
-    "favorites": 142,
+    "favorites": 143,
     "uniqueDownloads": 647,
     "features": [
       "God mode",
@@ -2268,7 +2268,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1549,
+    "downloads": 1551,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2293,7 +2293,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 897,
+    "uniqueDownloads": 899,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2334,7 +2334,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2305,
+    "downloads": 2308,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2357,7 +2357,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 21,
-    "uniqueDownloads": 1697,
+    "uniqueDownloads": 1699,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2642,13 +2642,13 @@ const catalog = [
     "key": "dao-nx7165",
     "game": "Dragon Age: Origins",
     "title": "Awakening Community Patch",
-    "version": "1.0.0",
-    "date": "2026-12-25",
+    "version": "1.0.1",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 253,
-    "scan": "cleared",
+    "downloads": 254,
+    "scan": "unverified",
     "category": "Patches",
     "art": "47810",
     "shots": [
@@ -2656,9 +2656,9 @@ const catalog = [
       "gallery-601295428605-91719",
       "gallery-601295428605-91720"
     ],
-    "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
+    "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To update, extract over the old version. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 192,
+    "uniqueDownloads": 193,
     "endorsements": 7,
     "nexusStatus": "published",
     "features": [
@@ -2688,13 +2688,19 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-25T13:03:51Z",
-      4,
-      2,
+      "2026-12-29T20:22:24Z",
+      5,
+      3,
       0
     ],
     "changes": [
-      "First release: 445 bug fixes, listed on the mod page."
+      "Talks wait for your answer again. In 1.0.0 the texts of 61 talks were missing: the game skipped the lines and picked the first answer by itself.",
+      "Ten quests show up in the journal again, for example Trading Troubles. 1.0.0 left them out. In a save from 1.0.0 each one comes back with its next step.",
+      "Massacre: the warrior now spins around, as the description says. Before, the talent used War Cry's gesture.",
+      "Massacre kills weaker enemies at once, as the description says. Elites still take a critical hit and bosses normal damage.",
+      "Masterpiece and Paragon Dweomer and Hale Runes fit into weapons, like the lower grades.",
+      "Golems of Amgarrak and Witch Hunt: imported heroes now take full damage there too. 1.0.0 listed this fix, but it only worked in Awakening.",
+      "The base game part has not changed, 1.0.0 is still the current version."
     ]
   },
   {
