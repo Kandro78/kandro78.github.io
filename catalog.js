@@ -1050,7 +1050,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1471,
+    "downloads": 1472,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1072,7 +1072,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1266,
+    "uniqueDownloads": 1267,
     "features": [
       "Weapons",
       "Gold",
@@ -1539,7 +1539,7 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11383,
+    "subs": 11386,
     "endorsements": 100,
     "favorites": 652,
     "uniqueDownloads": 6136,
@@ -2085,7 +2085,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3796,
+    "subs": 3797,
     "endorsements": 12,
     "favorites": 142,
     "uniqueDownloads": 647,
@@ -2817,7 +2817,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 367,
+    "downloads": 372,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2828,7 +2828,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 308,
+    "uniqueDownloads": 313,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -2947,7 +2947,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 181,
+    "downloads": 183,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2958,7 +2958,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 153,
+    "uniqueDownloads": 155,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
