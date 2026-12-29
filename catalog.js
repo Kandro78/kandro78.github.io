@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3180,
+    "subs": 3181,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -481,7 +481,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 248,
+    "downloads": 249,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -503,7 +503,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 216,
+    "uniqueDownloads": 217,
     "features": [
       "Achievements"
     ]
@@ -624,7 +624,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3666,
+    "downloads": 3667,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -645,7 +645,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 1986,
+    "uniqueDownloads": 1987,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2440,
+    "downloads": 2441,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -779,7 +779,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2133,
+    "downloads": 2134,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3770,
+    "subs": 3769,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1442,
@@ -884,7 +884,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1969,
+    "downloads": 1970,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -957,7 +957,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1492,
+    "downloads": 1493,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -1302,7 +1302,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9419,
+    "downloads": 9420,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1323,11 +1323,11 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12463,
+    "subs": 12464,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 808,
-    "uniqueDownloads": 5846,
+    "uniqueDownloads": 5847,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1372,7 +1372,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 240,
+    "subs": 239,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1424,7 +1424,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 843,
+    "downloads": 844,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1450,7 +1450,7 @@ const catalog = [
     "subs": 1505,
     "endorsements": 14,
     "favorites": 185,
-    "uniqueDownloads": 573,
+    "uniqueDownloads": 574,
     "features": [
       "Inventory",
       "Crafting",
@@ -1510,13 +1510,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.7.0",
+    "version": "2.7.1",
     "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
     "downloads": 11698,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1527,18 +1527,17 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T13:34:33Z",
+      "2026-12-29T14:49:16Z",
       11,
-      20,
+      21,
       0
     ],
     "changes": [
-      "New: Worn Gear on the Character and Clan tabs. Upgrade Gear gives the battle and civilian gear of your hero or a clan member its best quality. Equip Best swaps each piece for the best one of its kind in your inventory.",
-      "New: Smithing Quality on the Character tab. Choose Fine, Masterwork or Legendary for every weapon your clan smiths.",
-      "Changed: a gear loadout can't be equipped while the inventory is open."
+      "Fixed: No Horses Needed had no effect on the party screen.",
+      "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11316,
+    "subs": 11321,
     "endorsements": 100,
     "favorites": 645,
     "uniqueDownloads": 6106,
@@ -1561,7 +1560,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798551289,
+    "steamUpdated": 1798555787,
     "reviewCompatibility": true
   },
   {
@@ -1598,7 +1597,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3028,
+    "downloads": 3029,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1620,10 +1619,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1049,
+    "subs": 1051,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2543,
+    "uniqueDownloads": 2544,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1699,7 +1698,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11167,
+    "downloads": 11172,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1722,7 +1721,7 @@ const catalog = [
     ],
     "endorsements": 157,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4034,
+    "uniqueDownloads": 4037,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1999,7 +1998,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3160,
+    "downloads": 3162,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2020,10 +2019,10 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 2016,
+    "subs": 2017,
     "endorsements": 23,
     "favorites": 147,
-    "uniqueDownloads": 2074,
+    "uniqueDownloads": 2075,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2267,7 +2266,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1529,
+    "downloads": 1530,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2292,7 +2291,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 880,
+    "uniqueDownloads": 881,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2333,7 +2332,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2289,
+    "downloads": 2290,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2356,7 +2355,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 21,
-    "uniqueDownloads": 1684,
+    "uniqueDownloads": 1685,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2818,7 +2817,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 343,
+    "downloads": 344,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2947,7 +2946,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 147,
+    "downloads": 148,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2958,7 +2957,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 127,
+    "uniqueDownloads": 128,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [

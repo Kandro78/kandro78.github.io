@@ -185,6 +185,7 @@
     "n:lotf2023-cheatmenu:24923695219161:0.2.1",
     "n:lotf2023-cheatmenu:24923695219162:0.3.0",
     "n:lotf2023-cheatmenu:24923695219163:0.3.1",
+    "n:lotf2023-cheatmenu:24923695219164:0.3.2",
     "n:magicraft-cheatmenu:42606075576351:1.2.1",
     "n:magicraft-cheatmenu:42606075576352:1.2.1",
     "n:magicraft-cheatmenu:42606075576356:1.2.2",
@@ -265,7 +266,7 @@
     "w:tww3-cheatmenu:1856819211303171232:2.0.4"
   ],
   "retry": [
-    "lotf2023-cheatmenu",
+    "bannerlord-cheatmenu",
     "n2432-nx1641",
     "n2763-nx3080",
     "n4333-nx12095"
