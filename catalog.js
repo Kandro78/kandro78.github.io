@@ -1326,7 +1326,7 @@ const catalog = [
     "subs": 12444,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 808,
+    "favorites": 807,
     "uniqueDownloads": 5844,
     "features": [
       "God mode",
@@ -1447,9 +1447,9 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1507,
+    "subs": 1506,
     "endorsements": 14,
-    "favorites": 186,
+    "favorites": 185,
     "uniqueDownloads": 571,
     "features": [
       "Inventory",
@@ -1510,8 +1510,8 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.6.0",
-    "date": "2026-12-28",
+    "version": "2.7.0",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
@@ -1521,24 +1521,24 @@ const catalog = [
     "art": "261550",
     "shots": [
       "gallery-13632226211689-113270",
-      "gallery-13632226211689-113271",
-      "gallery-13632226211689-115729"
+      "gallery-13632226211689-115729",
+      "gallery-13632226211689-113273"
     ],
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T23:22:55Z",
-      11,
-      19,
+      "2026-12-29T13:34:33Z",
+      12,
+      20,
       0
     ],
     "changes": [
-      "New: the Sort button on the Items tab can also sort by tier, highest first.",
-      "Fixed: when another mod adds item types (for example Musket, Pistol and Bullets), the last types in the list on the Items tab could not be selected.",
-      "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
+      "New: Worn Gear on the Character and Clan tabs. Upgrade Gear gives the battle and civilian gear of your hero or a clan member its best quality. Equip Best swaps each piece for the best one of its kind in your inventory.",
+      "New: Smithing Quality on the Character tab. Choose Fine, Masterwork or Legendary for every weapon your clan smiths.",
+      "Changed: a gear loadout can't be equipped while the inventory is open."
     ],
     "steamOK": true,
-    "subs": 11299,
+    "subs": 11300,
     "endorsements": 100,
     "favorites": 645,
     "uniqueDownloads": 6105,
@@ -1546,6 +1546,7 @@ const catalog = [
       "God mode",
       "Infinite ammo",
       "Teleport",
+      "Inventory",
       "Carry weight",
       "Armor",
       "Gold",
@@ -1560,7 +1561,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798535731,
+    "steamUpdated": 1798551289,
     "reviewCompatibility": true
   },
   {
