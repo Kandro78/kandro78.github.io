@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3191,
+    "subs": 3190,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3581,
+    "downloads": 3582,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -402,7 +402,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1673,
+    "downloads": 1674,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -422,7 +422,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1413,
+    "uniqueDownloads": 1414,
     "features": [
       "First person",
       "Third person",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2455,
+    "downloads": 2456,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1975,
+    "uniqueDownloads": 1976,
     "features": [
       "Weapons",
       "Quests",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3784,
+    "subs": 3787,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1446,
@@ -884,7 +884,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1985,
+    "downloads": 1986,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -906,7 +906,7 @@ const catalog = [
     "subs": 1571,
     "endorsements": 42,
     "favorites": 69,
-    "uniqueDownloads": 949,
+    "uniqueDownloads": 950,
     "features": [
       "Reputation",
       "Followers",
@@ -1128,7 +1128,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2187,
+    "downloads": 2188,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1152,7 +1152,7 @@ const catalog = [
     "subs": 1986,
     "endorsements": 27,
     "favorites": 142,
-    "uniqueDownloads": 1565,
+    "uniqueDownloads": 1566,
     "features": [
       "God mode",
       "Teleport",
@@ -1324,7 +1324,7 @@ const catalog = [
       "If a mod's item has the same name as another item, its internal name is shown below, so you can tell them apart."
     ],
     "steamOK": true,
-    "subs": 12526,
+    "subs": 12527,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 810,
@@ -1448,7 +1448,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1514,
+    "subs": 1515,
     "endorsements": 13,
     "favorites": 185,
     "uniqueDownloads": 575,
@@ -1538,7 +1538,7 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11375,
+    "subs": 11378,
     "endorsements": 100,
     "favorites": 651,
     "uniqueDownloads": 6136,
@@ -2020,7 +2020,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 2023,
+    "subs": 2024,
     "endorsements": 23,
     "favorites": 149,
     "uniqueDownloads": 2086,
@@ -2084,7 +2084,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3796,
+    "subs": 3797,
     "endorsements": 12,
     "favorites": 142,
     "uniqueDownloads": 647,
@@ -2542,7 +2542,7 @@ const catalog = [
       "- The hero's shadow has its head again."
     ],
     "steamOK": true,
-    "subs": 164,
+    "subs": 165,
     "endorsements": 2,
     "favorites": 16,
     "uniqueDownloads": 39,
@@ -2562,7 +2562,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 369,
+    "downloads": 370,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2718,7 +2718,7 @@ const catalog = [
     "reviewCompatibility": true,
     "steamApp": "1297900",
     "steamOK": true,
-    "subs": 18,
+    "subs": 19,
     "favorites": 3,
     "steamUpdated": 1798401541,
     "features": [
@@ -2768,7 +2768,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 310,
+    "downloads": 313,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2779,7 +2779,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 200,
+    "uniqueDownloads": 203,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2816,7 +2816,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 366,
+    "downloads": 367,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2827,8 +2827,8 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 307,
-    "endorsements": 4,
+    "uniqueDownloads": 308,
+    "endorsements": 5,
     "nexusStatus": "published",
     "features": [
       "Skill points",
@@ -2941,12 +2941,12 @@ const catalog = [
     "key": "n2432-nx1641",
     "game": "Dark Souls Remastered",
     "title": "Dark Souls Remastered Cheat Menu",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 176,
+    "downloads": 181,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2957,7 +2957,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 151,
+    "uniqueDownloads": 153,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2980,13 +2980,15 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-29T00:03:56Z",
+      "2026-12-29T19:47:34Z",
       12,
-      4,
+      5,
       0
     ],
     "changes": [
-      "The menu also starts when another program on the PC takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
+      "Free Camera: mouse clicks and mouse movement no longer reach your character while you fly. Until now a click made it attack.",
+      "Free Camera: Start on a controller no longer opens the game's own menu while you fly.",
+      "Free Camera with Noclip: Page Up and Page Down only move the camera."
     ]
   }
 ];
