@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3191,
+    "subs": 3192,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3582,
+    "downloads": 3583,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 31,
-    "uniqueDownloads": 2540,
+    "uniqueDownloads": 2541,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2559,
+    "downloads": 2560,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 37,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1316,
+    "uniqueDownloads": 1317,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -329,7 +329,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1137",
     "steam": "",
     "repo": "",
-    "downloads": 303,
+    "downloads": 304,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -346,7 +346,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 9,
-    "uniqueDownloads": 263,
+    "uniqueDownloads": 264,
     "features": [
       "Perks",
       "Sprint",
@@ -481,7 +481,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 251,
+    "downloads": 252,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -503,7 +503,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 218,
+    "uniqueDownloads": 219,
     "features": [
       "Achievements"
     ]
@@ -779,7 +779,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2141,
+    "downloads": 2142,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -803,7 +803,7 @@ const catalog = [
     "subs": 3788,
     "endorsements": 24,
     "favorites": 132,
-    "uniqueDownloads": 1448,
+    "uniqueDownloads": 1449,
     "features": [
       "God mode",
       "Infinite mana",
@@ -884,7 +884,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1986,
+    "downloads": 1987,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1574,
+    "subs": 1575,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 950,
@@ -1050,7 +1050,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1472,
+    "downloads": 1473,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1072,7 +1072,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1267,
+    "uniqueDownloads": 1268,
     "features": [
       "Weapons",
       "Gold",
@@ -1150,9 +1150,9 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1986,
+    "subs": 1985,
     "endorsements": 27,
-    "favorites": 142,
+    "favorites": 143,
     "uniqueDownloads": 1566,
     "features": [
       "God mode",
@@ -1185,7 +1185,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6864,
+    "downloads": 6866,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1207,7 +1207,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 82,
-    "uniqueDownloads": 4587,
+    "uniqueDownloads": 4589,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1303,7 +1303,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9491,
+    "downloads": 9493,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1328,7 +1328,7 @@ const catalog = [
     "subs": 12532,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 810,
+    "favorites": 811,
     "uniqueDownloads": 5878,
     "features": [
       "God mode",
@@ -1374,7 +1374,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 239,
+    "subs": 238,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1449,7 +1449,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1515,
+    "subs": 1514,
     "endorsements": 13,
     "favorites": 185,
     "uniqueDownloads": 575,
@@ -1472,7 +1472,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/magicraft/mods/3",
     "steam": "",
     "repo": "",
-    "downloads": 615,
+    "downloads": 616,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2103140",
@@ -1493,7 +1493,7 @@ const catalog = [
       "Fixed for game version 1.2.76: adding and removing wand slots works again."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 453,
+    "uniqueDownloads": 454,
     "features": [
       "Infinite health",
       "Coins",
@@ -1517,7 +1517,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11811,
+    "downloads": 11813,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1539,10 +1539,10 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11388,
+    "subs": 11387,
     "endorsements": 101,
     "favorites": 652,
-    "uniqueDownloads": 6138,
+    "uniqueDownloads": 6139,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1621,7 +1621,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1052,
+    "subs": 1051,
     "endorsements": 20,
     "favorites": 39,
     "uniqueDownloads": 2550,
@@ -1700,7 +1700,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11202,
+    "downloads": 11203,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1723,7 +1723,7 @@ const catalog = [
     ],
     "endorsements": 158,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4056,
+    "uniqueDownloads": 4057,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1854,7 +1854,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2565,
+    "downloads": 2566,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1875,10 +1875,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2493,
+    "subs": 2495,
     "endorsements": 13,
     "favorites": 97,
-    "uniqueDownloads": 2233,
+    "uniqueDownloads": 2234,
     "features": [
       "God mode",
       "Teleport",
@@ -2085,7 +2085,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3799,
+    "subs": 3801,
     "endorsements": 12,
     "favorites": 143,
     "uniqueDownloads": 647,
@@ -2221,7 +2221,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2099,
+    "downloads": 2100,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2382,7 +2382,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 839,
+    "downloads": 840,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2403,7 +2403,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 693,
+    "uniqueDownloads": 694,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2563,7 +2563,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 370,
+    "downloads": 371,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2584,7 +2584,7 @@ const catalog = [
       "Game Speed on the World tab changes in steps of 0.1, from x0.1 to x3."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 291,
+    "uniqueDownloads": 292,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2648,7 +2648,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 254,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "47810",
     "shots": [
@@ -2689,7 +2689,7 @@ const catalog = [
     ],
     "stamp": [
       "2026-12-29T20:22:24Z",
-      5,
+      4,
       3,
       0
     ],
@@ -2823,7 +2823,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 372,
+    "downloads": 374,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2834,7 +2834,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 313,
+    "uniqueDownloads": 315,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -2953,7 +2953,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 183,
+    "downloads": 184,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
