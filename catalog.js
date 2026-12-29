@@ -1010,7 +1010,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2047,
+    "downloads": 2048,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1031,7 +1031,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1735,
+    "uniqueDownloads": 1736,
     "features": [
       "Weapons",
       "Resources",
@@ -1323,7 +1323,7 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12443,
+    "subs": 12444,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 808,
