@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 470,
+    "githubDownloads": 474,
     "githubVersion": "1.9.2",
     "endorsements": 4,
     "reviewCompatibility": true,
@@ -978,7 +978,7 @@ const catalog = [
       "Items tab: new switch next to the amount, Inventory or On the ground (G key, LT on a controller). On the ground, everything you spawn lands at your feet, logs included. Small items stay there until you walk away and come back. The menu remembers the setting. In all 11 languages (AI translation)."
     ],
     "steamOK": true,
-    "subs": 781,
+    "subs": 782,
     "endorsements": 18,
     "favorites": 41,
     "uniqueDownloads": 1117,
@@ -1297,13 +1297,13 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.7.3",
-    "date": "2026-12-28",
+    "version": "3.8.1",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9428,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1314,19 +1314,20 @@ const catalog = [
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T23:27:22Z",
+      "2026-12-29T15:17:28Z",
       18,
-      27,
+      28,
       0
     ],
     "changes": [
-      "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
+      "The Item Browser now has a Mods tab with the items other mods add, with icon, stats, sorting and search. It only shows up when such a mod is installed.",
+      "If a mod's item has the same name as another item, its internal name is shown below, so you can tell them apart."
     ],
     "steamOK": true,
-    "subs": 12477,
+    "subs": 12474,
     "reviewCompatibility": true,
     "endorsements": 78,
-    "favorites": 808,
+    "favorites": 809,
     "uniqueDownloads": 5850,
     "features": [
       "God mode",
@@ -1354,7 +1355,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798500450
+    "steamUpdated": 1798557456
   },
   {
     "key": "kcd2-skiplogos",
@@ -1537,7 +1538,7 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11327,
+    "subs": 11328,
     "endorsements": 100,
     "favorites": 645,
     "uniqueDownloads": 6110,
