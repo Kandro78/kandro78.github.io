@@ -64,7 +64,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3164,
+    "subs": 3163,
     "favorites": 142,
     "steamUpdated": 1797166004,
     "features": [
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed a bug where traders got new goods twice. After a new chapter began, the first time you loaded a save added that chapter's new goods to the traders' stock again. It happens in the unmodded game too. Mods that add goods to a trader in several chapters made it easier to notice. Goods that are already doubled in your save are not removed."
     ],
     "steamOK": true,
-    "subs": 1542,
+    "subs": 1543,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 936,
@@ -1010,7 +1010,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2026,
+    "downloads": 2027,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1031,7 +1031,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 9,
-    "uniqueDownloads": 1717,
+    "uniqueDownloads": 1718,
     "features": [
       "Weapons",
       "Resources",
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1949,
+    "subs": 1948,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1547,
@@ -1184,7 +1184,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6805,
+    "downloads": 6808,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1206,7 +1206,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 81,
-    "uniqueDownloads": 4551,
+    "uniqueDownloads": 4554,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1323,7 +1323,7 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12295,
+    "subs": 12294,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 795,
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11550,
+    "downloads": 11559,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,10 +1538,10 @@ const catalog = [
       "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11193,
+    "subs": 11195,
     "endorsements": 99,
     "favorites": 642,
-    "uniqueDownloads": 6055,
+    "uniqueDownloads": 6058,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1698,7 +1698,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11012,
+    "downloads": 11014,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1721,7 +1721,7 @@ const catalog = [
     ],
     "endorsements": 157,
     "reviewCompatibility": true,
-    "uniqueDownloads": 3985,
+    "uniqueDownloads": 3986,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2080,7 +2080,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3708,
+    "subs": 3709,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 638,
@@ -2328,7 +2328,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2232,
+    "downloads": 2234,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2351,7 +2351,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1646,
+    "uniqueDownloads": 1647,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2376,7 +2376,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 786,
+    "downloads": 787,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
