@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2562,
+    "downloads": 2563,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -884,7 +884,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1997,
+    "downloads": 1998,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1585,
+    "subs": 1586,
     "endorsements": 42,
     "favorites": 70,
     "uniqueDownloads": 953,
@@ -1129,7 +1129,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2190,
+    "downloads": 2191,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1153,7 +1153,7 @@ const catalog = [
     "subs": 1991,
     "endorsements": 27,
     "favorites": 143,
-    "uniqueDownloads": 1567,
+    "uniqueDownloads": 1568,
     "features": [
       "God mode",
       "Teleport",
@@ -1512,7 +1512,7 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.7.1",
+    "version": "2.8.0",
     "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
@@ -1523,25 +1523,25 @@ const catalog = [
     "art": "261550",
     "shots": [
       "gallery-13632226211689-113270",
-      "gallery-13632226211689-117641",
-      "gallery-13632226211689-115729"
+      "gallery-13632226211689-115729",
+      "gallery-13632226211689-113273"
     ],
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T14:49:16Z",
-      11,
-      21,
+      "2026-12-29T22:46:47Z",
+      12,
+      22,
       0
     ],
     "changes": [
-      "Fixed: No Horses Needed had no effect on the party screen.",
-      "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
+      "New: Any Troop on the Party tab. Search every troop in the game by name or culture, including the ones other mods add, and add it to your party.",
+      "New: Trader Money on the Clan tab. The traders of the town or village you are in always have at least the amount you set, up to 500,000 denars, so you can sell all your loot in one place."
     ],
     "steamOK": true,
     "subs": 11398,
     "endorsements": 101,
-    "favorites": 652,
+    "favorites": 653,
     "uniqueDownloads": 6144,
     "features": [
       "God mode",
@@ -1551,6 +1551,7 @@ const catalog = [
       "Carry weight",
       "Armor",
       "Gold",
+      "Money",
       "Skills",
       "Perks",
       "Companions",
@@ -1562,7 +1563,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798555787,
+    "steamUpdated": 1798584419,
     "reviewCompatibility": true
   },
   {
@@ -2088,7 +2089,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3812,
+    "subs": 3814,
     "endorsements": 12,
     "favorites": 143,
     "uniqueDownloads": 648,
@@ -2436,7 +2437,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 643,
+    "downloads": 644,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2456,7 +2457,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 432,
+    "uniqueDownloads": 433,
     "features": [
       "Inventory",
       "Armor",
@@ -2579,7 +2580,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 375,
+    "downloads": 376,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2632,7 +2633,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 178,
+    "downloads": 179,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2652,7 +2653,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 163,
+    "uniqueDownloads": 164,
     "features": [
       "Companions",
       "Restored content"
