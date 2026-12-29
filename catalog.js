@@ -28,7 +28,7 @@ const catalog = [
       "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
     ],
     "githubOK": true,
-    "githubDownloads": 469,
+    "githubDownloads": 470,
     "githubVersion": "1.9.2",
     "endorsements": 4,
     "reviewCompatibility": true,
@@ -481,7 +481,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 249,
+    "downloads": 250,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -503,7 +503,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 217,
+    "uniqueDownloads": 218,
     "features": [
       "Achievements"
     ]
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3771,
+    "subs": 3773,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1442,
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed Stone's escape from the Old Camp being blocked. In some saves the secret door in the tower cellar was shut and nothing opened it, so you couldn't take him out through the tunnel. The door now opens by itself when you come near it while he follows you."
     ],
     "steamOK": true,
-    "subs": 1556,
+    "subs": 1558,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 944,
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1980,
+    "subs": 1981,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1559,
@@ -1184,7 +1184,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6848,
+    "downloads": 6849,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1206,7 +1206,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 82,
-    "uniqueDownloads": 4576,
+    "uniqueDownloads": 4577,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1302,7 +1302,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9420,
+    "downloads": 9428,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1323,11 +1323,11 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12473,
+    "subs": 12477,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 808,
-    "uniqueDownloads": 5847,
+    "uniqueDownloads": 5850,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11703,
+    "downloads": 11708,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1537,10 +1537,10 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11325,
+    "subs": 11327,
     "endorsements": 100,
     "favorites": 645,
-    "uniqueDownloads": 6108,
+    "uniqueDownloads": 6110,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1698,7 +1698,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11172,
+    "downloads": 11173,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1721,7 +1721,7 @@ const catalog = [
     ],
     "endorsements": 157,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4037,
+    "uniqueDownloads": 4038,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1852,7 +1852,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2561,
+    "downloads": 2562,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1876,7 +1876,7 @@ const catalog = [
     "subs": 2490,
     "endorsements": 13,
     "favorites": 97,
-    "uniqueDownloads": 2229,
+    "uniqueDownloads": 2230,
     "features": [
       "God mode",
       "Teleport",
@@ -1998,7 +1998,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3162,
+    "downloads": 3163,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2083,7 +2083,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3762,
+    "subs": 3764,
     "endorsements": 12,
     "favorites": 139,
     "uniqueDownloads": 646,
@@ -2266,7 +2266,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1530,
+    "downloads": 1531,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2291,7 +2291,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 881,
+    "uniqueDownloads": 882,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2332,7 +2332,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2290,
+    "downloads": 2291,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2472,7 +2472,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 391,
+    "downloads": 392,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2647,7 +2647,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 243,
+    "downloads": 245,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2658,7 +2658,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 184,
+    "uniqueDownloads": 185,
     "endorsements": 7,
     "nexusStatus": "published",
     "features": [
@@ -2860,7 +2860,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 701,
+    "downloads": 703,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2871,7 +2871,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 555,
+    "uniqueDownloads": 556,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2899,7 +2899,7 @@ const catalog = [
     "key": "da2-nx4789",
     "game": "Dragon Age II",
     "title": "Dragon Age II Wave Overhaul",
-    "version": "1.2.3",
+    "version": "1.3.0",
     "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
     "steam": "",
@@ -2927,14 +2927,15 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-29T01:16:50Z",
+      "2026-12-29T15:16:06Z",
       9,
-      5,
+      6,
       0
     ],
     "changes": [
-      "After loading a save, your settings count sooner. Until now the mod needed 2.5 to 5 seconds after every load to take over again, now and then twice that. A fight in that time used the settings the save was made with, so with a changed Health slider the enemies started with their old health and jumped to the new one in mid-fight. That wait is now about half a second.",
-      "If you also use the DA2 Cheat Menu with one of its cheats or Balance values switched on, update it to 0.2.4 as well. With 0.2.3 beside it the wait stays at 2 to 3 seconds."
+      "37 more types of enemies in the list \"Add an enemy\", about 210 in all. From the main game among others the High Dragon, the Harvester, the Pride Abomination, the Deepstalker and three Outcast Dalish.",
+      "From Mark of the Assassin and Legacy among others both wyverns, the Harlequin, the Rune Golem, the Velghast, the Ghast, the Carta Sniper and three test fighters the developers left in the files. They can join any fight of the main game and are only in the list if you have the DLC.",
+      "Enemies you add no longer carry quest items. Until now a few of them did, such as the Raider Ambusher with a letter from one of Isabela's quests, and finding it in another fight could move that quest on."
     ]
   },
   {
