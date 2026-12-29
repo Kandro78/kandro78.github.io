@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3532,
+    "downloads": 3533,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -142,7 +142,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2526,
+    "downloads": 2527,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -166,7 +166,7 @@ const catalog = [
     ],
     "endorsements": 36,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1300,
+    "uniqueDownloads": 1301,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -568,7 +568,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 1029,
+    "downloads": 1031,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -595,7 +595,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 774,
+    "uniqueDownloads": 776,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -676,7 +676,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2499,
+    "downloads": 2500,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -697,7 +697,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 40,
-    "uniqueDownloads": 1462,
+    "uniqueDownloads": 1463,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -957,7 +957,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1480,
+    "downloads": 1481,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -981,7 +981,7 @@ const catalog = [
     "subs": 781,
     "endorsements": 17,
     "favorites": 41,
-    "uniqueDownloads": 1110,
+    "uniqueDownloads": 1111,
     "features": [
       "God mode",
       "Fast travel",
@@ -1128,7 +1128,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2166,
+    "downloads": 2167,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1149,10 +1149,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1952,
+    "subs": 1954,
     "endorsements": 28,
     "favorites": 141,
-    "uniqueDownloads": 1549,
+    "uniqueDownloads": 1550,
     "features": [
       "God mode",
       "Teleport",
@@ -1184,7 +1184,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6808,
+    "downloads": 6809,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1264,7 +1264,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 593,
+    "downloads": 594,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1284,8 +1284,8 @@ const catalog = [
     "changes": [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
-    "endorsements": 16,
-    "uniqueDownloads": 484,
+    "endorsements": 17,
+    "uniqueDownloads": 485,
     "features": [
       "Inventory",
       "First person",
@@ -1302,7 +1302,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9342,
+    "downloads": 9344,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1323,11 +1323,11 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12301,
+    "subs": 12306,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 795,
-    "uniqueDownloads": 5808,
+    "uniqueDownloads": 5810,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1447,7 +1447,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1479,
+    "subs": 1480,
     "endorsements": 13,
     "favorites": 183,
     "uniqueDownloads": 566,
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11566,
+    "downloads": 11569,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,10 +1538,10 @@ const catalog = [
       "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11199,
+    "subs": 11204,
     "endorsements": 99,
     "favorites": 642,
-    "uniqueDownloads": 6062,
+    "uniqueDownloads": 6063,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1698,7 +1698,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11020,
+    "downloads": 11023,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1829,7 +1829,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 479,
+    "subs": 480,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1150,
@@ -1873,7 +1873,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2468,
+    "subs": 2470,
     "endorsements": 13,
     "favorites": 96,
     "uniqueDownloads": 2222,
@@ -1998,7 +1998,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3141,
+    "downloads": 3142,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2022,7 +2022,7 @@ const catalog = [
     "subs": 1994,
     "endorsements": 23,
     "favorites": 144,
-    "uniqueDownloads": 2058,
+    "uniqueDownloads": 2059,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2080,7 +2080,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3711,
+    "subs": 3712,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 638,
@@ -2164,7 +2164,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampirecrawlerstheturbowildcardfromvampiresurvivors/mods/13",
     "steam": "",
     "repo": "",
-    "downloads": 230,
+    "downloads": 231,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "3265700",
@@ -2189,7 +2189,7 @@ const catalog = [
     ],
     "endorsements": 2,
     "reviewCompatibility": true,
-    "uniqueDownloads": 185,
+    "uniqueDownloads": 186,
     "features": [
       "Unlimited health",
       "Teleport",
@@ -2286,7 +2286,7 @@ const catalog = [
       "The R button next to a slider now restores the exact original value.",
       "Both game versions (IL2CPP and Mono) get this update."
     ],
-    "endorsements": 15,
+    "endorsements": 16,
     "uniqueDownloads": 857,
     "features": [
       "God mode",
@@ -2463,13 +2463,13 @@ const catalog = [
     "key": "da2-cheatmenu",
     "game": "Dragon Age II",
     "title": "Cheat Menu",
-    "version": "0.2.3",
-    "date": "2026-12-26",
+    "version": "0.2.4",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
     "downloads": 374,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1238040",
     "shots": [
@@ -2480,14 +2480,14 @@ const catalog = [
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder, over an older version. With DA2Lib: keep its bin_ship\\dinput8.dll and add this one as dinput8.chain.dll. Load a save and press F8. Key: Options > Key Bindings.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-26T20:39:33Z",
+      "2026-12-29T01:17:00Z",
       10,
-      5,
+      6,
       0
     ],
     "changes": [
-      "- Fixed: Kill all hostiles now counts as a normal kill. Before, reinforcements never came and the game was not told that a whole group was dead, so a quest waiting for that could get stuck.",
-      "- A fight with reinforcements can take more than one press."
+      "Faster after loading a save: the menu needed about 3 seconds to find its connection to the game again, now under half a second.",
+      "With the DA2 Wave Overhaul (1.2.3 or newer) installed, that mod's settings now count within a second after a load. Before, a fight right after loading could start with the settings the save was made with."
     ],
     "endorsements": 8,
     "uniqueDownloads": 253,
@@ -2557,7 +2557,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 342,
+    "downloads": 343,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2578,7 +2578,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 273,
+    "uniqueDownloads": 274,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2625,7 +2625,7 @@ const catalog = [
       "Restored two exchanges with the walking elves in the Act 1 Alienage. The replies depend on whether Merrill and Fenris are in your party.",
       "Restored the ambush leader's order to attack in Inside Job."
     ],
-    "endorsements": 6,
+    "endorsements": 7,
     "uniqueDownloads": 154,
     "features": [
       "Companions",
@@ -2641,7 +2641,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 218,
+    "downloads": 219,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2652,8 +2652,8 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 164,
-    "endorsements": 5,
+    "uniqueDownloads": 165,
+    "endorsements": 6,
     "nexusStatus": "published",
     "features": [
       "Inventory",
@@ -2811,7 +2811,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 286,
+    "downloads": 289,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2822,7 +2822,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 240,
+    "uniqueDownloads": 243,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
@@ -2854,7 +2854,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 587,
+    "downloads": 591,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2865,7 +2865,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 474,
+    "uniqueDownloads": 476,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2895,13 +2895,13 @@ const catalog = [
     "key": "da2-nx4789",
     "game": "Dragon Age II",
     "title": "Dragon Age II Wave Overhaul",
-    "version": "1.2.2",
-    "date": "2026-12-28",
+    "version": "1.2.3",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
     "steam": "",
     "repo": "",
     "downloads": 25,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
@@ -2923,13 +2923,14 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-28T22:20:13Z",
+      "2026-12-29T01:16:50Z",
       9,
-      4,
+      5,
       0
     ],
     "changes": [
-      "An enemy that the game brings into a running fight now gets your Health and Damage settings too. Until now, the abominations that three apostates turn into when they die (Darktown, Sundermount and Wounded Coast) kept the normal values."
+      "After loading a save, your settings count sooner. Until now the mod needed 2.5 to 5 seconds after every load to take over again, now and then twice that. A fight in that time used the settings the save was made with, so with a changed Health slider the enemies started with their old health and jumped to the new one in mid-fight. That wait is now about half a second.",
+      "If you also use the DA2 Cheat Menu with one of its cheats or Balance values switched on, update it to 0.2.4 as well. With 0.2.3 beside it the wait stays at 2 to 3 seconds."
     ]
   },
   {
@@ -2941,7 +2942,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 96,
+    "downloads": 98,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2952,7 +2953,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 81,
+    "uniqueDownloads": 82,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
