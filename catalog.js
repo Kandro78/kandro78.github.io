@@ -402,7 +402,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1674,
+    "downloads": 1675,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -422,7 +422,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1414,
+    "uniqueDownloads": 1415,
     "features": [
       "First person",
       "Third person",
@@ -884,7 +884,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 1989,
+    "downloads": 1991,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1576,
+    "subs": 1577,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 950,
@@ -2000,7 +2000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3177,
+    "downloads": 3179,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2024,7 +2024,7 @@ const catalog = [
     "subs": 2023,
     "endorsements": 23,
     "favorites": 149,
-    "uniqueDownloads": 2088,
+    "uniqueDownloads": 2089,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2564,7 +2564,7 @@ const catalog = [
       "First person",
       "Third person"
     ],
-    "steamUpdated": 1797421475,
+    "steamUpdated": 1798578496,
     "reviewCompatibility": true
   },
   {
@@ -2576,7 +2576,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 372,
+    "downloads": 373,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2660,7 +2660,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 256,
+    "downloads": 263,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
