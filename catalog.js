@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3530,
+    "downloads": 3532,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 30,
-    "uniqueDownloads": 2509,
+    "uniqueDownloads": 2511,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3751,
+    "subs": 3752,
     "endorsements": 24,
     "favorites": 130,
     "uniqueDownloads": 1434,
@@ -879,13 +879,13 @@ const catalog = [
     "key": "g1r-unofficialpatch",
     "game": "Gothic 1 Remake",
     "title": "Unofficial Patch",
-    "version": "1.0.35",
-    "date": "2026-12-28",
+    "version": "1.0.36",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
     "downloads": 1934,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
     "shots": [
@@ -894,16 +894,16 @@ const catalog = [
     "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T09:21:00Z",
+      "2026-12-29T00:46:26Z",
       2,
-      26,
+      27,
       0
     ],
     "changes": [
-      "Fixed a bug where traders got new goods twice. After a new chapter began, the first time you loaded a save added that chapter's new goods to the traders' stock again. It happens in the unmodded game too. Mods that add goods to a trader in several chapters made it easier to notice. Goods that are already doubled in your save are not removed."
+      "Fixed Stone's escape from the Old Camp being blocked. In some saves the secret door in the tower cellar was shut and nothing opened it, so you couldn't take him out through the tunnel. The door now opens by itself when you come near it while he follows you."
     ],
     "steamOK": true,
-    "subs": 1543,
+    "subs": 1544,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 936,
@@ -915,7 +915,7 @@ const catalog = [
       "Difficulty",
       "Translations"
     ],
-    "steamUpdated": 1798449671,
+    "steamUpdated": 1798505191,
     "reviewCompatibility": true
   },
   {
@@ -935,9 +935,9 @@ const catalog = [
     "note": "Optional add-on for G1R Unofficial Patch 1.0.27+: closed exploits and design changes. New in 1.0.11: a Fire Mage thrown out of the Old Camp can join the Water Mages without becoming a mercenary. Extract into the game folder and enable both mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T09:21:00Z",
+      "2026-12-29T00:46:26Z",
       2,
-      26,
+      27,
       0
     ],
     "changes": [],
@@ -1128,7 +1128,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2164,
+    "downloads": 2165,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1149,10 +1149,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1948,
+    "subs": 1951,
     "endorsements": 28,
     "favorites": 141,
-    "uniqueDownloads": 1547,
+    "uniqueDownloads": 1548,
     "features": [
       "God mode",
       "Teleport",
@@ -1264,7 +1264,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 592,
+    "downloads": 593,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1285,7 +1285,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 16,
-    "uniqueDownloads": 483,
+    "uniqueDownloads": 484,
     "features": [
       "Inventory",
       "First person",
@@ -1302,7 +1302,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9336,
+    "downloads": 9338,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1323,11 +1323,11 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12294,
+    "subs": 12301,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 795,
-    "uniqueDownloads": 5806,
+    "uniqueDownloads": 5807,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1424,7 +1424,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 828,
+    "downloads": 829,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1447,7 +1447,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1477,
+    "subs": 1479,
     "endorsements": 13,
     "favorites": 183,
     "uniqueDownloads": 566,
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11559,
+    "downloads": 11563,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,10 +1538,10 @@ const catalog = [
       "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11195,
+    "subs": 11197,
     "endorsements": 99,
     "favorites": 642,
-    "uniqueDownloads": 6058,
+    "uniqueDownloads": 6061,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1597,7 +1597,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3010,
+    "downloads": 3012,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1619,10 +1619,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1043,
+    "subs": 1044,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2527,
+    "uniqueDownloads": 2529,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1698,7 +1698,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11014,
+    "downloads": 11015,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1829,7 +1829,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 478,
+    "subs": 479,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1150,
@@ -1873,7 +1873,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2469,
+    "subs": 2468,
     "endorsements": 13,
     "favorites": 96,
     "uniqueDownloads": 2221,
@@ -2019,7 +2019,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1995,
+    "subs": 1994,
     "endorsements": 23,
     "favorites": 144,
     "uniqueDownloads": 2058,
@@ -2080,7 +2080,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3709,
+    "subs": 3710,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 638,
@@ -2262,7 +2262,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1481,
+    "downloads": 1482,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2287,7 +2287,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 856,
+    "uniqueDownloads": 857,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2328,7 +2328,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2234,
+    "downloads": 2235,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2351,7 +2351,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1647,
+    "uniqueDownloads": 1648,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2376,7 +2376,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 787,
+    "downloads": 789,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2427,7 +2427,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 621,
+    "downloads": 622,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2468,7 +2468,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 371,
+    "downloads": 373,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2490,7 +2490,7 @@ const catalog = [
       "- A fight with reinforcements can take more than one press."
     ],
     "endorsements": 8,
-    "uniqueDownloads": 251,
+    "uniqueDownloads": 252,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2557,7 +2557,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 341,
+    "downloads": 342,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2578,7 +2578,7 @@ const catalog = [
       "Fixed: a stat on the Stats tab went up on Left as well as Right while worn items raised it. The tab now shows and changes your own points, without the bonus from items."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 272,
+    "uniqueDownloads": 273,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2606,7 +2606,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 168,
+    "downloads": 169,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2626,7 +2626,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 153,
+    "uniqueDownloads": 154,
     "features": [
       "Companions",
       "Restored content"
@@ -2641,7 +2641,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 217,
+    "downloads": 218,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2652,7 +2652,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 163,
+    "uniqueDownloads": 164,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -2763,7 +2763,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 249,
+    "downloads": 259,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2774,7 +2774,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 172,
+    "uniqueDownloads": 175,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2811,7 +2811,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 285,
+    "downloads": 286,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2822,7 +2822,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 239,
+    "uniqueDownloads": 240,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
@@ -2854,7 +2854,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 581,
+    "downloads": 583,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2865,7 +2865,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 469,
+    "uniqueDownloads": 471,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2900,7 +2900,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4789",
     "steam": "",
     "repo": "",
-    "downloads": 23,
+    "downloads": 24,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1238040",
@@ -2941,7 +2941,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 85,
+    "downloads": 96,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2952,7 +2952,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 73,
+    "uniqueDownloads": 81,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
