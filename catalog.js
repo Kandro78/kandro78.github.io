@@ -194,7 +194,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 431,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "976620",
     "shots": [
@@ -696,7 +696,7 @@ const catalog = [
     "changes": [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
-    "endorsements": 39,
+    "endorsements": 40,
     "uniqueDownloads": 1462,
     "features": [
       "God mode",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2396,
+    "downloads": 2399,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1932,
+    "uniqueDownloads": 1934,
     "features": [
       "Weapons",
       "Quests",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3751,
+    "subs": 3750,
     "endorsements": 24,
     "favorites": 130,
     "uniqueDownloads": 1433,
@@ -957,7 +957,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1479,
+    "downloads": 1480,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -981,7 +981,7 @@ const catalog = [
     "subs": 780,
     "endorsements": 17,
     "favorites": 41,
-    "uniqueDownloads": 1109,
+    "uniqueDownloads": 1110,
     "features": [
       "God mode",
       "Fast travel",
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1948,
+    "subs": 1949,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1547,
@@ -1184,7 +1184,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6804,
+    "downloads": 6805,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1303,7 +1303,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9332,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1515,8 +1515,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11544,
-    "scan": "unverified",
+    "downloads": 11550,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1538,10 +1538,10 @@ const catalog = [
       "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11187,
+    "subs": 11191,
     "endorsements": 99,
     "favorites": 642,
-    "uniqueDownloads": 6053,
+    "uniqueDownloads": 6055,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1873,7 +1873,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2468,
+    "subs": 2469,
     "endorsements": 13,
     "favorites": 96,
     "uniqueDownloads": 2221,
@@ -2019,7 +2019,7 @@ const catalog = [
       "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
     ],
     "steamOK": true,
-    "subs": 1993,
+    "subs": 1995,
     "endorsements": 23,
     "favorites": 144,
     "uniqueDownloads": 2058,
@@ -2080,7 +2080,7 @@ const catalog = [
       "Renown tab: also lists Regiments of Renown that mods add straight to a faction's recruitment pool, such as SFO's."
     ],
     "steamOK": true,
-    "subs": 3706,
+    "subs": 3708,
     "endorsements": 12,
     "favorites": 138,
     "uniqueDownloads": 638,
@@ -2215,7 +2215,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2074,
+    "downloads": 2075,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2237,7 +2237,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1495,
+    "uniqueDownloads": 1496,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2328,7 +2328,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2230,
+    "downloads": 2232,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2351,7 +2351,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1644,
+    "uniqueDownloads": 1646,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2371,13 +2371,13 @@ const catalog = [
     "key": "ds2-cheatmenu",
     "game": "Dark Souls II: Scholar of the First Sin",
     "title": "Cheat Menu",
-    "version": "1.2.0",
-    "date": "2026-12-28",
+    "version": "1.2.1",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 784,
-    "scan": "cleared",
+    "downloads": 786,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
     "shots": [
@@ -2388,23 +2388,16 @@ const catalog = [
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-28T18:12:42Z",
+      "2026-12-29T00:04:06Z",
       10,
-      4,
+      5,
       0
     ],
     "changes": [
-      "- New row \"Give All Missing\" on every item page: gives every item of that category you don't carry yet, in one go. On Browse All Items it covers all categories. It uses the Upgrade and Search you set, and Quantity for items that stack. Press twice to confirm, there is no undo.",
-      "- Giving all spells can unlock the Steam achievements for learning them.",
-      "- Reinforce Weapons and Reinforce All to Max now cover every weapon and shield you carry (before, only the first 200). Long lists have pages.",
-      "- Fixed: Upgrade +10 could give weapons, shields and armor a level above their own maximum (for example +10 on an item that stops at +5). The level now stops at the maximum of each item.",
-      "- Fixed: the item list showed (1) for arrows and bolts no matter how many you carried.",
-      "- Fixed: Give with a Quantity above an item's carry limit gave nothing (for example x10 Dragon Head Stone). It now gives as many as the limit allows.",
-      "- Fixed: the help lines for Open in Shop and Reinforce Weapons were cut off.",
-      "- Actions that need a second press now ask in the menu itself, so the result shows right away."
+      "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 658,
+    "uniqueDownloads": 659,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2771,7 +2764,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 249,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
     "shots": [
@@ -2873,7 +2866,7 @@ const catalog = [
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
     "uniqueDownloads": 468,
-    "endorsements": 5,
+    "endorsements": 6,
     "nexusStatus": "published",
     "features": [
       "Infinite stamina",
@@ -2908,7 +2901,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 23,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
@@ -2943,13 +2936,13 @@ const catalog = [
     "key": "n2432-nx1641",
     "game": "Dark Souls Remastered",
     "title": "Dark Souls Remastered Cheat Menu",
-    "version": "1.0.2",
-    "date": "2026-12-28",
+    "version": "1.0.3",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 83,
-    "scan": "cleared",
+    "downloads": 85,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
     "shots": [
@@ -2959,7 +2952,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 72,
+    "uniqueDownloads": 73,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -2982,18 +2975,14 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-28T22:23:21Z",
+      "2026-12-29T00:03:56Z",
       12,
-      3,
+      4,
       0
     ],
     "changes": [
-      "With Age of Sunlight installed, its five new bonfires are in the warp list.",
-      "Kindle All Bonfires also reaches areas your character has never entered.",
-      "Attune Magic no longer says \"No magic to attune\" when you have spells.",
-      "Attune Magic also lists the spells that Age of Sunlight adds.",
-      "Upgrading the Pyromancy Flame stops at the last level the running game has, which matters with overhaul mods."
+      "The menu also starts when another program on the PC takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ]
   }
 ];
-const checked = "2026-12-28";
+const checked = "2026-12-29";
