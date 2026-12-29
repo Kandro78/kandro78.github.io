@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2399,
+    "downloads": 2400,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1934,
+    "uniqueDownloads": 1935,
     "features": [
       "Weapons",
       "Quests",
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed Stone's escape from the Old Camp being blocked. In some saves the secret door in the tower cellar was shut and nothing opened it, so you couldn't take him out through the tunnel. The door now opens by itself when you come near it while he follows you."
     ],
     "steamOK": true,
-    "subs": 1544,
+    "subs": 1545,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 936,
@@ -1829,7 +1829,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 480,
+    "subs": 479,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1150,
