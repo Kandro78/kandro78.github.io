@@ -517,7 +517,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
     "repo": "",
-    "downloads": 227,
+    "downloads": 228,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "236850",
@@ -545,7 +545,7 @@ const catalog = [
     "subs": 312,
     "endorsements": 1,
     "favorites": 10,
-    "uniqueDownloads": 190,
+    "uniqueDownloads": 191,
     "features": [
       "God mode",
       "Gold",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3768,
+    "subs": 3770,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1442,
@@ -903,7 +903,7 @@ const catalog = [
       "Fixed Stone's escape from the Old Camp being blocked. In some saves the secret door in the tower cellar was shut and nothing opened it, so you couldn't take him out through the tunnel. The door now opens by itself when you come near it while he follows you."
     ],
     "steamOK": true,
-    "subs": 1554,
+    "subs": 1556,
     "endorsements": 42,
     "favorites": 69,
     "uniqueDownloads": 943,
@@ -1323,7 +1323,7 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12461,
+    "subs": 12463,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 808,
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11695,
+    "downloads": 11698,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,7 +1538,7 @@ const catalog = [
       "Changed: a gear loadout can't be equipped while the inventory is open."
     ],
     "steamOK": true,
-    "subs": 11314,
+    "subs": 11316,
     "endorsements": 100,
     "favorites": 645,
     "uniqueDownloads": 6106,
@@ -1874,7 +1874,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2489,
+    "subs": 2490,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2229,
@@ -2084,9 +2084,9 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3758,
+    "subs": 3759,
     "endorsements": 12,
-    "favorites": 138,
+    "favorites": 139,
     "uniqueDownloads": 646,
     "features": [
       "God mode",
@@ -2381,7 +2381,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 819,
+    "downloads": 820,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2402,7 +2402,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 678,
+    "uniqueDownloads": 679,
     "features": [
       "God mode",
       "Infinite stamina",
