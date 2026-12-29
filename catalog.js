@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3763,
+    "subs": 3764,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1442,
@@ -1149,7 +1149,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1979,
+    "subs": 1978,
     "endorsements": 28,
     "favorites": 141,
     "uniqueDownloads": 1559,
@@ -1323,7 +1323,7 @@ const catalog = [
       "Esc now only closes the Cheat Menu. Before, the same key press also opened the game's pause menu."
     ],
     "steamOK": true,
-    "subs": 12444,
+    "subs": 12447,
     "reviewCompatibility": true,
     "endorsements": 78,
     "favorites": 807,
@@ -1521,14 +1521,14 @@ const catalog = [
     "art": "261550",
     "shots": [
       "gallery-13632226211689-113270",
-      "gallery-13632226211689-115729",
-      "gallery-13632226211689-113273"
+      "gallery-13632226211689-117641",
+      "gallery-13632226211689-115729"
     ],
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-29T13:34:33Z",
-      12,
+      11,
       20,
       0
     ],
@@ -1538,7 +1538,7 @@ const catalog = [
       "Changed: a gear loadout can't be equipped while the inventory is open."
     ],
     "steamOK": true,
-    "subs": 11300,
+    "subs": 11302,
     "endorsements": 100,
     "favorites": 645,
     "uniqueDownloads": 6105,
@@ -1874,7 +1874,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2489,
+    "subs": 2488,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2229,
