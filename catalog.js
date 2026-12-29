@@ -676,7 +676,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2524,
+    "downloads": 2525,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -697,7 +697,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 42,
-    "uniqueDownloads": 1476,
+    "uniqueDownloads": 1477,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2463,
+    "downloads": 2466,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1981,
+    "uniqueDownloads": 1984,
     "features": [
       "Weapons",
       "Quests",
@@ -1150,7 +1150,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1990,
+    "subs": 1991,
     "endorsements": 27,
     "favorites": 143,
     "uniqueDownloads": 1567,
@@ -1426,7 +1426,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 850,
+    "downloads": 852,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1452,7 +1452,7 @@ const catalog = [
     "subs": 1517,
     "endorsements": 13,
     "favorites": 185,
-    "uniqueDownloads": 575,
+    "uniqueDownloads": 577,
     "features": [
       "Inventory",
       "Crafting",
@@ -1539,9 +1539,9 @@ const catalog = [
       "Fixed: Extra Learning Cap did not show on the Character screen. The green bar and the learning rate now follow it."
     ],
     "steamOK": true,
-    "subs": 11399,
+    "subs": 11398,
     "endorsements": 101,
-    "favorites": 653,
+    "favorites": 652,
     "uniqueDownloads": 6144,
     "features": [
       "God mode",
@@ -1599,7 +1599,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3041,
+    "downloads": 3042,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1624,7 +1624,7 @@ const catalog = [
     "subs": 1052,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2554,
+    "uniqueDownloads": 2555,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1995,8 +1995,8 @@ const catalog = [
     "key": "witcher3-15815",
     "game": "The Witcher 3",
     "title": "Cheat Menu",
-    "version": "2.1.0",
-    "date": "2026-12-15",
+    "version": "2.1.2",
+    "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
@@ -2009,16 +2009,18 @@ const catalog = [
       "gallery-4088808881607-175405",
       "gallery-4088808881607-175406"
     ],
-    "note": "﻿For the current Remastered game version. Extract into the game folder (mods\\modCheatMenu), then open \"Cheat Menu\" from the in-game Pause Menu (or add the optional F8 lines to input.settings; Vortex adds them automatically).",
+    "note": "For the current Remastered game version. Extract into the game folder (mods\\modCheatMenu), then open \"Cheat Menu\" from the in-game Pause Menu (or add the optional F8 lines to input.settings; Vortex adds them automatically).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-19T09:28:57Z",
+      "2026-12-29T22:44:36Z",
       11,
-      7,
+      9,
       0
     ],
     "changes": [
-      "﻿- New: Add items > Gwent cards category (and Global Search) listing all 195 playable Gwent cards individually (all factions, distinct leader titles, numbered multi-art variants, and Hearts of Stone / Blood and Wine cards), with live owned counts from your Gwent collection, faction/type/strength tooltips, and rarity filtering (Common = units, Masterwork = special and weather cards, Relic = Hero and Leader cards). Updated all 18 languages and both Remastered and Next-Gen 4.04 builds."
+      "Fixed: Damage taken now also applies to bleeding, poison and other direct damage, which ignored the setting before.",
+      "Fixed: Damage taken now also applies to hits that your armour absorbs. The game still lets a small minimum through, and that part didn't change with the setting. At 0x, hits no longer cost any health.",
+      "Fixed: Fall damage settings other than 0x had no effect."
     ],
     "steamOK": true,
     "subs": 2025,
@@ -2050,7 +2052,8 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1797345310
+    "steamUpdated": 1798584282,
+    "reviewCompatibility": true
   },
   {
     "key": "tww3-cheatmenu",
@@ -2061,7 +2064,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 933,
+    "downloads": 934,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2085,7 +2088,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3811,
+    "subs": 3812,
     "endorsements": 12,
     "favorites": 143,
     "uniqueDownloads": 648,
@@ -2571,7 +2574,7 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.3.3",
+    "version": "0.4.1",
     "date": "2026-12-29",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
@@ -2588,13 +2591,17 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T17:03:41Z",
+      "2026-12-29T22:44:47Z",
       7,
-      6,
+      7,
       0
     ],
     "changes": [
-      "Game Speed on the World tab changes in steps of 0.1, from x0.1 to x3."
+      "New: Delete on the Items tab discards the selected item, also spells and other items you can't sell. Press it twice to confirm. Quantity sets how many go from a stack; duplicates go one by one.",
+      "Equipped items, socketed runes and items with runes in them can't be discarded.",
+      "The Items tab counts every copy you carry. Before, a duplicate spell still showed as x1.",
+      "The INS and DEL key hints show only on the Items tab, where the keys work.",
+      "Give All Shown adds the items bit by bit and shows its progress. Before, a long list such as All Items froze the game for a while."
     ],
     "endorsements": 3,
     "uniqueDownloads": 293,
@@ -2966,7 +2973,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 195,
+    "downloads": 197,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2977,7 +2984,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 162,
+    "uniqueDownloads": 164,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
