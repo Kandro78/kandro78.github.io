@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3752,
+    "subs": 3751,
     "endorsements": 24,
     "favorites": 130,
     "uniqueDownloads": 1434,
@@ -1515,7 +1515,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 11563,
+    "downloads": 11566,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1538,10 +1538,10 @@ const catalog = [
       "Fixed: the menu now has its own dark background, so its texts stay readable with overhauls that make the game's windows bright."
     ],
     "steamOK": true,
-    "subs": 11198,
+    "subs": 11199,
     "endorsements": 99,
     "favorites": 642,
-    "uniqueDownloads": 6061,
+    "uniqueDownloads": 6062,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1852,7 +1852,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2553,
+    "downloads": 2554,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1876,7 +1876,7 @@ const catalog = [
     "subs": 2468,
     "endorsements": 13,
     "favorites": 96,
-    "uniqueDownloads": 2221,
+    "uniqueDownloads": 2222,
     "features": [
       "God mode",
       "Teleport",
@@ -2215,7 +2215,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2075,
+    "downloads": 2076,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2237,7 +2237,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1496,
+    "uniqueDownloads": 1497,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2328,7 +2328,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2235,
+    "downloads": 2240,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2351,7 +2351,7 @@ const catalog = [
       "Enemies Brawl, No Enemies and Enemy Speed now look for newly loaded enemies twice a second. Before, they did it 24 times a second and used more CPU time than needed."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1648,
+    "uniqueDownloads": 1651,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2376,7 +2376,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 789,
+    "downloads": 790,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
