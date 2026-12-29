@@ -91,7 +91,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3585,
+    "downloads": 3587,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 31,
-    "uniqueDownloads": 2542,
+    "uniqueDownloads": 2543,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -624,7 +624,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3676,
+    "downloads": 3679,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -645,7 +645,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 1994,
+    "uniqueDownloads": 1995,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -729,7 +729,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2457,
+    "downloads": 2458,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -761,7 +761,7 @@ const catalog = [
     "subs": null,
     "endorsements": 43,
     "favorites": null,
-    "uniqueDownloads": 1977,
+    "uniqueDownloads": 1978,
     "features": [
       "Weapons",
       "Quests",
@@ -800,7 +800,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3788,
+    "subs": 3789,
     "endorsements": 24,
     "favorites": 132,
     "uniqueDownloads": 1449,
@@ -1150,7 +1150,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1985,
+    "subs": 1987,
     "endorsements": 27,
     "favorites": 143,
     "uniqueDownloads": 1566,
@@ -1449,7 +1449,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1514,
+    "subs": 1515,
     "endorsements": 13,
     "favorites": 185,
     "uniqueDownloads": 575,
@@ -1599,7 +1599,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3037,
+    "downloads": 3038,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1624,7 +1624,7 @@ const catalog = [
     "subs": 1051,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2551,
+    "uniqueDownloads": 2552,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1875,7 +1875,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2495,
+    "subs": 2496,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2234,
@@ -2085,7 +2085,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3804,
+    "subs": 3806,
     "endorsements": 12,
     "favorites": 143,
     "uniqueDownloads": 647,
@@ -2966,7 +2966,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 187,
+    "downloads": 189,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2977,7 +2977,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 156,
+    "uniqueDownloads": 157,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
