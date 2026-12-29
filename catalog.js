@@ -1049,7 +1049,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1466,
+    "downloads": 1468,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1071,7 +1071,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1261,
+    "uniqueDownloads": 1263,
     "features": [
       "Weapons",
       "Gold",
@@ -1264,7 +1264,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 601,
+    "downloads": 602,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1285,7 +1285,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 17,
-    "uniqueDownloads": 490,
+    "uniqueDownloads": 491,
     "features": [
       "Inventory",
       "First person",
@@ -1874,7 +1874,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2491,
+    "subs": 2490,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2231,
@@ -2084,7 +2084,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3777,
+    "subs": 3778,
     "endorsements": 12,
     "favorites": 142,
     "uniqueDownloads": 646,
@@ -2816,7 +2816,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 355,
+    "downloads": 356,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
