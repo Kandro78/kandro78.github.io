@@ -147,8 +147,8 @@ const catalog = [
     "key": "dao-cheatmenu",
     "game": "Dragon Age: Origins",
     "title": "Cheat Menu",
-    "version": "1.0.18",
-    "date": "2026-12-26",
+    "version": "1.0.19",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
@@ -164,15 +164,15 @@ const catalog = [
     "note": "The standalone version: extract into the game folder so you get bin_ship\\dinput8.dll, then press F8 in a loaded game. Take this one unless you use DAO Lib. Install only one of the two main files.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-26T14:28:52Z",
+      "2026-12-30T12:39:00Z",
       10,
-      14,
+      16,
       0
     ],
     "changes": [
-      "- Items tab: 222 items from the game's DLCs are now in the list, such as both Starfang swords. You only see items from DLCs you have installed.",
-      "- Feastday pranks are marked as gifts that lower approval.",
-      "- New text in all 9 languages (AI translations; corrections welcome)."
+      "Fixed most cheats (god mode, gold, points and others) doing nothing until a restart if the menu was installed before the game's very first start.",
+      "If the game can't run the menu's script, the menu now says so in red instead of doing nothing.",
+      "New text in all 9 languages (AI translations; corrections welcome)."
     ],
     "endorsements": 37,
     "reviewCompatibility": true,
@@ -1216,7 +1216,7 @@ const catalog = [
       "Cure Everything on the Henry tab now removes the lasting effect of Test Potion: Invincible. Load the affected save, press F8 and click Cure Everything once."
     ],
     "reviewCompatibility": true,
-    "endorsements": 83,
+    "endorsements": 84,
     "uniqueDownloads": 4624,
     "features": [
       "God mode",
@@ -1335,7 +1335,7 @@ const catalog = [
       "Always Clean now keeps your horse and Mutt clean too."
     ],
     "steamOK": true,
-    "subs": 12694,
+    "subs": 12695,
     "reviewCompatibility": true,
     "endorsements": 80,
     "favorites": 820,
@@ -1459,7 +1459,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1544,
+    "subs": 1545,
     "endorsements": 14,
     "favorites": 189,
     "uniqueDownloads": 585,
@@ -1548,7 +1548,7 @@ const catalog = [
       "New: Troop Amount on the Party tab. Type any number up to 10,000; the new Custom button of Add Troop and Add Any Troop adds that many."
     ],
     "steamOK": true,
-    "subs": 11438,
+    "subs": 11439,
     "endorsements": 102,
     "favorites": 658,
     "uniqueDownloads": 6185,
@@ -2005,8 +2005,8 @@ const catalog = [
     "key": "witcher3-15815",
     "game": "The Witcher 3",
     "title": "Cheat Menu",
-    "version": "2.1.2",
-    "date": "2026-12-29",
+    "version": "2.2.0",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
@@ -2022,15 +2022,16 @@ const catalog = [
     "note": "For the current Remastered game version. Extract into the game folder (mods\\modCheatMenu), then open \"Cheat Menu\" from the in-game Pause Menu (or add the optional F8 lines to input.settings; Vortex adds them automatically).",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T22:44:36Z",
+      "2026-12-30T12:39:30Z",
       11,
-      9,
+      11,
       0
     ],
     "changes": [
-      "Fixed: Damage taken now also applies to bleeding, poison and other direct damage, which ignored the setting before.",
-      "Fixed: Damage taken now also applies to hits that your armour absorbs. The game still lets a small minimum through, and that part didn't change with the setting. At 0x, hits no longer cost any health.",
-      "Fixed: Fall damage settings other than 0x had no effect."
+      "New: Balance > Cat potion duration, 0.25x to 10x. Potion duration no longer changes Cat, so if you raised it before, Cat is back to its normal time until you set the new row.",
+      "New: Balance > Grindstone and table duration, for the weapon bonus from grindstones and the Armor bonus from armorer's tables.",
+      "New: Balance > Place of Power duration, for the sign bonus from Places of Power.",
+      "The new durations count from the next time you drink the potion or use the object. Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
     "subs": 2053,
@@ -2062,7 +2063,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798584282,
+    "steamUpdated": 1798634379,
     "reviewCompatibility": true
   },
   {
@@ -2098,7 +2099,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3863,
+    "subs": 3864,
     "endorsements": 12,
     "favorites": 146,
     "uniqueDownloads": 657,
