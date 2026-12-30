@@ -74,7 +74,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3216,
+    "subs": 3217,
     "favorites": 143,
     "steamUpdated": 1797166004,
     "features": [
@@ -412,7 +412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1690,
+    "downloads": 1691,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -432,7 +432,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1427,
+    "uniqueDownloads": 1428,
     "features": [
       "First person",
       "Third person",
@@ -527,7 +527,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/38",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830007933",
     "repo": "",
-    "downloads": 233,
+    "downloads": 234,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "236850",
@@ -555,7 +555,7 @@ const catalog = [
     "subs": 322,
     "endorsements": 1,
     "favorites": 10,
-    "uniqueDownloads": 195,
+    "uniqueDownloads": 196,
     "features": [
       "God mode",
       "Gold",
@@ -686,7 +686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2546,
+    "downloads": 2547,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -739,7 +739,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2501,
+    "downloads": 2502,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3822,
+    "subs": 3823,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1468,
@@ -913,7 +913,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1615,
+    "subs": 1616,
     "endorsements": 42,
     "favorites": 72,
     "uniqueDownloads": 964,
@@ -1160,7 +1160,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2030,
+    "subs": 2029,
     "endorsements": 27,
     "favorites": 144,
     "uniqueDownloads": 1585,
@@ -1335,9 +1335,9 @@ const catalog = [
       "Always Clean now keeps your horse and Mutt clean too."
     ],
     "steamOK": true,
-    "subs": 12765,
+    "subs": 12773,
     "reviewCompatibility": true,
-    "endorsements": 80,
+    "endorsements": 81,
     "favorites": 826,
     "uniqueDownloads": 5962,
     "features": [
@@ -1436,7 +1436,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 870,
+    "downloads": 871,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1459,10 +1459,10 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1556,
+    "subs": 1558,
     "endorsements": 14,
     "favorites": 189,
-    "uniqueDownloads": 587,
+    "uniqueDownloads": 588,
     "features": [
       "Inventory",
       "Crafting",
@@ -1527,7 +1527,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12010,
+    "downloads": 12015,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1548,10 +1548,10 @@ const catalog = [
       "New: Troop Amount on the Party tab. Type any number up to 10,000; the new Custom button of Add Troop and Add Any Troop adds that many."
     ],
     "steamOK": true,
-    "subs": 11484,
+    "subs": 11481,
     "endorsements": 104,
     "favorites": 660,
-    "uniqueDownloads": 6199,
+    "uniqueDownloads": 6200,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1609,7 +1609,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3063,
+    "downloads": 3065,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1634,7 +1634,7 @@ const catalog = [
     "subs": 1060,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2572,
+    "uniqueDownloads": 2574,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1731,7 +1731,7 @@ const catalog = [
       "Fixed the whole menu disappearing when you select an item while a mod or the console command SetImageSpace forces a screen color effect on the game (not in VR).",
       "New switch Settings > 3D Item Preview. Turn it off if the menu still disappears when you select an item."
     ],
-    "endorsements": 160,
+    "endorsements": 161,
     "reviewCompatibility": true,
     "uniqueDownloads": 4128,
     "features": [
@@ -1970,7 +1970,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thesettlers4/mods/6",
     "steam": "",
     "repo": "",
-    "downloads": 58,
+    "downloads": 59,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "15436112461830-0",
@@ -1992,7 +1992,7 @@ const catalog = [
       "Fixed: at some menu sizes the text was slightly too big for its space."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 50,
+    "uniqueDownloads": 51,
     "features": [
       "God mode",
       "Resources",
@@ -2641,7 +2641,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 193,
+    "downloads": 195,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2661,7 +2661,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 178,
+    "uniqueDownloads": 180,
     "features": [
       "Companions",
       "Restored content"
@@ -2852,8 +2852,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 467,
-    "scan": "unverified",
+    "downloads": 469,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
     "shots": [
@@ -2863,7 +2863,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 394,
+    "uniqueDownloads": 396,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2982,7 +2982,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 285,
+    "downloads": 287,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2993,7 +2993,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 232,
+    "uniqueDownloads": 234,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -3036,7 +3036,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 37,
+    "downloads": 39,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3047,7 +3047,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 27,
+    "uniqueDownloads": 28,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
