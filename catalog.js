@@ -74,7 +74,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3221,
+    "subs": 3222,
     "favorites": 143,
     "steamUpdated": 1797166004,
     "features": [
@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3655,
+    "downloads": 3656,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -123,7 +123,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 32,
-    "uniqueDownloads": 2580,
+    "uniqueDownloads": 2581,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -412,7 +412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1805,
+    "downloads": 1808,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -432,7 +432,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1524,
+    "uniqueDownloads": 1526,
     "features": [
       "First person",
       "Third person",
@@ -491,7 +491,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 260,
+    "downloads": 261,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -513,7 +513,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 225,
+    "uniqueDownloads": 226,
     "features": [
       "Achievements"
     ]
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3846,
+    "subs": 3847,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1474,
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2042,
+    "downloads": 2043,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -913,10 +913,10 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1624,
+    "subs": 1625,
     "endorsements": 42,
     "favorites": 72,
-    "uniqueDownloads": 969,
+    "uniqueDownloads": 970,
     "features": [
       "Reputation",
       "Followers",
@@ -1021,7 +1021,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2088,
+    "downloads": 2089,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1042,7 +1042,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 1770,
+    "uniqueDownloads": 1771,
     "features": [
       "Weapons",
       "Resources",
@@ -1313,7 +1313,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9747,
+    "downloads": 9748,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1336,11 +1336,11 @@ const catalog = [
       "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
-    "subs": 12801,
+    "subs": 12800,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 828,
-    "uniqueDownloads": 5996,
+    "uniqueDownloads": 5997,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1528,7 +1528,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12105,
+    "downloads": 12114,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1550,10 +1550,10 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11560,
+    "subs": 11565,
     "endorsements": 104,
     "favorites": 664,
-    "uniqueDownloads": 6231,
+    "uniqueDownloads": 6234,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1611,7 +1611,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3074,
+    "downloads": 3075,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1636,7 +1636,7 @@ const catalog = [
     "subs": 1062,
     "endorsements": 21,
     "favorites": 39,
-    "uniqueDownloads": 2582,
+    "uniqueDownloads": 2583,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1712,7 +1712,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11375,
+    "downloads": 11378,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1735,7 +1735,7 @@ const catalog = [
     ],
     "endorsements": 161,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4151,
+    "uniqueDownloads": 4152,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1887,7 +1887,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2519,
+    "subs": 2517,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2258,
@@ -1915,7 +1915,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/oblivionremastered/mods/5825",
     "steam": "",
     "repo": "",
-    "downloads": 926,
+    "downloads": 927,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2623190",
@@ -2012,7 +2012,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3280,
+    "downloads": 3281,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "292030",
@@ -2102,7 +2102,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3920,
+    "subs": 3921,
     "endorsements": 12,
     "favorites": 147,
     "uniqueDownloads": 664,
@@ -2353,7 +2353,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2411,
+    "downloads": 2412,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2399,7 +2399,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 909,
+    "downloads": 911,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2420,7 +2420,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 745,
+    "uniqueDownloads": 746,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2593,7 +2593,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 408,
+    "downloads": 409,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2681,7 +2681,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 366,
+    "downloads": 367,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2692,7 +2692,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To update, extract over the old version. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 230,
+    "uniqueDownloads": 231,
     "endorsements": 9,
     "nexusStatus": "published",
     "features": [
@@ -2809,7 +2809,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 368,
+    "downloads": 369,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2820,7 +2820,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 235,
+    "uniqueDownloads": 236,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2857,7 +2857,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 510,
+    "downloads": 512,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2868,7 +2868,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 421,
+    "uniqueDownloads": 423,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2900,7 +2900,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 906,
+    "downloads": 907,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2911,7 +2911,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 706,
+    "uniqueDownloads": 707,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -3036,13 +3036,13 @@ const catalog = [
     "key": "n1216-nx262",
     "game": "BioShock",
     "title": "BioShock Legacy Edition Unofficial Patch and QoL",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 64,
-    "scan": "cleared",
+    "downloads": 65,
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
@@ -3052,7 +3052,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 53,
+    "uniqueDownloads": 54,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -3068,15 +3068,13 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-30T09:59:52Z",
-      13,
-      2,
+      "2026-12-30T23:55:39Z",
+      15,
+      3,
       0
     ],
     "changes": [
-      "Fixed the HUD staying hidden, faded or shrunk after opening the Pause menu, even after a reset (Dynamic Auto-Hide HUD, HUD Opacity, HUD Scale).",
-      "Fixed the HUD and Pause menu getting narrower with every pause on 21:9 and 32:9 screens with Ultrawide HUD Layout on.",
-      "HUD Scale and HUD Opacity no longer move or fade the money and ADAM counters in the Pause menu."
+      "Added a hotkey that hides the gameplay HUD and brings it back. It is F10 by default and can be changed under Controls, Hide HUD Hotkey."
     ]
   },
   {
@@ -3088,7 +3086,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4790",
     "steam": "",
     "repo": "",
-    "downloads": 3,
+    "downloads": 4,
     "scan": "unverified",
     "category": "Gameplay",
     "art": "1238040",
@@ -3098,7 +3096,7 @@ const catalog = [
     ],
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\winmm.dll and the folder Mods. Load a save and press F6 for the mod list. Mods for the framework go into Mods, one folder each.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 3,
+    "uniqueDownloads": 4,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
