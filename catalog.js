@@ -1335,7 +1335,7 @@ const catalog = [
       "Always Clean now keeps your horse and Mutt clean too."
     ],
     "steamOK": true,
-    "subs": 12670,
+    "subs": 12672,
     "reviewCompatibility": true,
     "endorsements": 80,
     "favorites": 820,
@@ -1548,7 +1548,7 @@ const catalog = [
       "New: Troop Amount on the Party tab. Type any number up to 10,000; the new Custom button of Add Troop and Add Any Troop adds that many."
     ],
     "steamOK": true,
-    "subs": 11427,
+    "subs": 11428,
     "endorsements": 102,
     "favorites": 657,
     "uniqueDownloads": 6181,
@@ -2716,9 +2716,9 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-29T20:57:49Z",
+      "2026-12-30T10:55:51Z",
       4,
-      4,
+      5,
       0
     ],
     "changes": [
