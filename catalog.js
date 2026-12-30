@@ -1609,7 +1609,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3070,
+    "downloads": 3072,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1634,7 +1634,7 @@ const catalog = [
     "subs": 1062,
     "endorsements": 21,
     "favorites": 39,
-    "uniqueDownloads": 2579,
+    "uniqueDownloads": 2581,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2099,7 +2099,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3902,
+    "subs": 3903,
     "endorsements": 12,
     "favorites": 146,
     "uniqueDownloads": 662,
@@ -2741,7 +2741,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 46,
+    "downloads": 47,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2769,7 +2769,7 @@ const catalog = [
       "Revive",
       "Translations"
     ],
-    "uniqueDownloads": 39,
+    "uniqueDownloads": 40,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2852,7 +2852,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 486,
+    "downloads": 487,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2863,7 +2863,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 406,
+    "uniqueDownloads": 407,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2982,7 +2982,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 303,
+    "downloads": 306,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2993,7 +2993,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 245,
+    "uniqueDownloads": 248,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
@@ -3036,7 +3036,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 47,
+    "downloads": 49,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3047,7 +3047,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 36,
+    "uniqueDownloads": 38,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -3072,6 +3072,43 @@ const catalog = [
       "Fixed the HUD staying hidden, faded or shrunk after opening the Pause menu, even after a reset (Dynamic Auto-Hide HUD, HUD Opacity, HUD Scale).",
       "Fixed the HUD and Pause menu getting narrower with every pause on 21:9 and 32:9 screens with Ultrawide HUD Layout on.",
       "HUD Scale and HUD Opacity no longer move or fade the money and ADAM counters in the Pause menu."
+    ]
+  },
+  {
+    "key": "da2-nx4790",
+    "game": "Dragon Age II",
+    "title": "Dragon Age II Mod Framework - Mod Merger",
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "nexus": "https://www.nexusmods.com/dragonage2/mods/4790",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "unverified",
+    "category": "Gameplay",
+    "art": "1238040",
+    "shots": [
+      "gallery-605590393526-59609",
+      "gallery-605590393526-59610"
+    ],
+    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\winmm.dll and the folder Mods. Load a save and press F6 for the mod list. Mods for the framework go into Mods, one folder each.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Armour",
+      "Crafting",
+      "Translations"
+    ],
+    "stamp": [
+      "2026-12-30T20:04:12Z",
+      3,
+      1,
+      0
+    ],
+    "changes": [
+      "First release."
     ]
   }
 ];
