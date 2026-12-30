@@ -74,7 +74,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3218,
+    "subs": 3216,
     "favorites": 143,
     "steamUpdated": 1797166004,
     "features": [
@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3638,
+    "downloads": 3640,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -686,7 +686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2545,
+    "downloads": 2546,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -707,7 +707,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 42,
-    "uniqueDownloads": 1486,
+    "uniqueDownloads": 1487,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3820,
+    "subs": 3822,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1468,
@@ -1139,7 +1139,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2210,
+    "downloads": 2212,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1163,7 +1163,7 @@ const catalog = [
     "subs": 2030,
     "endorsements": 27,
     "favorites": 144,
-    "uniqueDownloads": 1583,
+    "uniqueDownloads": 1585,
     "features": [
       "God mode",
       "Teleport",
@@ -1313,7 +1313,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9678,
+    "downloads": 9679,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1335,11 +1335,11 @@ const catalog = [
       "Always Clean now keeps your horse and Mutt clean too."
     ],
     "steamOK": true,
-    "subs": 12763,
+    "subs": 12765,
     "reviewCompatibility": true,
     "endorsements": 80,
     "favorites": 826,
-    "uniqueDownloads": 5961,
+    "uniqueDownloads": 5962,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1548,7 +1548,7 @@ const catalog = [
       "New: Troop Amount on the Party tab. Type any number up to 10,000; the new Custom button of Add Troop and Add Any Troop adds that many."
     ],
     "steamOK": true,
-    "subs": 11483,
+    "subs": 11484,
     "endorsements": 104,
     "favorites": 660,
     "uniqueDownloads": 6199,
@@ -1609,7 +1609,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3061,
+    "downloads": 3063,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1634,7 +1634,7 @@ const catalog = [
     "subs": 1060,
     "endorsements": 20,
     "favorites": 39,
-    "uniqueDownloads": 2570,
+    "uniqueDownloads": 2572,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1710,7 +1710,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11329,
+    "downloads": 11334,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1733,7 +1733,7 @@ const catalog = [
     ],
     "endorsements": 160,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4124,
+    "uniqueDownloads": 4128,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1841,7 +1841,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 484,
+    "subs": 485,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1159,
@@ -2010,7 +2010,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3247,
+    "downloads": 3249,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2034,10 +2034,10 @@ const catalog = [
       "The new durations count from the next time you drink the potion or use the object. Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2065,
+    "subs": 2066,
     "endorsements": 23,
     "favorites": 150,
-    "uniqueDownloads": 2113,
+    "uniqueDownloads": 2115,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2099,7 +2099,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3887,
+    "subs": 3889,
     "endorsements": 12,
     "favorites": 146,
     "uniqueDownloads": 660,
@@ -2348,7 +2348,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2376,
+    "downloads": 2377,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2676,7 +2676,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 346,
+    "downloads": 347,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2847,13 +2847,13 @@ const catalog = [
     "key": "n2763-nx3080",
     "game": "Sekiro: Shadows Die Twice",
     "title": "Sekiro Cheat Menu",
-    "version": "1.1.0",
-    "date": "2026-12-27",
+    "version": "1.1.1",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 464,
-    "scan": "cleared",
+    "downloads": 467,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
     "shots": [
@@ -2863,7 +2863,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 391,
+    "uniqueDownloads": 394,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2877,13 +2877,13 @@ const catalog = [
       "Translations"
     ],
     "stamp": [
-      "2026-12-27T13:18:12Z",
+      "2026-12-30T16:49:25Z",
       10,
-      3,
+      4,
       0
     ],
     "changes": [
-      "The game is now paused while the menu is open, also in the item list and on the skill and prosthetic tool screens opened from it."
+      "Saved Positions: confirm on an empty slot now saves the position you are standing on. Before, only Right or D did that."
     ]
   },
   {
@@ -2895,7 +2895,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 860,
+    "downloads": 864,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2906,7 +2906,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 671,
+    "uniqueDownloads": 674,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2982,7 +2982,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 281,
+    "downloads": 285,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2993,7 +2993,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 229,
+    "uniqueDownloads": 232,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
