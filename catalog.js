@@ -3,13 +3,13 @@ const catalog = [
     "key": "k78-cheathub",
     "game": "Windows 10 and 11",
     "title": "K78 Cheat Hub",
-    "version": "1.9.2",
-    "date": "2026-12-22",
+    "version": "1.10.0",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 361,
-    "scan": "quarantined",
+    "scan": "unverified",
     "category": "Trainer",
     "art": "0",
     "shots": [
@@ -19,13 +19,23 @@ const catalog = [
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-22T08:48:43Z",
+      "2026-12-30T01:40:43Z",
       3,
-      6,
+      7,
       5
     ],
     "changes": [
-      "Fixes a serious bug in the Graveyard Keeper 2 cheats. If you use the hub with that game, please update.\n\n**Graveyard Keeper 2**\n- Fixed (1.7.0 to 1.9.1): connecting the hub set every Balance cheat to its lowest value, for example damage dealt x0.25, game speed x0.25, no tech points or reputation, free shop prices. It stayed that way until you restarted the game, even after Disconnect\n- The Balance cheats are now lists with every value. They start at Normal and follow the game when you pick a profile or preset\n- The Balance texts are translated into all 11 languages (AI translations, corrections welcome)\n\nThe lowered settings were never written to your save, so a game restart brings everything back to normal. Tech points and reputation you would have earned while they were active are lost, though. Sorry about that.\n\nSHA-256: 536787896ea720813df63251be2eee4cc66ad41dc69c19fdbd4e09db0b82d70b"
+      "K78 Cheat Hub 1.10.0 adds four games and a new theme picker.",
+      "Games",
+      "Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The Hub now supports 36 games.",
+      "Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.",
+      "Appearance",
+      "Choose from 17 themes, mark favorites and pause animated effects.",
+      "Select themes manually, randomly at launch, by time of day or season.",
+      "Game updates",
+      "Bannerlord adds troop amount controls and trader money.",
+      "Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.",
+      "Dark Souls II adds a Give all missing option for each item category."
     ],
     "githubOK": true,
     "githubDownloads": 488,
@@ -624,7 +634,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3684,
+    "downloads": 3685,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -645,7 +655,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 1999,
+    "uniqueDownloads": 2000,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1150,7 +1160,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 1996,
+    "subs": 1998,
     "endorsements": 27,
     "favorites": 144,
     "uniqueDownloads": 1572,
