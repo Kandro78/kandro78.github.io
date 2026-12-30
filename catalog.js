@@ -739,7 +739,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2521,
+    "downloads": 2523,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -771,7 +771,7 @@ const catalog = [
     "subs": null,
     "endorsements": 44,
     "favorites": null,
-    "uniqueDownloads": 2029,
+    "uniqueDownloads": 2031,
     "features": [
       "Weapons",
       "Quests",
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3835,
+    "subs": 3836,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1472,
@@ -1308,31 +1308,32 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.9.0",
-    "date": "2026-12-29",
+    "version": "3.10.0",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9714,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
       "gallery-31293131722506-27668",
-      "gallery-31293131722506-27669",
-      "gallery-31293131722506-27671"
+      "gallery-31293131722506-27671",
+      "gallery-31293131722506-27672"
     ],
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T20:02:12Z",
-      18,
-      29,
+      "2026-12-30T20:39:46Z",
+      19,
+      30,
       0
     ],
     "changes": [
-      "New button Wash Horse & Mutt on the Henry tab, next to Wash Me. It washes the dirt and blood off both.",
-      "Always Clean now keeps your horse and Mutt clean too."
+      "New Quality button in the Item Browser: pick I, II, III or IV for weapons, armour and clothes before you add them. If an item doesn't go that high, you get its best one. Shields, jewellery and horse gear have no such levels in the game, and items from other mods come as before.",
+      "Person in Front no longer picks a horse or a corpse that is closer than the person you look at.",
+      "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
     "subs": 12806,
@@ -1366,7 +1367,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798574540
+    "steamUpdated": 1798663202
   },
   {
     "key": "kcd2-skiplogos",
@@ -1548,9 +1549,9 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11522,
+    "subs": 11524,
     "endorsements": 104,
-    "favorites": 661,
+    "favorites": 662,
     "uniqueDownloads": 6219,
     "features": [
       "God mode",
@@ -2034,7 +2035,7 @@ const catalog = [
       "The new durations count from the next time you drink the potion or use the object. Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2075,
+    "subs": 2076,
     "endorsements": 23,
     "favorites": 150,
     "uniqueDownloads": 2118,
