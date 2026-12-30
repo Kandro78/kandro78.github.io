@@ -152,7 +152,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2637,
+    "downloads": 2638,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -176,7 +176,7 @@ const catalog = [
     ],
     "endorsements": 38,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1345,
+    "uniqueDownloads": 1346,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -412,7 +412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1771,
+    "downloads": 1777,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -432,7 +432,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1494,
+    "uniqueDownloads": 1499,
     "features": [
       "First person",
       "Third person",
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2040,
+    "downloads": 2041,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -1139,7 +1139,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2218,
+    "downloads": 2219,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1163,7 +1163,7 @@ const catalog = [
     "subs": 2042,
     "endorsements": 27,
     "favorites": 145,
-    "uniqueDownloads": 1590,
+    "uniqueDownloads": 1591,
     "features": [
       "God mode",
       "Teleport",
@@ -1549,7 +1549,7 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11541,
+    "subs": 11542,
     "endorsements": 104,
     "favorites": 663,
     "uniqueDownloads": 6224,
@@ -2101,7 +2101,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3914,
+    "subs": 3915,
     "endorsements": 12,
     "favorites": 147,
     "uniqueDownloads": 662,
@@ -2449,7 +2449,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 687,
+    "downloads": 688,
     "scan": "unverified",
     "category": "Patches",
     "art": "1238040",
@@ -2469,7 +2469,7 @@ const catalog = [
       "Install over 1.1.2 into the same folder; two files changed (plt_rdr100pt_keepers.plo, rdr111dg_martin.cnv)."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 460,
+    "uniqueDownloads": 461,
     "features": [
       "Inventory",
       "Armor",
@@ -2490,7 +2490,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 430,
+    "downloads": 432,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2512,7 +2512,7 @@ const catalog = [
       "With the DA2 Wave Overhaul (1.2.3 or newer) installed, that mod's settings now count within a second after a load. Before, a fight right after loading could start with the settings the save was made with."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 276,
+    "uniqueDownloads": 278,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2645,7 +2645,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 198,
+    "downloads": 199,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2665,7 +2665,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 183,
+    "uniqueDownloads": 184,
     "features": [
       "Companions",
       "Restored content"
