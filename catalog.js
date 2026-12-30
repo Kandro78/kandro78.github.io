@@ -686,7 +686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2552,
+    "downloads": 2553,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -1160,9 +1160,9 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2041,
+    "subs": 2042,
     "endorsements": 27,
-    "favorites": 144,
+    "favorites": 145,
     "uniqueDownloads": 1590,
     "features": [
       "God mode",
@@ -1336,9 +1336,9 @@ const catalog = [
       "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
-    "subs": 12805,
+    "subs": 12804,
     "reviewCompatibility": true,
-    "endorsements": 81,
+    "endorsements": 82,
     "favorites": 828,
     "uniqueDownloads": 5984,
     "features": [
@@ -1437,7 +1437,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 875,
+    "downloads": 876,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1461,7 +1461,7 @@ const catalog = [
     ],
     "steamOK": true,
     "subs": 1560,
-    "endorsements": 14,
+    "endorsements": 15,
     "favorites": 189,
     "uniqueDownloads": 591,
     "features": [
@@ -1549,7 +1549,7 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11540,
+    "subs": 11541,
     "endorsements": 104,
     "favorites": 662,
     "uniqueDownloads": 6224,
@@ -3038,7 +3038,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 57,
+    "downloads": 59,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3049,7 +3049,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 46,
+    "uniqueDownloads": 48,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
