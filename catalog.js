@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3651,
+    "downloads": 3652,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -123,7 +123,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 32,
-    "uniqueDownloads": 2578,
+    "uniqueDownloads": 2579,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -1551,7 +1551,7 @@ const catalog = [
     "steamOK": true,
     "subs": 11541,
     "endorsements": 104,
-    "favorites": 662,
+    "favorites": 663,
     "uniqueDownloads": 6224,
     "features": [
       "God mode",
@@ -2128,13 +2128,13 @@ const catalog = [
     "key": "underrail-cheatmenu",
     "game": "Underrail",
     "title": "Cheat Menu",
-    "version": "3.4.0",
-    "date": "2026-12-24",
+    "version": "3.4.1",
+    "date": "2026-12-30",
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
     "downloads": 1027,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "250520",
     "shots": [
@@ -2142,18 +2142,20 @@ const catalog = [
       "gallery-12597139079209-403",
       "gallery-12597139079209-406"
     ],
-    "note": "Extract into the Underrail folder (next to underrail.exe), start the game with UnderrailCheats.exe, press F8 in game. Updating from 1.1.0 or older: delete the old 0Harmony.dll next to underrail.exe.",
+    "note": "Extract into the Underrail folder, next to underrail.exe. Start the game with UnderrailCheats.exe while Steam is running, load a save and press F8. To update, overwrite the old files. With BepInEx mods, use the BepInEx file instead.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-24T06:54:49Z",
+      "2026-12-30T21:46:19Z",
       19,
-      4,
+      6,
       0
     ],
     "changes": [
-      "- Feats tab: new \"Mutant acid powers\" switch. Acid Blob Attack is as strong for you as for a mutant character, and the mutant's rusting acid concoction also changes your Acid Blob Attack and Acid Spray.",
-      "- Feats tab: the Faceless infusions (Speed, Focus, Reflexes, Strength) are in the special abilities list, with descriptions.",
-      "- Flamethrower and Siphon Blood have an icon and a description."
+      "Take owned things freely: owners who see you pick a lock, hack or hotwire their things, look under their door or ride their vehicle no longer attack.",
+      "End combat: with \"Enemies ignore you\" on, enemies that already noticed you no longer attack you again right away.",
+      "Sandbox, Remove: a removed trap, gas cloud, acid pool or web no longer hurts whoever steps on that tile.",
+      "Go to a parked vehicle puts you on a free tile beside it, no longer on the vehicle itself (for example on open water).",
+      "Sandbox, Camera > You works when the game's Follow Player option is off."
     ],
     "endorsements": 27,
     "uniqueDownloads": 466,
@@ -2854,7 +2856,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 499,
+    "downloads": 502,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2865,7 +2867,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 413,
+    "uniqueDownloads": 415,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2984,7 +2986,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 316,
+    "downloads": 318,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2995,7 +2997,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 256,
+    "uniqueDownloads": 258,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
