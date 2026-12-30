@@ -686,7 +686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2541,
+    "downloads": 2542,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2018,
+    "downloads": 2019,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -1060,7 +1060,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1495,
+    "downloads": 1496,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1082,7 +1082,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1285,
+    "uniqueDownloads": 1286,
     "features": [
       "Weapons",
       "Gold",
@@ -1160,9 +1160,9 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2015,
+    "subs": 2014,
     "endorsements": 27,
-    "favorites": 143,
+    "favorites": 144,
     "uniqueDownloads": 1580,
     "features": [
       "God mode",
@@ -1335,7 +1335,7 @@ const catalog = [
       "Always Clean now keeps your horse and Mutt clean too."
     ],
     "steamOK": true,
-    "subs": 12651,
+    "subs": 12656,
     "reviewCompatibility": true,
     "endorsements": 79,
     "favorites": 819,
@@ -1459,7 +1459,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1539,
+    "subs": 1537,
     "endorsements": 14,
     "favorites": 188,
     "uniqueDownloads": 583,
@@ -1548,7 +1548,7 @@ const catalog = [
       "New: Troop Amount on the Party tab. Type any number up to 10,000; the new Custom button of Add Troop and Add Any Troop adds that many."
     ],
     "steamOK": true,
-    "subs": 11422,
+    "subs": 11425,
     "endorsements": 102,
     "favorites": 656,
     "uniqueDownloads": 6176,
@@ -2098,9 +2098,9 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3853,
+    "subs": 3855,
     "endorsements": 12,
-    "favorites": 145,
+    "favorites": 146,
     "uniqueDownloads": 655,
     "features": [
       "God mode",
@@ -2446,7 +2446,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 661,
+    "downloads": 663,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2466,7 +2466,7 @@ const catalog = [
       "- Install over 1.1.1 into the same folder; one file changed (dae210ar_docks_nt.ncs)."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 446,
+    "uniqueDownloads": 447,
     "features": [
       "Inventory",
       "Armor",
@@ -2642,7 +2642,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 186,
+    "downloads": 187,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2662,7 +2662,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 171,
+    "uniqueDownloads": 172,
     "features": [
       "Companions",
       "Restored content"
@@ -2853,7 +2853,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 434,
+    "downloads": 435,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2864,7 +2864,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 366,
+    "uniqueDownloads": 367,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -2983,7 +2983,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 236,
+    "downloads": 239,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2994,7 +2994,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 190,
+    "uniqueDownloads": 193,
     "endorsements": 1,
     "nexusStatus": "published",
     "features": [
@@ -3038,7 +3038,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 17,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
