@@ -1060,7 +1060,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1497,
+    "downloads": 1498,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1082,7 +1082,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1286,
+    "uniqueDownloads": 1287,
     "features": [
       "Weapons",
       "Gold",
@@ -2099,7 +2099,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3864,
+    "subs": 3865,
     "endorsements": 12,
     "favorites": 146,
     "uniqueDownloads": 657,
@@ -2852,7 +2852,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 439,
+    "downloads": 440,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2863,7 +2863,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 370,
+    "uniqueDownloads": 371,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
