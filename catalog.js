@@ -634,7 +634,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3711,
+    "downloads": 3713,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -655,7 +655,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 2020,
+    "uniqueDownloads": 2022,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3841,
+    "subs": 3842,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1473,
@@ -1549,7 +1549,7 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11553,
+    "subs": 11554,
     "endorsements": 104,
     "favorites": 663,
     "uniqueDownloads": 6228,
@@ -2077,7 +2077,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 954,
+    "downloads": 955,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2101,10 +2101,10 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3919,
+    "subs": 3920,
     "endorsements": 12,
     "favorites": 147,
-    "uniqueDownloads": 662,
+    "uniqueDownloads": 663,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2998,7 +2998,7 @@ const catalog = [
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
     "uniqueDownloads": 262,
-    "endorsements": 3,
+    "endorsements": 4,
     "nexusStatus": "published",
     "features": [
       "God mode",
