@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3644,
+    "downloads": 3646,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -123,7 +123,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 32,
-    "uniqueDownloads": 2572,
+    "uniqueDownloads": 2574,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -2804,7 +2804,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 361,
+    "downloads": 362,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2815,7 +2815,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 230,
+    "uniqueDownloads": 231,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
