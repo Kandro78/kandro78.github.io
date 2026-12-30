@@ -20,10 +20,12 @@ if not listings.path.exists() or today not in json.loads((root/'history.json').r
 key=os.environ.pop('NEXUS_API_KEY')
 if not key:raise RuntimeError('Missing Nexus release reader secret')
 def get(path):
-    for delay in (.33,3,12):
+    for delay in (.33,3,12,45,120):
         time.sleep(delay)
         r=requests.get('https://api.nexusmods.com/v3'+path,headers={'apikey':key,'User-Agent':'K78Mods/1.0'},timeout=35,allow_redirects=False)
         if r.status_code not in (429,500,502,503,504):break
+        limits={k:v for k,v in r.headers.items() if k.lower().startswith('x-rl-') or k.lower() in ('retry-after','server')}
+        print('Nexus',r.status_code,'on',path.split('?')[0],limits,flush=True)
     r.raise_for_status()
     return r.json()['data']
 
