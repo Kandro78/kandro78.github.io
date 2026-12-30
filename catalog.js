@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3650,
+    "downloads": 3651,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -123,7 +123,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 32,
-    "uniqueDownloads": 2577,
+    "uniqueDownloads": 2578,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -152,7 +152,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2633,
+    "downloads": 2637,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -176,7 +176,7 @@ const catalog = [
     ],
     "endorsements": 38,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1343,
+    "uniqueDownloads": 1345,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -412,7 +412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1763,
+    "downloads": 1771,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -432,7 +432,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1487,
+    "uniqueDownloads": 1494,
     "features": [
       "First person",
       "Third person",
@@ -604,7 +604,7 @@ const catalog = [
       "Long item names are cut with \"...\" (full name in the info), duplicate names are numbered, and texts sit in the middle of their boxes.",
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
-    "endorsements": 19,
+    "endorsements": 20,
     "uniqueDownloads": 794,
     "features": [
       "God mode",
@@ -810,7 +810,7 @@ const catalog = [
       "Fly: hold Space to climb and Left Shift to sink, about as fast as W flies forward. Hero speed makes both faster. Fly switches off collision, so Left Shift also takes you through the ground: come back up before you turn Fly off."
     ],
     "steamOK": true,
-    "subs": 3837,
+    "subs": 3838,
     "endorsements": 24,
     "favorites": 134,
     "uniqueDownloads": 1472,
@@ -913,7 +913,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1621,
+    "subs": 1622,
     "endorsements": 42,
     "favorites": 72,
     "uniqueDownloads": 969,
@@ -1021,7 +1021,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2084,
+    "downloads": 2085,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1042,7 +1042,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 1767,
+    "uniqueDownloads": 1768,
     "features": [
       "Weapons",
       "Resources",
@@ -1139,7 +1139,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2217,
+    "downloads": 2218,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1160,10 +1160,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2039,
+    "subs": 2041,
     "endorsements": 27,
     "favorites": 144,
-    "uniqueDownloads": 1589,
+    "uniqueDownloads": 1590,
     "features": [
       "God mode",
       "Teleport",
@@ -1195,7 +1195,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6930,
+    "downloads": 6932,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1217,7 +1217,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 84,
-    "uniqueDownloads": 4640,
+    "uniqueDownloads": 4642,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1313,7 +1313,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9717,
+    "downloads": 9723,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1340,7 +1340,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 81,
     "favorites": 828,
-    "uniqueDownloads": 5981,
+    "uniqueDownloads": 5984,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1528,7 +1528,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12073,
+    "downloads": 12077,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1549,10 +1549,10 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11535,
+    "subs": 11540,
     "endorsements": 104,
     "favorites": 662,
-    "uniqueDownloads": 6222,
+    "uniqueDownloads": 6224,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1632,7 +1632,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1062,
+    "subs": 1063,
     "endorsements": 21,
     "favorites": 39,
     "uniqueDownloads": 2581,
@@ -1711,7 +1711,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11364,
+    "downloads": 11365,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1886,7 +1886,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2516,
+    "subs": 2517,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2256,
@@ -1971,7 +1971,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thesettlers4/mods/6",
     "steam": "",
     "repo": "",
-    "downloads": 59,
+    "downloads": 60,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "15436112461830-0",
@@ -1993,7 +1993,7 @@ const catalog = [
       "Fixed: at some menu sizes the text was slightly too big for its space."
     ],
     "endorsements": 0,
-    "uniqueDownloads": 51,
+    "uniqueDownloads": 52,
     "features": [
       "God mode",
       "Resources",
@@ -2037,7 +2037,7 @@ const catalog = [
     "steamOK": true,
     "subs": 2077,
     "endorsements": 23,
-    "favorites": 150,
+    "favorites": 151,
     "uniqueDownloads": 2118,
     "features": [
       "God mode",
@@ -2101,7 +2101,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3915,
+    "subs": 3914,
     "endorsements": 12,
     "favorites": 147,
     "uniqueDownloads": 662,
@@ -2350,7 +2350,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2397,
+    "downloads": 2401,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "374320",
@@ -2371,7 +2371,7 @@ const catalog = [
       "Control Target: the camera now turns with the mouse and the right stick while you control an enemy. Before, it stayed put unless you locked on or pressed the camera reset."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1755,
+    "uniqueDownloads": 1757,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2396,7 +2396,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 899,
+    "downloads": 900,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2417,7 +2417,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 737,
+    "uniqueDownloads": 738,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2447,7 +2447,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 686,
+    "downloads": 687,
     "scan": "unverified",
     "category": "Patches",
     "art": "1238040",
@@ -2466,8 +2466,8 @@ const catalog = [
       "Isabela's Contact: Isabela has her scene in the Hanged Man again as soon as she waits there after Fools Rush In, and points you to Martin. Since 1.0.0 of this patch she only had it after you had accepted Finders Keepers from Martin. This was a mistake in the patch. Reported by AleksRulet1.",
       "Install over 1.1.2 into the same folder; two files changed (plt_rdr100pt_keepers.plo, rdr111dg_martin.cnv)."
     ],
-    "endorsements": 16,
-    "uniqueDownloads": 459,
+    "endorsements": 17,
+    "uniqueDownloads": 460,
     "features": [
       "Inventory",
       "Armor",
@@ -2488,7 +2488,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4781",
     "steam": "",
     "repo": "",
-    "downloads": 428,
+    "downloads": 430,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1238040",
@@ -2509,8 +2509,8 @@ const catalog = [
       "Faster after loading a save: the menu needed about 3 seconds to find its connection to the game again, now under half a second.",
       "With the DA2 Wave Overhaul (1.2.3 or newer) installed, that mod's settings now count within a second after a load. Before, a fight right after loading could start with the settings the save was made with."
     ],
-    "endorsements": 10,
-    "uniqueDownloads": 275,
+    "endorsements": 11,
+    "uniqueDownloads": 276,
     "reviewCompatibility": true,
     "features": [
       "God mode",
@@ -2897,7 +2897,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 893,
+    "downloads": 894,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2908,7 +2908,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 693,
+    "uniqueDownloads": 694,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
