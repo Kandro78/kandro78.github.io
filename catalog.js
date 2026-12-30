@@ -634,7 +634,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3706,
+    "downloads": 3707,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -655,7 +655,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 2016,
+    "uniqueDownloads": 2017,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -686,7 +686,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2550,
+    "downloads": 2552,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -707,7 +707,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 42,
-    "uniqueDownloads": 1489,
+    "uniqueDownloads": 1491,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1314,7 +1314,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9714,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1326,7 +1326,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-30T20:39:46Z",
-      19,
+      18,
       30,
       0
     ],
@@ -1460,7 +1460,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1561,
+    "subs": 1560,
     "endorsements": 14,
     "favorites": 189,
     "uniqueDownloads": 590,
@@ -1549,7 +1549,7 @@ const catalog = [
       "New: Both Perks for companions, on the Clan tab. For every perk a companion has, Add Both also gives the other perk of the pair. It works on the companion or family member chosen as Boost Target, or on all of them at once."
     ],
     "steamOK": true,
-    "subs": 11524,
+    "subs": 11523,
     "endorsements": 104,
     "favorites": 662,
     "uniqueDownloads": 6219,
@@ -3037,7 +3037,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 50,
+    "downloads": 54,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3048,7 +3048,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 39,
+    "uniqueDownloads": 43,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
