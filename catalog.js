@@ -101,7 +101,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3646,
+    "downloads": 3648,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -123,7 +123,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 32,
-    "uniqueDownloads": 2574,
+    "uniqueDownloads": 2575,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -2132,7 +2132,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 1026,
+    "downloads": 1027,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2155,7 +2155,7 @@ const catalog = [
       "- Flamethrower and Siphon Blood have an icon and a description."
     ],
     "endorsements": 27,
-    "uniqueDownloads": 465,
+    "uniqueDownloads": 466,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2742,7 +2742,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 48,
+    "downloads": 49,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2770,7 +2770,7 @@ const catalog = [
       "Revive",
       "Translations"
     ],
-    "uniqueDownloads": 41,
+    "uniqueDownloads": 42,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2805,7 +2805,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 364,
+    "downloads": 367,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2816,7 +2816,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 233,
+    "uniqueDownloads": 234,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2853,7 +2853,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 490,
+    "downloads": 492,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2864,7 +2864,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 408,
+    "uniqueDownloads": 409,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2983,7 +2983,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 308,
+    "downloads": 311,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2994,7 +2994,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 249,
+    "uniqueDownloads": 252,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
