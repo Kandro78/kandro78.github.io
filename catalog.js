@@ -28,7 +28,7 @@ const catalog = [
       "K78 Cheat Hub 1.11.1 improves Gothic 1 Remake and brings new cheats to Kingdom Come: Deliverance and Bannerlord. It also includes everything from 1.10.0.\n\n**Gothic 1 Remake**\n- New: Hero light with radius, Full bright and Fly hyper speed, with or without the Cheat Menu mod.\n- With the Cheat Menu, the hub no longer loses the connection and switches everything off when you press a switch while the game is paused or while the game writes its answer.\n\n**Other games**\n- Kingdom Come: Deliverance adds the person in front, scaring enemies, spawning animals, hair and beard, horse and Mutt actions, more perks and stolen goods.\n- Kingdom Come: Deliverance II: Person in front skips horses and corpses, and Heal goes to the real maximum.\n- Bannerlord adds Both Perks for companions and Story Characters. The Boost Target list now works; it only showed an error before.\n- Underrail: No crime also works when the owner sees you, and End combat works with Enemies ignore you.\n- Dark Souls III: the camera turns with the mouse and right stick under Control Target.\n\n**From 1.10.0**\n- Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The hub now lists 36 games.\n- Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.\n- Choose from 17 themes, by hand, at random or by time of day or season.\n- Bannerlord adds troop amount controls and trader money.\n- Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.\n- Dark Souls III adds No Enemies, Attacks and Alter Appearance.\n- Dark Souls II adds a Give all missing option for each item category."
     ],
     "githubOK": true,
-    "githubDownloads": 526,
+    "githubDownloads": 543,
     "githubVersion": "1.11.1",
     "endorsements": 5,
     "reviewCompatibility": true,
@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3232,
+    "subs": 3234,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -143,7 +143,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2667,
+    "downloads": 2668,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1844,
+    "downloads": 1845,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1557,
+    "uniqueDownloads": 1558,
     "features": [
       "First person",
       "Third person",
@@ -482,7 +482,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/europauniversalisiv/mods/39",
     "steam": "",
     "repo": "",
-    "downloads": 262,
+    "downloads": 263,
     "scan": "cleared",
     "category": "Utilities",
     "art": "236850",
@@ -504,7 +504,7 @@ const catalog = [
       "version.dll now carries version information."
     ],
     "endorsements": 1,
-    "uniqueDownloads": 227,
+    "uniqueDownloads": 228,
     "features": [
       "Achievements"
     ]
@@ -803,7 +803,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3860,
+    "subs": 3859,
     "endorsements": 25,
     "favorites": 134,
     "uniqueDownloads": 1481,
@@ -887,7 +887,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2058,
+    "downloads": 2059,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -906,10 +906,10 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1640,
+    "subs": 1639,
     "endorsements": 42,
     "favorites": 72,
-    "uniqueDownloads": 978,
+    "uniqueDownloads": 979,
     "features": [
       "Reputation",
       "Followers",
@@ -1132,7 +1132,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2228,
+    "downloads": 2230,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1153,10 +1153,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2062,
+    "subs": 2063,
     "endorsements": 27,
     "favorites": 145,
-    "uniqueDownloads": 1598,
+    "uniqueDownloads": 1600,
     "features": [
       "God mode",
       "Teleport",
@@ -1306,7 +1306,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9827,
+    "downloads": 9833,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1327,11 +1327,11 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12927,
+    "subs": 12928,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
-    "uniqueDownloads": 6040,
+    "uniqueDownloads": 6042,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1451,7 +1451,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1589,
+    "subs": 1588,
     "endorsements": 15,
     "favorites": 195,
     "uniqueDownloads": 597,
@@ -1519,7 +1519,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12218,
+    "downloads": 12225,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1541,10 +1541,10 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11705,
+    "subs": 11709,
     "endorsements": 105,
     "favorites": 670,
-    "uniqueDownloads": 6270,
+    "uniqueDownloads": 6273,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1703,7 +1703,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11425,
+    "downloads": 11427,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1726,7 +1726,7 @@ const catalog = [
     ],
     "endorsements": 161,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4178,
+    "uniqueDownloads": 4180,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2003,7 +2003,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3323,
+    "downloads": 3328,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2030,7 +2030,7 @@ const catalog = [
     "subs": 2093,
     "endorsements": 23,
     "favorites": 151,
-    "uniqueDownloads": 2143,
+    "uniqueDownloads": 2144,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2093,7 +2093,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3979,
+    "subs": 3981,
     "endorsements": 12,
     "favorites": 148,
     "uniqueDownloads": 672,
@@ -2125,7 +2125,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 1041,
+    "downloads": 1043,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2231,7 +2231,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2142,
+    "downloads": 2143,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2253,7 +2253,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1549,
+    "uniqueDownloads": 1550,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2344,7 +2344,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2461,
+    "downloads": 2462,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2365,7 +2365,7 @@ const catalog = [
       "Control Target: the camera now turns with the mouse and the right stick while you control an enemy. Before, it stayed put unless you locked on or pressed the camera reset."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1803,
+    "uniqueDownloads": 1804,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2672,7 +2672,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7165",
     "steam": "",
     "repo": "",
-    "downloads": 391,
+    "downloads": 392,
     "scan": "cleared",
     "category": "Patches",
     "art": "47810",
@@ -2683,7 +2683,7 @@ const catalog = [
     ],
     "note": "Extract into Documents\\BioWare\\Dragon Age\\packages\\core\\override, so that the folder \"Awakening Community Patch\" is in there. To update, extract over the old version. To uninstall, delete that folder. Works with running games.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 237,
+    "uniqueDownloads": 238,
     "endorsements": 9,
     "nexusStatus": "published",
     "features": [
@@ -2800,7 +2800,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 388,
+    "downloads": 390,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2811,7 +2811,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 253,
+    "uniqueDownloads": 255,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2848,7 +2848,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 574,
+    "downloads": 576,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2859,7 +2859,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 479,
+    "uniqueDownloads": 481,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -2891,7 +2891,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 988,
+    "downloads": 991,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2902,7 +2902,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 761,
+    "uniqueDownloads": 764,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -3033,7 +3033,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 108,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
@@ -3077,37 +3077,42 @@ const catalog = [
     "key": "da2-nx4790",
     "game": "Dragon Age II",
     "title": "Dragon Age II Mod Framework - Mod Merger",
-    "version": "1.0.0",
-    "date": "2026-12-30",
+    "version": "1.2.0",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4790",
     "steam": "",
     "repo": "",
     "downloads": 8,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
       "gallery-605590393526-59609",
       "gallery-605590393526-59610"
     ],
-    "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\winmm.dll and the folder Mods. Load a save and press F6 for the mod list. Mods for the framework go into Mods, one folder each.",
+    "note": "Close the game. Unblock the ZIP if prompted. Extract into Dragon Age II so winmm.dll lands in bin_ship. Keep Mods and loadorder.txt when updating. If another loader uses winmm.dll, rename that loader to winmm.chain.dll first.",
     "reviewCompatibility": true,
     "uniqueDownloads": 7,
     "endorsements": 1,
     "nexusStatus": "published",
     "features": [
-      "Armour",
-      "Crafting",
       "Translations"
     ],
     "stamp": [
-      "2026-12-30T20:04:12Z",
+      "2026-12-31T11:55:18Z",
       3,
-      1,
+      2,
       0
     ],
     "changes": [
-      "First release."
+      "Added automatic merging for compatible compiled scripts, including small edits that still match after another mod moves code.",
+      "Added support for scripts that run extra code before or after the original, including some that call a backup copy.",
+      "Two scripts that only change constants can now keep independent edits when they disagree on one value. The later value wins and the log identifies the conflict.",
+      "Added compatibility fixes for matching files from Anarchil's Patch v0.4 and the DA2 Community Patch.",
+      "Fixed load order when text and table replacements are mixed with mod.json edits.",
+      "Improved detection of unnamed tables and duplicate scripts in ERF archives.",
+      "Fixed missing and false plot conflicts. The log now identifies conflicting creature and conversation files and distinguishes the two override folders.",
+      "Corrected F6 error counts and isolated failing key callbacks so other callbacks keep working."
     ]
   },
   {
