@@ -625,7 +625,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3733,
+    "downloads": 3734,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -1127,13 +1127,13 @@ const catalog = [
     "key": "kenshi-2270",
     "game": "Kenshi",
     "title": "Cheat Menu",
-    "version": "2.0.1",
-    "date": "2026-12-25",
+    "version": "2.0.2",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
     "downloads": 2230,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
     "shots": [
@@ -1144,13 +1144,14 @@ const catalog = [
     "note": "Extract into the Kenshi\\mods folder (ends up in mods\\CheatMenu), then tick CheatMenu in the launcher's Mods tab. Requires RE_Kenshi.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-25T01:06:57Z",
+      "2026-12-31T12:22:08Z",
       13,
-      39,
+      41,
       0
     ],
     "changes": [
-      "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
+      "Restore limbs: restored limbs get their full max health back (it stayed at 5); press it once more for limbs restored earlier",
+      "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
     "subs": 2063,
@@ -1176,7 +1177,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798160828,
+    "steamUpdated": 1798719736,
     "reviewCompatibility": true
   },
   {
@@ -1349,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12933,
+    "subs": 12935,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1473,7 +1474,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1588,
+    "subs": 1589,
     "endorsements": 15,
     "favorites": 195,
     "uniqueDownloads": 597,
@@ -1562,7 +1563,7 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11719,
+    "subs": 11720,
     "endorsements": 105,
     "favorites": 671,
     "uniqueDownloads": 6273,
@@ -2090,7 +2091,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
-    "downloads": 967,
+    "downloads": 968,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
@@ -2117,7 +2118,7 @@ const catalog = [
     "subs": 3981,
     "endorsements": 12,
     "favorites": 148,
-    "uniqueDownloads": 672,
+    "uniqueDownloads": 673,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2999,7 +3000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 380,
+    "downloads": 383,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3010,7 +3011,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 309,
+    "uniqueDownloads": 312,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3053,7 +3054,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 110,
+    "downloads": 112,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3064,7 +3065,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 83,
+    "uniqueDownloads": 84,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
