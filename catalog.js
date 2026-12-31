@@ -1189,7 +1189,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6990,
+    "downloads": 6992,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1227,7 +1227,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 84,
-    "uniqueDownloads": 4669,
+    "uniqueDownloads": 4670,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12976,
+    "subs": 12977,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 836,
@@ -1542,7 +1542,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12273,
+    "downloads": 12275,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
@@ -1563,10 +1563,10 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11780,
+    "subs": 11781,
     "endorsements": 105,
     "favorites": 678,
-    "uniqueDownloads": 6287,
+    "uniqueDownloads": 6288,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1834,7 +1834,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/slaythespire2/mods/1568",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825540801",
     "repo": "",
-    "downloads": 1406,
+    "downloads": 1407,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "2868840",
@@ -1859,7 +1859,7 @@ const catalog = [
     "subs": 490,
     "endorsements": 10,
     "favorites": 62,
-    "uniqueDownloads": 1164,
+    "uniqueDownloads": 1165,
     "features": [
       "Inventory",
       "Gold",
@@ -2250,7 +2250,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2149,
+    "downloads": 2150,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2272,7 +2272,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1554,
+    "uniqueDownloads": 1555,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2409,7 +2409,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 943,
+    "downloads": 946,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2430,7 +2430,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 772,
+    "uniqueDownloads": 775,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2598,13 +2598,13 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.4.1",
-    "date": "2026-12-29",
+    "version": "0.4.2",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
     "downloads": 428,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2615,17 +2615,14 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T22:44:47Z",
+      "2026-12-31T15:29:52Z",
       7,
-      7,
+      8,
       0
     ],
     "changes": [
-      "New: Delete on the Items tab discards the selected item, also spells and other items you can't sell. Press it twice to confirm. Quantity sets how many go from a stack; duplicates go one by one.",
-      "Equipped items, socketed runes and items with runes in them can't be discarded.",
-      "The Items tab counts every copy you carry. Before, a duplicate spell still showed as x1.",
-      "The INS and DEL key hints show only on the Items tab, where the keys work.",
-      "Give All Shown adds the items bit by bit and shows its progress. Before, a long list such as All Items froze the game for a while."
+      "Fixed: Vigor Gain now works in Umbral. The game's own Umbral bonus (x1.10 up to x3.00) replaced your setting; now both are multiplied, so x3 gives x3.30 up to x9.00.",
+      "Setting Vigor Gain back to x1 or using Reset All in Umbral leaves the game's Umbral bonus in place."
     ],
     "endorsements": 3,
     "uniqueDownloads": 326,
