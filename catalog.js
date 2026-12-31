@@ -1460,7 +1460,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1565,
+    "subs": 1566,
     "endorsements": 15,
     "favorites": 191,
     "uniqueDownloads": 591,
@@ -1550,7 +1550,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11565,
+    "subs": 11566,
     "endorsements": 104,
     "favorites": 664,
     "uniqueDownloads": 6234,
@@ -2013,7 +2013,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
     "downloads": 3281,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
     "shots": [
@@ -2135,7 +2135,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 1034,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
     "shots": [
@@ -2354,7 +2354,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 2412,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
     "shots": [
@@ -2451,7 +2451,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 692,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
     "shots": [
@@ -2809,7 +2809,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 369,
+    "downloads": 371,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2820,7 +2820,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 236,
+    "uniqueDownloads": 237,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2857,7 +2857,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 512,
+    "downloads": 513,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2868,7 +2868,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 423,
+    "uniqueDownloads": 424,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2956,7 +2956,7 @@ const catalog = [
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\xinput1_3.dll and packages\\core\\override\\DA2 Wave Overhaul. Load a save and press F7.",
     "reviewCompatibility": true,
     "uniqueDownloads": 22,
-    "endorsements": 0,
+    "endorsements": 1,
     "nexusStatus": "published",
     "features": [
       "Experience",
@@ -2987,7 +2987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 327,
+    "downloads": 329,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2998,7 +2998,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 265,
+    "uniqueDownloads": 267,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
@@ -3041,8 +3041,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 65,
-    "scan": "unverified",
+    "downloads": 66,
+    "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
@@ -3069,7 +3069,7 @@ const catalog = [
     ],
     "stamp": [
       "2026-12-30T23:55:39Z",
-      15,
+      13,
       3,
       0
     ],
@@ -3087,7 +3087,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 4,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
@@ -3097,7 +3097,7 @@ const catalog = [
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\winmm.dll and the folder Mods. Load a save and press F6 for the mod list. Mods for the framework go into Mods, one folder each.",
     "reviewCompatibility": true,
     "uniqueDownloads": 4,
-    "endorsements": 0,
+    "endorsements": 1,
     "nexusStatus": "published",
     "features": [
       "Armour",
@@ -3115,4 +3115,4 @@ const catalog = [
     ]
   }
 ];
-const checked = "2026-12-30";
+const checked = "2026-12-31";
