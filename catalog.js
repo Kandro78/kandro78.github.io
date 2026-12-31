@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3235,
+    "subs": 3236,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12954,
+    "subs": 12955,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 836,
