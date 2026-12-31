@@ -1841,7 +1841,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 489,
+    "subs": 490,
     "endorsements": 10,
     "favorites": 62,
     "uniqueDownloads": 1165,
@@ -1885,7 +1885,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2536,
+    "subs": 2537,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2268,
