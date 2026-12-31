@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3239,
+    "subs": 3238,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -1184,7 +1184,7 @@ const catalog = [
     "key": "kcd1-cheatmenu",
     "game": "Kingdom Come: Deliverance",
     "title": "Cheat Menu",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
@@ -1201,29 +1201,14 @@ const catalog = [
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T12:01:20Z",
+      "2026-12-31T15:32:48Z",
       11,
-      11,
+      12,
       0
     ],
     "changes": [
-      "Balance tab (new): Damage Dealt, Damage Taken, XP Gain, Stamina Regen, Hunger & Fatigue, Trader Prices, Stealth and Movement Speed, each easier or harder than the normal game. OFF is the normal game.",
-      "Balance tab: 6 presets (Vanilla, Story, Power Fantasy, Hard, Brutal, Fast Progress) and 3 slots for your own. The damage levels and the faster learning cheat from the old version moved here.",
-      "Search & Favorites (new): find any cheat by typing part of its name (Search button or the / key, which is - on a German keyboard), and pin the ones you use most with F.",
-      "Item Browser: search with the magnifying glass, a button for the amount (1 to 100), and a Mods tab for items added by other mods.",
-      "Interactive Map (new): the game's own map with Henry, his horse, Mutt, towns and places. Click a spot twice to teleport there. You can save your own spots.",
-      "Henry tab: No Fall Damage, Individual Perks, Reset Perks, Next Hairstyle and Next Beard.",
-      "Henry tab, Single Skills page: Learn All Recipes, Learn All Books (their skill XP), and Remove Hardcore Perks.",
-      "Items tab: open Henry's trunk from anywhere, and clear the stolen mark from everything he carries.",
-      "NPCs tab: heal, knock out, kill or befriend the person in front of you, and change the outfit of twelve story characters.",
-      "NPCs tab: Soldiers & Horses in the colours of four towns, Skirmish, Scare Enemies, and boars and stags to hunt.",
-      "NPCs tab: summon and restore your horse and Mutt, and wash both.",
-      "Free Repairs and Free Indulgence.",
-      "Controls: Shift + click steps a level back, Delete resets it, and buttons that can't be undone need a second click. The menu opens on the tab you used last and shows how many cheats are on in each tab.",
-      "Controls: with the menu open you can use a controller (D-pad or left stick, A, B, X, LB/RB). Not tested on a real controller yet.",
-      "Fixed: the menu listened to the map even when no map cheat was on. This may have caused a rare crash when opening the map; the cause isn't confirmed.",
-      "Settings saved by 1.18.1 are kept.",
-      "The previous version 1.18.1 is under Old files if you run into a problem."
+      "New: Reset NPC Routines (World tab, Time & Weather). People within 80 m start their daily schedule over, for those who stay in bed after time was stopped or skipped.",
+      "Fixed: +1 Hour and Skip to Morning now also update the game's own quest timers, as the 06:00 to 00:00 buttons already did."
     ],
     "reviewCompatibility": true,
     "endorsements": 84,
@@ -1563,7 +1548,7 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11781,
+    "subs": 11785,
     "endorsements": 105,
     "favorites": 678,
     "uniqueDownloads": 6288,
@@ -1856,7 +1841,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 490,
+    "subs": 489,
     "endorsements": 10,
     "favorites": 62,
     "uniqueDownloads": 1165,
@@ -2112,7 +2097,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 3997,
+    "subs": 3999,
     "endorsements": 12,
     "favorites": 148,
     "uniqueDownloads": 675,
