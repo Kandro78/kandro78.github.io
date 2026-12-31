@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12955,
+    "subs": 12954,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 836,
@@ -1563,7 +1563,7 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11765,
+    "subs": 11768,
     "endorsements": 105,
     "favorites": 675,
     "uniqueDownloads": 6286,
@@ -2049,7 +2049,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2105,
+    "subs": 2104,
     "endorsements": 23,
     "favorites": 151,
     "uniqueDownloads": 2147,
@@ -2112,7 +2112,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 3987,
+    "subs": 3988,
     "endorsements": 12,
     "favorites": 148,
     "uniqueDownloads": 674,
