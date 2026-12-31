@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3231,
+    "subs": 3232,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -113,7 +113,7 @@ const catalog = [
       "- Fixed: pressing F8 in the pause menu froze the game.",
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
-    "endorsements": 32,
+    "endorsements": 33,
     "uniqueDownloads": 2591,
     "features": [
       "God mode",
@@ -194,7 +194,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
     "steam": "",
     "repo": "",
-    "downloads": 454,
+    "downloads": 455,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "976620",
@@ -217,7 +217,7 @@ const catalog = [
       "The Settings tab now shows a menu key you set by hand in the INI. Before, it said F8."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 342,
+    "uniqueDownloads": 343,
     "features": [
       "Unlimited health",
       "Inventory",
@@ -1327,7 +1327,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12925,
+    "subs": 12927,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1541,7 +1541,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11704,
+    "subs": 11705,
     "endorsements": 105,
     "favorites": 670,
     "uniqueDownloads": 6270,
@@ -2093,9 +2093,9 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3978,
+    "subs": 3979,
     "endorsements": 12,
-    "favorites": 147,
+    "favorites": 148,
     "uniqueDownloads": 672,
     "features": [
       "God mode",
@@ -3027,13 +3027,13 @@ const catalog = [
     "key": "n1216-nx262",
     "game": "BioShock",
     "title": "BioShock Legacy Edition Unofficial Patch and QoL",
-    "version": "1.1.0",
-    "date": "2026-12-30",
+    "version": "1.1.1",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 106,
-    "scan": "cleared",
+    "downloads": 108,
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
@@ -3059,13 +3059,18 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-30T23:55:39Z",
+      "2026-12-31T11:42:20Z",
       13,
-      3,
+      4,
       0
     ],
     "changes": [
-      "Added a hotkey that hides the gameplay HUD and brings it back. It is F10 by default and can be changed under Controls, Hide HUD Hotkey."
+      "Fixed: Auto-Aim on a controller stayed off after restarting the game, because BioShock saved the mod's mouse setting as your own. It comes back by itself with this update. If you play with a controller and want Auto-Aim off, switch it off once more under Customize Controls in the game's options.",
+      "Fixed: Loot and Object Highlight Glow now switches the golden shimmer on and off. Before, the option did nothing.",
+      "Fixed: choosing an Anisotropic Filter level in the game's Graphics Options now works. The mod's 16x option turns itself off when you pick another level, and no restart is needed.",
+      "Fixed: switching Auto-Aim on under Customize Controls in the game's options now sticks. The mod's Disable PC Auto-Aim option turns itself off when you do.",
+      "Fixed: Disable PC Auto-Aim and Tutorial and Hint Popups now take effect right away instead of after the next level load.",
+      "Fixed: options changed in the mod's menu while paused (Auto-Aim, Quest Arrow, glow, tutorial popups, Vita-Chambers) are no longer undone when you press Apply on one of the game's options pages."
     ]
   },
   {
