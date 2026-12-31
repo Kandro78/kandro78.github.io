@@ -1327,7 +1327,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12928,
+    "subs": 12931,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1541,7 +1541,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11709,
+    "subs": 11710,
     "endorsements": 105,
     "favorites": 670,
     "uniqueDownloads": 6273,
@@ -1624,7 +1624,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1064,
+    "subs": 1065,
     "endorsements": 21,
     "favorites": 39,
     "uniqueDownloads": 2596,
@@ -3146,6 +3146,52 @@ const catalog = [
       0
     ],
     "changes": []
+  },
+  {
+    "key": "n4853-nx133",
+    "game": "BioShock 2",
+    "title": "BioShock 2 Legacy Edition Unofficial Patch and QoL",
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "nexus": "https://www.nexusmods.com/bioshock2/mods/133",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Patches",
+    "art": "gallery-20843476287621-1153",
+    "shots": [
+      "gallery-20843476287621-1153",
+      "gallery-20843476287621-1154",
+      "gallery-20843476287621-1155"
+    ],
+    "note": "For BioShock 2: Legacy Edition. Extract dinput8.dll into BioShock 2 Remastered\\Build\\Final\\ beside Bioshock2HD.exe. Open the menu with F9, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [
+      "Weapons",
+      "Achievements",
+      "Difficulty",
+      "Movement speed",
+      "First person",
+      "Research",
+      "Hotkeys",
+      "Translations",
+      "Bug fixes"
+    ],
+    "stamp": [
+      "2026-12-31T11:56:58Z",
+      11,
+      1,
+      0
+    ],
+    "changes": [
+      "Initial release v1.0.0 for BioShock 2: Legacy Edition (v1.0.29853).",
+      "Engine, high-FPS, physics, and D3D11 fixes (on by default): uncapped 60 Hz viewmodels and skeletal animations, 1:1 Havok physics stepping up to 240 Hz, Speargun wall-pin preservation and 180 km/h ragdoll death-launch cap, restored D3D11 multithreaded renderer with deferred-context Bink video crash fix, double-buffered DXGI Flip-Model swapchain, 30 Hz dynamic light flicker/strobe pacer, 512 MB streaming cache, 1024 MB texture streaming pool, 16 MB level-save cap, 32 MB pre-save/load purge, clean-save guard with 3 rotating .bak backups, crash-safe INI flushing, rebound Little Sister harvest Use key sync, disconnected XInput polling backoff, 256 FMOD channels and 16/256 KB audio streams, and 2-digit/3-digit Medkit and EVE HUD dial fit.",
+      "In-game Art Deco QoL menu (F9, Pause screen Unofficial Patch plaque, L3+R3, or upmenu console command) localized in all 9 Legacy Edition languages with 5 Playstyle Presets, 3 custom slots, live / search, Pinned Favorites, and 77 non-duplicative options across Fixes, Graphics, Controls, Audio, and Gameplay (all gameplay and balance tweaks default to vanilla)."
+    ]
   }
 ];
 const checked = "2026-12-31";
