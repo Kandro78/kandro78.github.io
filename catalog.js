@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1846,
+    "downloads": 1847,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1559,
+    "uniqueDownloads": 1560,
     "features": [
       "First person",
       "Third person",
@@ -887,7 +887,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2059,
+    "downloads": 2060,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -909,7 +909,7 @@ const catalog = [
     "subs": 1643,
     "endorsements": 42,
     "favorites": 72,
-    "uniqueDownloads": 979,
+    "uniqueDownloads": 980,
     "features": [
       "Reputation",
       "Followers",
@@ -1291,7 +1291,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 617,
+    "downloads": 618,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1312,7 +1312,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 18,
-    "uniqueDownloads": 499,
+    "uniqueDownloads": 500,
     "features": [
       "Inventory",
       "First person",
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12935,
+    "subs": 12936,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -2086,13 +2086,13 @@ const catalog = [
     "key": "tww3-cheatmenu",
     "game": "Total War: WARHAMMER III",
     "title": "Cheat Menu",
-    "version": "2.0.4",
-    "date": "2026-12-29",
+    "version": "2.0.5",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/totalwarwarhammer3/mods/424",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
     "downloads": 968,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1142710",
     "shots": [
@@ -2103,16 +2103,13 @@ const catalog = [
     "note": "The cheat menu pack. Extract into the game's data folder or install with Vortex, then enable it in the launcher.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-29T13:29:32Z",
+      "2026-12-31T12:24:12Z",
       18,
-      15,
+      16,
       0
     ],
     "changes": [
-      "Units tab: added the eight Grudge Settler units of the Dwarfs. Reported by San-Kyu.",
-      "Fixed ten units the menu listed but could not add: War Hydra, Steam Tank, Khemrian Warsphinx, Exalted Flamer of Tzeentch, Peasant Mob, Kossovite Dervishes, Cold One Spear-Riders, Lava Arachnarok Spider, Norscan Ice Wolves and Marauder Ice Wolf Chariots.",
-      "Fixed the same for the Regiment of Renown The Emperor's Wrath (Steam Tank).",
-      "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
+      "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
     "subs": 3981,
@@ -2135,7 +2132,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798550977,
+    "steamUpdated": 1798719857,
     "reviewCompatibility": true
   },
   {
@@ -2147,7 +2144,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 1045,
+    "downloads": 1046,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2772,7 +2769,7 @@ const catalog = [
     "reviewCompatibility": true,
     "steamApp": "1297900",
     "steamOK": true,
-    "subs": 27,
+    "subs": 28,
     "favorites": 3,
     "steamUpdated": 1798401541,
     "features": [
@@ -2870,7 +2867,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 582,
+    "downloads": 586,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2881,7 +2878,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 483,
+    "uniqueDownloads": 486,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
