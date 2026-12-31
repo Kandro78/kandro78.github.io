@@ -730,7 +730,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2554,
+    "downloads": 2555,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -1474,7 +1474,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1593,
+    "subs": 1592,
     "endorsements": 15,
     "favorites": 196,
     "uniqueDownloads": 597,
@@ -1563,7 +1563,7 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11749,
+    "subs": 11750,
     "endorsements": 105,
     "favorites": 674,
     "uniqueDownloads": 6279,
@@ -1624,7 +1624,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3090,
+    "downloads": 3091,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1649,7 +1649,7 @@ const catalog = [
     "subs": 1065,
     "endorsements": 21,
     "favorites": 40,
-    "uniqueDownloads": 2596,
+    "uniqueDownloads": 2597,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2997,7 +2997,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 389,
+    "downloads": 391,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3008,7 +3008,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 317,
+    "uniqueDownloads": 319,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3051,7 +3051,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 114,
+    "downloads": 116,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3062,7 +3062,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 86,
+    "uniqueDownloads": 87,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -3170,13 +3170,13 @@ const catalog = [
     "key": "n4853-nx133",
     "game": "BioShock 2",
     "title": "BioShock 2 Legacy Edition Unofficial Patch and QoL",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/bioshock2/mods/133",
     "steam": "",
     "repo": "",
     "downloads": 3,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
     "shots": [
@@ -3201,15 +3201,16 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-31T11:56:58Z",
+      "2026-12-31T13:42:56Z",
       11,
-      1,
+      2,
       0
     ],
     "changes": [
-      "Initial release v1.0.0 for BioShock 2: Legacy Edition (v1.0.29853).",
-      "Engine, high-FPS, physics, and D3D11 fixes (on by default): uncapped 60 Hz viewmodels and skeletal animations, 1:1 Havok physics stepping up to 240 Hz, Speargun wall-pin preservation and 180 km/h ragdoll death-launch cap, restored D3D11 multithreaded renderer with deferred-context Bink video crash fix, double-buffered DXGI Flip-Model swapchain, 30 Hz dynamic light flicker/strobe pacer, 512 MB streaming cache, 1024 MB texture streaming pool, 16 MB level-save cap, 32 MB pre-save/load purge, clean-save guard with 3 rotating .bak backups, crash-safe INI flushing, rebound Little Sister harvest Use key sync, disconnected XInput polling backoff, 256 FMOD channels and 16/256 KB audio streams, and 2-digit/3-digit Medkit and EVE HUD dial fit.",
-      "In-game Art Deco QoL menu (F9, Pause screen Unofficial Patch plaque, L3+R3, or upmenu console command) localized in all 9 Legacy Edition languages with 5 Playstyle Presets, 3 custom slots, live / search, Pinned Favorites, and 77 non-duplicative options across Fixes, Graphics, Controls, Audio, and Gameplay (all gameplay and balance tweaks default to vanilla)."
+      "Added Dynamic Shadow Resolution (256 Vanilla, 512, 1024 default fix, 2048) to the Graphics tab in all 9 languages, raising character and Splicer dynamic shadow maps (MinShadowRes, MaxShadowRes, ScreenToShadowRes) above vanilla's 256px cap.",
+      "Fixed 21:9 and 32:9 Ultrawide HUD Layout so gameswf widens the HUD visible stage rectangle without stretching gauges or removing 16:9 pillarbox bars from Pause, Map, or Hacking screens, and separated HUDPC and HUDRadial state slots from PausePC.swf so Pause never affects crosshair scaling.",
+      "Improved Disable PC Auto-Aim on Mouse, 16x Anisotropic Filtering, and Fine Mouse Sensitivity sync with BioShock 2's native Options: controller Auto-Aim now survives game restarts (persisted via GameAutoAim in Bioshock2UnofficialPatch.ini) and mirrors live onto UGamepadPlayerInput when switching between mouse and controller mid-level, 16x Anisotropic Filtering applies live via UBioRenderDevice::SetAnisotropy, and UPCOptionsData stays aligned without overwriting pending changes before you click Accept.",
+      "Hardened F10 and WM_SYSKEYUP input handling so binding F10 to a mod hotkey or releasing system keys while the menu is open never triggers a Windows menu-bar focus freeze."
     ]
   }
 ];
