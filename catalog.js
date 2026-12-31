@@ -412,7 +412,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1826,
+    "downloads": 1827,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -432,7 +432,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1540,
+    "uniqueDownloads": 1541,
     "features": [
       "First person",
       "Third person",
@@ -634,7 +634,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout4/mods/110913",
     "steam": "",
     "repo": "",
-    "downloads": 3728,
+    "downloads": 3729,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "377160",
@@ -655,7 +655,7 @@ const catalog = [
       "Fix: closing the menu while the Search or Amount field had focus left the game in typing mode, so your character could not move afterwards. The menu now hands the keys back to the game when it closes."
     ],
     "endorsements": 74,
-    "uniqueDownloads": 2036,
+    "uniqueDownloads": 2037,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -739,7 +739,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2538,
+    "downloads": 2539,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -771,7 +771,7 @@ const catalog = [
     "subs": null,
     "endorsements": 45,
     "favorites": null,
-    "uniqueDownloads": 2045,
+    "uniqueDownloads": 2046,
     "features": [
       "Weapons",
       "Quests",
@@ -894,7 +894,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2053,
+    "downloads": 2054,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -916,7 +916,7 @@ const catalog = [
     "subs": 1631,
     "endorsements": 42,
     "favorites": 72,
-    "uniqueDownloads": 976,
+    "uniqueDownloads": 977,
     "features": [
       "Reputation",
       "Followers",
@@ -1060,7 +1060,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1521,
+    "downloads": 1524,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1082,7 +1082,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 21,
-    "uniqueDownloads": 1304,
+    "uniqueDownloads": 1306,
     "features": [
       "Weapons",
       "Gold",
@@ -1139,7 +1139,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2226,
+    "downloads": 2227,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
@@ -1160,10 +1160,10 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2059,
+    "subs": 2058,
     "endorsements": 27,
     "favorites": 145,
-    "uniqueDownloads": 1596,
+    "uniqueDownloads": 1597,
     "features": [
       "God mode",
       "Teleport",
@@ -1195,7 +1195,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6952,
+    "downloads": 6953,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1246,7 +1246,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 452,
+    "downloads": 453,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -1263,7 +1263,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 13,
-    "uniqueDownloads": 411,
+    "uniqueDownloads": 412,
     "features": []
   },
   {
@@ -1275,7 +1275,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2509",
     "steam": "",
     "repo": "",
-    "downloads": 615,
+    "downloads": 617,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "379430",
@@ -1296,7 +1296,7 @@ const catalog = [
       "Centre dot comes back as an aiming mark while a weapon is drawn (best in the over-the-shoulder view: tap H)"
     ],
     "endorsements": 17,
-    "uniqueDownloads": 497,
+    "uniqueDownloads": 499,
     "features": [
       "Inventory",
       "First person",
@@ -1336,7 +1336,7 @@ const catalog = [
       "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
-    "subs": 12876,
+    "subs": 12886,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 831,
@@ -1460,9 +1460,9 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1574,
+    "subs": 1575,
     "endorsements": 15,
-    "favorites": 193,
+    "favorites": 194,
     "uniqueDownloads": 592,
     "features": [
       "Inventory",
@@ -1550,7 +1550,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11634,
+    "subs": 11644,
     "endorsements": 105,
     "favorites": 668,
     "uniqueDownloads": 6258,
@@ -1611,7 +1611,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3085,
+    "downloads": 3086,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1633,10 +1633,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1063,
+    "subs": 1064,
     "endorsements": 21,
     "favorites": 39,
-    "uniqueDownloads": 2592,
+    "uniqueDownloads": 2593,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1712,7 +1712,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11409,
+    "downloads": 11411,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1735,7 +1735,7 @@ const catalog = [
     ],
     "endorsements": 161,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4166,
+    "uniqueDownloads": 4167,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1843,7 +1843,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 486,
+    "subs": 485,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1161,
@@ -1887,7 +1887,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2531,
+    "subs": 2532,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2265,
@@ -2012,7 +2012,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3313,
+    "downloads": 3314,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2036,7 +2036,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2084,
+    "subs": 2087,
     "endorsements": 23,
     "favorites": 151,
     "uniqueDownloads": 2140,
@@ -2158,7 +2158,7 @@ const catalog = [
       "Go to a parked vehicle puts you on a free tile beside it, no longer on the vehicle itself (for example on open water).",
       "Sandbox, Camera > You works when the game's Follow Player option is off."
     ],
-    "endorsements": 27,
+    "endorsements": 28,
     "uniqueDownloads": 471,
     "features": [
       "God mode",
@@ -2240,7 +2240,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2137,
+    "downloads": 2139,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2262,7 +2262,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 15,
-    "uniqueDownloads": 1545,
+    "uniqueDownloads": 1546,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2287,7 +2287,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1714,
+    "downloads": 1716,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2312,7 +2312,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 999,
+    "uniqueDownloads": 1000,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2353,7 +2353,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2446,
+    "downloads": 2448,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2374,7 +2374,7 @@ const catalog = [
       "Control Target: the camera now turns with the mouse and the right stick while you control an enemy. Before, it stayed put unless you locked on or pressed the camera reset."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1793,
+    "uniqueDownloads": 1794,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2857,7 +2857,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 550,
+    "downloads": 552,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2868,7 +2868,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 454,
+    "uniqueDownloads": 460,
     "endorsements": 7,
     "nexusStatus": "published",
     "features": [
@@ -2900,7 +2900,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 968,
+    "downloads": 969,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2987,7 +2987,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 354,
+    "downloads": 365,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2998,7 +2998,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 289,
+    "uniqueDownloads": 297,
     "endorsements": 4,
     "nexusStatus": "published",
     "features": [
@@ -3041,7 +3041,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 88,
+    "downloads": 92,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3052,7 +3052,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 70,
+    "uniqueDownloads": 73,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
