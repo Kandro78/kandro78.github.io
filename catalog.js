@@ -3,39 +3,30 @@ const catalog = [
     "key": "k78-cheathub",
     "game": "Windows 10 and 11",
     "title": "K78 Cheat Hub",
-    "version": "1.10.0",
-    "date": "2026-12-30",
+    "version": "1.11.1",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 365,
-    "scan": "quarantined",
+    "scan": "unverified",
     "category": "Trainer",
     "art": "0",
     "shots": [
       "gallery-9856949946989-8395",
-      "gallery-9856949946989-8396"
+      "gallery-9856949946989-8396",
+      "gallery-9856949946989-9321"
     ],
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-30T01:40:43Z",
+      "2026-12-31T11:02:06Z",
       3,
-      7,
+      8,
       6
     ],
     "changes": [
-      "K78 Cheat Hub 1.10.0 adds four games and a new theme picker.",
-      "Games",
-      "Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The Hub now supports 36 games.",
-      "Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.",
-      "Appearance",
-      "Choose from 17 themes, mark favorites and pause animated effects.",
-      "Select themes manually, randomly at launch, by time of day or season.",
-      "Game updates",
-      "Bannerlord adds troop amount controls and trader money.",
-      "Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.",
-      "Dark Souls II adds a Give all missing option for each item category."
+      "K78 Cheat Hub 1.11.1 improves Gothic 1 Remake and brings new cheats to Kingdom Come: Deliverance and Bannerlord. It also includes everything from 1.10.0.\n\n**Gothic 1 Remake**\n- New: Hero light with radius, Full bright and Fly hyper speed, with or without the Cheat Menu mod.\n- With the Cheat Menu, the hub no longer loses the connection and switches everything off when you press a switch while the game is paused or while the game writes its answer.\n\n**Other games**\n- Kingdom Come: Deliverance adds the person in front, scaring enemies, spawning animals, hair and beard, horse and Mutt actions, more perks and stolen goods.\n- Kingdom Come: Deliverance II: Person in front skips horses and corpses, and Heal goes to the real maximum.\n- Bannerlord adds Both Perks for companions and Story Characters. The Boost Target list now works; it only showed an error before.\n- Underrail: No crime also works when the owner sees you, and End combat works with Enemies ignore you.\n- Dark Souls III: the camera turns with the mouse and right stick under Control Target.\n\n**From 1.10.0**\n- Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The hub now lists 36 games.\n- Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.\n- Choose from 17 themes, by hand, at random or by time of day or season.\n- Bannerlord adds troop amount controls and trader money.\n- Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.\n- Dark Souls III adds No Enemies, Attacks and Alter Appearance.\n- Dark Souls II adds a Give all missing option for each item category."
     ],
     "githubOK": true,
     "githubDownloads": 524,
@@ -47,6 +38,7 @@ const catalog = [
       "Teleport",
       "Waypoints",
       "Interactive map",
+      "Time of day",
       "Hotkeys",
       "Translations"
     ]
@@ -790,19 +782,19 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
     "downloads": 2185,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
     "shots": [
+      "gallery-31658203939477-4170",
       "gallery-31658203939477-4171",
-      "gallery-31658203939477-4172",
-      "gallery-31658203939477-4173"
+      "gallery-31658203939477-4172"
     ],
     "note": "For Gothic 1 Remake 1.1 or later, without UE4SS. Extract into the game folder containing G1R so you get G1R\\Mods\\Kandro78-G1RCheatMenu. In Steam, open the Mod Management UI, tick G1R Cheat Menu and click Start Game.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-31T11:00:21Z",
-      12,
+      14,
       26,
       0
     ],
@@ -954,7 +946,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 277,
+    "subs": 278,
     "endorsements": null,
     "favorites": 21,
     "uniqueDownloads": null,
@@ -1162,7 +1154,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2063,
+    "subs": 2061,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1598,
@@ -2104,7 +2096,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3973,
+    "subs": 3974,
     "endorsements": 12,
     "favorites": 147,
     "uniqueDownloads": 672,
@@ -2748,7 +2740,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
-    "downloads": 52,
+    "downloads": 53,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1297900",
@@ -2776,7 +2768,7 @@ const catalog = [
       "Revive",
       "Translations"
     ],
-    "uniqueDownloads": 45,
+    "uniqueDownloads": 46,
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
@@ -2859,7 +2851,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 571,
+    "downloads": 573,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2870,7 +2862,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 477,
+    "uniqueDownloads": 479,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -2989,7 +2981,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 375,
+    "downloads": 376,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3000,7 +2992,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 304,
+    "uniqueDownloads": 305,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3043,7 +3035,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 105,
+    "downloads": 106,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
