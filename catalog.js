@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3229,
+    "subs": 3230,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -730,7 +730,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2546,
+    "downloads": 2549,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -762,7 +762,7 @@ const catalog = [
     "subs": null,
     "endorsements": 45,
     "favorites": null,
-    "uniqueDownloads": 2051,
+    "uniqueDownloads": 2053,
     "features": [
       "Weapons",
       "Quests",
@@ -1153,7 +1153,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2061,
+    "subs": 2062,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1598,
@@ -1307,7 +1307,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9824,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1319,7 +1319,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2026-12-31T11:18:00Z",
-      19,
+      18,
       31,
       0
     ],
@@ -1775,7 +1775,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 721,
+    "downloads": 722,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1795,7 +1795,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 633,
+    "uniqueDownloads": 634,
     "features": [
       "First person",
       "Jump height",
