@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3241,
+    "subs": 3240,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -1154,7 +1154,7 @@ const catalog = [
       "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
-    "subs": 2081,
+    "subs": 2080,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1607,
@@ -1335,7 +1335,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 13043,
+    "subs": 13044,
     "reviewCompatibility": true,
     "endorsements": 83,
     "favorites": 839,
