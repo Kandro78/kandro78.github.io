@@ -143,7 +143,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2668,
+    "downloads": 2669,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -167,7 +167,7 @@ const catalog = [
     ],
     "endorsements": 38,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1351,
+    "uniqueDownloads": 1352,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1845,
+    "downloads": 1846,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1558,
+    "uniqueDownloads": 1559,
     "features": [
       "First person",
       "Third person",
@@ -569,7 +569,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 1066,
+    "downloads": 1067,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -596,7 +596,7 @@ const catalog = [
       "The \"Cheat Menu\" entry in the pause menu uses the pause menu's colour and its box fits the label."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 800,
+    "uniqueDownloads": 801,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -780,7 +780,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
-    "downloads": 2185,
+    "downloads": 2186,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1297900",
@@ -906,7 +906,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1640,
+    "subs": 1641,
     "endorsements": 42,
     "favorites": 72,
     "uniqueDownloads": 979,
@@ -1189,19 +1189,19 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 6965,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
     "shots": [
-      "gallery-9869834848630-15610",
-      "gallery-9869834848630-15477",
-      "gallery-9869834848630-15478"
+      "gallery-9869834848630-16237",
+      "gallery-9869834848630-16238",
+      "gallery-9869834848630-16239"
     ],
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-31T12:01:20Z",
-      10,
+      11,
       11,
       0
     ],
@@ -1261,7 +1261,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2423",
     "steam": "",
     "repo": "",
-    "downloads": 453,
+    "downloads": 454,
     "scan": "cleared",
     "category": "Utilities",
     "art": "379430",
@@ -1278,7 +1278,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 13,
-    "uniqueDownloads": 412,
+    "uniqueDownloads": 413,
     "features": []
   },
   {
@@ -1563,9 +1563,9 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11712,
+    "subs": 11713,
     "endorsements": 105,
-    "favorites": 670,
+    "favorites": 671,
     "uniqueDownloads": 6273,
     "features": [
       "God mode",
@@ -1624,7 +1624,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3089,
+    "downloads": 3090,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -2025,7 +2025,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3328,
+    "downloads": 3329,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2049,10 +2049,10 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2093,
+    "subs": 2094,
     "endorsements": 23,
     "favorites": 151,
-    "uniqueDownloads": 2144,
+    "uniqueDownloads": 2145,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2147,7 +2147,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 1043,
+    "downloads": 1045,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2172,7 +2172,7 @@ const catalog = [
       "Sandbox, Camera > You works when the game's Follow Player option is off."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 472,
+    "uniqueDownloads": 474,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2606,7 +2606,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 423,
+    "downloads": 424,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2631,7 +2631,7 @@ const catalog = [
       "Give All Shown adds the items bit by bit and shows its progress. Before, a long list such as All Items froze the game for a while."
     ],
     "endorsements": 3,
-    "uniqueDownloads": 322,
+    "uniqueDownloads": 323,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2659,7 +2659,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 203,
+    "downloads": 206,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2679,7 +2679,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 188,
+    "uniqueDownloads": 189,
     "features": [
       "Companions",
       "Restored content"
@@ -2772,7 +2772,7 @@ const catalog = [
     "reviewCompatibility": true,
     "steamApp": "1297900",
     "steamOK": true,
-    "subs": 26,
+    "subs": 27,
     "favorites": 3,
     "steamUpdated": 1798401541,
     "features": [
@@ -2822,7 +2822,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 390,
+    "downloads": 391,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2870,7 +2870,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 576,
+    "downloads": 582,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2881,7 +2881,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 481,
+    "uniqueDownloads": 483,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -3000,7 +3000,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 379,
+    "downloads": 380,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3011,7 +3011,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 308,
+    "uniqueDownloads": 309,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3054,7 +3054,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 108,
+    "downloads": 110,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3065,7 +3065,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 82,
+    "uniqueDownloads": 83,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
