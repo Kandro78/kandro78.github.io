@@ -1154,7 +1154,7 @@ const catalog = [
       "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
-    "subs": 2066,
+    "subs": 2067,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1602,
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12943,
+    "subs": 12944,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1563,9 +1563,9 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11745,
+    "subs": 11749,
     "endorsements": 105,
-    "favorites": 673,
+    "favorites": 674,
     "uniqueDownloads": 6279,
     "features": [
       "God mode",
@@ -2049,7 +2049,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2097,
+    "subs": 2099,
     "endorsements": 23,
     "favorites": 151,
     "uniqueDownloads": 2146,
@@ -3138,13 +3138,13 @@ const catalog = [
     "key": "underrail-nx51",
     "game": "Underrail",
     "title": "RailLoader",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/51",
     "steam": "",
     "repo": "",
     "downloads": 8,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "250520",
     "shots": [
@@ -3159,9 +3159,9 @@ const catalog = [
     "nexusStatus": "published",
     "features": [],
     "stamp": [
-      "2026-12-31T12:54:06Z",
+      "2026-12-31T13:37:40Z",
       4,
-      3,
+      5,
       0
     ],
     "changes": []
