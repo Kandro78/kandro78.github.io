@@ -730,7 +730,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2550,
+    "downloads": 2551,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -762,7 +762,7 @@ const catalog = [
     "subs": null,
     "endorsements": 45,
     "favorites": null,
-    "uniqueDownloads": 2054,
+    "uniqueDownloads": 2055,
     "features": [
       "Weapons",
       "Quests",
@@ -1014,7 +1014,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2102,
+    "downloads": 2103,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1035,7 +1035,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 1782,
+    "uniqueDownloads": 1783,
     "features": [
       "Weapons",
       "Resources",
@@ -1188,7 +1188,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 6965,
+    "downloads": 6966,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1473,7 +1473,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1589,
+    "subs": 1588,
     "endorsements": 15,
     "favorites": 195,
     "uniqueDownloads": 597,
@@ -1536,13 +1536,13 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.11.0",
-    "date": "2026-12-30",
+    "version": "2.12.0",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12225,
-    "scan": "cleared",
+    "downloads": 12227,
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1553,17 +1553,16 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-30T23:16:59Z",
+      "2026-12-31T12:20:11Z",
       11,
-      25,
+      26,
       0
     ],
     "changes": [
-      "New: Story Characters, on the Clan tab. Release takes story characters such as Gunnar and Radagos off your companion list, where another mod can put them by mistake. They stay in your party but lose their party role. Anyone who leads a party or governs a town is skipped.",
-      "If the mod Service Records is active, this also happens by itself after every load."
+      "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11717,
+    "subs": 11719,
     "endorsements": 105,
     "favorites": 671,
     "uniqueDownloads": 6273,
@@ -1587,7 +1586,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798699825,
+    "steamUpdated": 1798719634,
     "reviewCompatibility": true
   },
   {
@@ -2049,7 +2048,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2094,
+    "subs": 2096,
     "endorsements": 23,
     "favorites": 151,
     "uniqueDownloads": 2145,
@@ -2115,7 +2114,7 @@ const catalog = [
       "Units tab: two units no longer show the same shortened name on their buttons (mostly in languages with long unit names)."
     ],
     "steamOK": true,
-    "subs": 3979,
+    "subs": 3981,
     "endorsements": 12,
     "favorites": 148,
     "uniqueDownloads": 672,
