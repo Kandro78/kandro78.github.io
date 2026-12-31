@@ -1306,7 +1306,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9822,
+    "downloads": 9824,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1329,11 +1329,11 @@ const catalog = [
       "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
-    "subs": 12914,
+    "subs": 12916,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
-    "uniqueDownloads": 6036,
+    "uniqueDownloads": 6037,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1521,7 +1521,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12215,
+    "downloads": 12216,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1546,7 +1546,7 @@ const catalog = [
     "subs": 11694,
     "endorsements": 105,
     "favorites": 670,
-    "uniqueDownloads": 6269,
+    "uniqueDownloads": 6270,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2280,7 +2280,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1724,
+    "downloads": 1726,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2305,7 +2305,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1007,
+    "uniqueDownloads": 1008,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2346,7 +2346,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2459,
+    "downloads": 2460,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2367,7 +2367,7 @@ const catalog = [
       "Control Target: the camera now turns with the mouse and the right stick while you control an enemy. Before, it stayed put unless you locked on or pressed the camera reset."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1802,
+    "uniqueDownloads": 1803,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2392,7 +2392,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 935,
+    "downloads": 937,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2413,7 +2413,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 764,
+    "uniqueDownloads": 766,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2893,7 +2893,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 986,
+    "downloads": 987,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2904,7 +2904,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 759,
+    "uniqueDownloads": 760,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
