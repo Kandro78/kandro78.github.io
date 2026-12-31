@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3238,
+    "subs": 3239,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -92,7 +92,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3677,
+    "downloads": 3679,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -114,7 +114,7 @@ const catalog = [
       "- Fixed: after pressing F8 twice quickly, the menu no longer reacted to F8."
     ],
     "endorsements": 33,
-    "uniqueDownloads": 2592,
+    "uniqueDownloads": 2593,
     "features": [
       "God mode",
       "Unlimited stamina",
@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1857,
+    "downloads": 1862,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1570,
+    "uniqueDownloads": 1575,
     "features": [
       "First person",
       "Third person",
@@ -730,7 +730,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2557,
+    "downloads": 2558,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -762,7 +762,7 @@ const catalog = [
     "subs": null,
     "endorsements": 45,
     "favorites": null,
-    "uniqueDownloads": 2060,
+    "uniqueDownloads": 2061,
     "features": [
       "Weapons",
       "Quests",
@@ -982,7 +982,7 @@ const catalog = [
       "Items tab: new switch next to the amount, Inventory or On the ground (G key, LT on a controller). On the ground, everything you spawn lands at your feet, logs included. Small items stay there until you walk away and come back. The menu remembers the setting. In all 11 languages (AI translation)."
     ],
     "steamOK": true,
-    "subs": 801,
+    "subs": 802,
     "endorsements": 20,
     "favorites": 41,
     "uniqueDownloads": 1128,
@@ -1154,7 +1154,7 @@ const catalog = [
       "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
-    "subs": 2070,
+    "subs": 2072,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1604,
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12962,
+    "subs": 12965,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 836,
@@ -1451,7 +1451,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 885,
+    "downloads": 886,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1477,7 +1477,7 @@ const catalog = [
     "subs": 1595,
     "endorsements": 15,
     "favorites": 196,
-    "uniqueDownloads": 597,
+    "uniqueDownloads": 598,
     "features": [
       "Inventory",
       "Crafting",
@@ -1563,9 +1563,9 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11772,
+    "subs": 11773,
     "endorsements": 105,
-    "favorites": 675,
+    "favorites": 676,
     "uniqueDownloads": 6286,
     "features": [
       "God mode",
@@ -1900,7 +1900,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2535,
+    "subs": 2536,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2268,
@@ -2049,7 +2049,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2105,
+    "subs": 2106,
     "endorsements": 23,
     "favorites": 151,
     "uniqueDownloads": 2147,
@@ -2112,7 +2112,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 3990,
+    "subs": 3992,
     "endorsements": 12,
     "favorites": 148,
     "uniqueDownloads": 675,
@@ -2819,7 +2819,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 394,
+    "downloads": 395,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2830,7 +2830,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 257,
+    "uniqueDownloads": 258,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2867,7 +2867,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 600,
+    "downloads": 603,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2878,7 +2878,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 497,
+    "uniqueDownloads": 499,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -2911,7 +2911,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 1001,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
     "shots": [
@@ -2937,7 +2937,7 @@ const catalog = [
     ],
     "stamp": [
       "2026-12-31T14:56:52Z",
-      12,
+      11,
       6,
       0
     ],
@@ -2998,7 +2998,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 395,
+    "downloads": 397,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3009,7 +3009,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 322,
+    "uniqueDownloads": 324,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3052,7 +3052,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 123,
+    "downloads": 125,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3063,7 +3063,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 92,
+    "uniqueDownloads": 93,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
