@@ -65,7 +65,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3234,
+    "subs": 3235,
     "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1849,
+    "downloads": 1851,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1562,
+    "uniqueDownloads": 1564,
     "features": [
       "First person",
       "Third person",
@@ -569,7 +569,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/fallout3/mods/27788",
     "steam": "",
     "repo": "",
-    "downloads": 1067,
+    "downloads": 1068,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22370",
@@ -677,7 +677,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2564,
+    "downloads": 2566,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -698,7 +698,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 43,
-    "uniqueDownloads": 1499,
+    "uniqueDownloads": 1500,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -887,7 +887,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2061,
+    "downloads": 2063,
     "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
@@ -909,7 +909,7 @@ const catalog = [
     "subs": 1647,
     "endorsements": 42,
     "favorites": 72,
-    "uniqueDownloads": 981,
+    "uniqueDownloads": 982,
     "features": [
       "Reputation",
       "Followers",
@@ -1132,7 +1132,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2232,
+    "downloads": 2233,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
@@ -1154,10 +1154,10 @@ const catalog = [
       "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
-    "subs": 2063,
+    "subs": 2064,
     "endorsements": 27,
     "favorites": 145,
-    "uniqueDownloads": 1600,
+    "uniqueDownloads": 1601,
     "features": [
       "God mode",
       "Teleport",
@@ -1350,7 +1350,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12940,
+    "subs": 12941,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1474,7 +1474,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1590,
+    "subs": 1592,
     "endorsements": 15,
     "favorites": 196,
     "uniqueDownloads": 597,
@@ -1563,9 +1563,9 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11726,
+    "subs": 11732,
     "endorsements": 105,
-    "favorites": 671,
+    "favorites": 672,
     "uniqueDownloads": 6276,
     "features": [
       "God mode",
@@ -1797,7 +1797,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 722,
+    "downloads": 723,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1817,7 +1817,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 634,
+    "uniqueDownloads": 635,
     "features": [
       "First person",
       "Jump height",
@@ -1856,7 +1856,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 487,
+    "subs": 488,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1163,
@@ -1900,7 +1900,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2535,
+    "subs": 2534,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2267,
@@ -2867,7 +2867,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 586,
+    "downloads": 590,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2878,7 +2878,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 486,
+    "uniqueDownloads": 487,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -2997,7 +2997,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 386,
+    "downloads": 387,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -3008,7 +3008,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 314,
+    "uniqueDownloads": 315,
     "endorsements": 5,
     "nexusStatus": "published",
     "features": [
@@ -3051,7 +3051,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 113,
+    "downloads": 114,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3062,7 +3062,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 85,
+    "uniqueDownloads": 86,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
