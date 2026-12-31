@@ -9,13 +9,12 @@ const catalog = [
     "steam": "",
     "repo": "K78CheatHub",
     "downloads": 365,
-    "scan": "unverified",
+    "scan": "quarantined",
     "category": "Trainer",
     "art": "0",
     "shots": [
       "gallery-9856949946989-8395",
-      "gallery-9856949946989-8396",
-      "gallery-9856949946989-9321"
+      "gallery-9856949946989-8396"
     ],
     "note": "Extract the ZIP to a writable folder outside Program Files and start K78CheatHub.exe. Check the game-specific requirements on GitHub before connecting.",
     "nexusStatus": "published",
@@ -23,7 +22,7 @@ const catalog = [
       "2026-12-31T11:02:06Z",
       3,
       8,
-      6
+      7
     ],
     "changes": [
       "K78 Cheat Hub 1.11.1 improves Gothic 1 Remake and brings new cheats to Kingdom Come: Deliverance and Bannerlord. It also includes everything from 1.10.0.\n\n**Gothic 1 Remake**\n- New: Hero light with radius, Full bright and Fly hyper speed, with or without the Cheat Menu mod.\n- With the Cheat Menu, the hub no longer loses the connection and switches everything off when you press a switch while the game is paused or while the game writes its answer.\n\n**Other games**\n- Kingdom Come: Deliverance adds the person in front, scaring enemies, spawning animals, hair and beard, horse and Mutt actions, more perks and stolen goods.\n- Kingdom Come: Deliverance II: Person in front skips horses and corpses, and Heal goes to the real maximum.\n- Bannerlord adds Both Perks for companions and Story Characters. The Boost Target list now works; it only showed an error before.\n- Underrail: No crime also works when the owner sees you, and End combat works with Enemies ignore you.\n- Dark Souls III: the camera turns with the mouse and right stick under Control Target.\n\n**From 1.10.0**\n- Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The hub now lists 36 games.\n- Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.\n- Choose from 17 themes, by hand, at random or by time of day or season.\n- Bannerlord adds troop amount controls and trader money.\n- Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.\n- Dark Souls III adds No Enemies, Attacks and Alter Appearance.\n- Dark Souls II adds a Give all missing option for each item category."
@@ -404,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1838,
+    "downloads": 1843,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -424,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1551,
+    "uniqueDownloads": 1556,
     "features": [
       "First person",
       "Third person",
@@ -786,15 +785,15 @@ const catalog = [
     "category": "Cheat menus",
     "art": "1297900",
     "shots": [
-      "gallery-31658203939477-4170",
       "gallery-31658203939477-4171",
-      "gallery-31658203939477-4172"
+      "gallery-31658203939477-4172",
+      "gallery-31658203939477-4173"
     ],
     "note": "For Gothic 1 Remake 1.1 or later, without UE4SS. Extract into the game folder containing G1R so you get G1R\\Mods\\Kandro78-G1RCheatMenu. In Steam, open the Mod Management UI, tick G1R Cheat Menu and click Start Game.",
     "nexusStatus": "published",
     "stamp": [
       "2026-12-31T11:00:21Z",
-      14,
+      12,
       26,
       0
     ],
@@ -1054,7 +1053,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1529,
+    "downloads": 1530,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1154,7 +1153,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2061,
+    "subs": 2060,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1598,
@@ -1330,7 +1329,7 @@ const catalog = [
       "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
     ],
     "steamOK": true,
-    "subs": 12913,
+    "subs": 12914,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1454,7 +1453,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1583,
+    "subs": 1585,
     "endorsements": 15,
     "favorites": 194,
     "uniqueDownloads": 597,
@@ -1544,7 +1543,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11693,
+    "subs": 11694,
     "endorsements": 105,
     "favorites": 670,
     "uniqueDownloads": 6269,
@@ -2006,7 +2005,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3320,
+    "downloads": 3321,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2030,10 +2029,10 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2092,
+    "subs": 2093,
     "endorsements": 23,
     "favorites": 151,
-    "uniqueDownloads": 2141,
+    "uniqueDownloads": 2142,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2444,7 +2443,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 710,
+    "downloads": 711,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2464,7 +2463,7 @@ const catalog = [
       "Install over 1.1.2 into the same folder; two files changed (plt_rdr100pt_keepers.plo, rdr111dg_martin.cnv)."
     ],
     "endorsements": 17,
-    "uniqueDownloads": 470,
+    "uniqueDownloads": 471,
     "features": [
       "Inventory",
       "Armor",
@@ -3080,7 +3079,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4790",
     "steam": "",
     "repo": "",
-    "downloads": 6,
+    "downloads": 8,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1238040",
@@ -3090,7 +3089,7 @@ const catalog = [
     ],
     "note": "Unblock the zip (Properties), then extract it into the Dragon Age II folder. You get bin_ship\\winmm.dll and the folder Mods. Load a save and press F6 for the mod list. Mods for the framework go into Mods, one folder each.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 6,
+    "uniqueDownloads": 7,
     "endorsements": 1,
     "nexusStatus": "published",
     "features": [
@@ -3107,6 +3106,38 @@ const catalog = [
     "changes": [
       "First release."
     ]
+  },
+  {
+    "key": "underrail-nx51",
+    "game": "Underrail",
+    "title": "RailLoader",
+    "version": "1.1.0",
+    "date": "2026-12-31",
+    "nexus": "https://www.nexusmods.com/underrailexpedition/mods/51",
+    "steam": "",
+    "repo": "",
+    "downloads": 0,
+    "scan": "cleared",
+    "category": "Gameplay",
+    "art": "250520",
+    "shots": [
+      "gallery-12597139079219-458",
+      "gallery-12597139079219-459",
+      "gallery-12597139079219-460"
+    ],
+    "note": "Extract into the Underrail folder so that underrail.exe.config lies next to underrail.exe. Start the game through Steam as always. F7 opens the Mods window.",
+    "reviewCompatibility": true,
+    "uniqueDownloads": 0,
+    "endorsements": 0,
+    "nexusStatus": "published",
+    "features": [],
+    "stamp": [
+      "2026-12-31T11:07:18Z",
+      4,
+      2,
+      0
+    ],
+    "changes": []
   }
 ];
 const checked = "2026-12-31";
