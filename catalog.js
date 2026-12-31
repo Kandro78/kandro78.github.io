@@ -28,7 +28,7 @@ const catalog = [
       "K78 Cheat Hub 1.11.1 improves Gothic 1 Remake and brings new cheats to Kingdom Come: Deliverance and Bannerlord. It also includes everything from 1.10.0.\n\n**Gothic 1 Remake**\n- New: Hero light with radius, Full bright and Fly hyper speed, with or without the Cheat Menu mod.\n- With the Cheat Menu, the hub no longer loses the connection and switches everything off when you press a switch while the game is paused or while the game writes its answer.\n\n**Other games**\n- Kingdom Come: Deliverance adds the person in front, scaring enemies, spawning animals, hair and beard, horse and Mutt actions, more perks and stolen goods.\n- Kingdom Come: Deliverance II: Person in front skips horses and corpses, and Heal goes to the real maximum.\n- Bannerlord adds Both Perks for companions and Story Characters. The Boost Target list now works; it only showed an error before.\n- Underrail: No crime also works when the owner sees you, and End combat works with Enemies ignore you.\n- Dark Souls III: the camera turns with the mouse and right stick under Control Target.\n\n**From 1.10.0**\n- Added Elden Ring, Sekiro: Shadows Die Twice, Dark Souls: Remastered and Baldur's Gate 3. The hub now lists 36 games.\n- Baldur's Gate 3 requires Norbyte's Script Extender and BG3 Cheat Menu 1.1.0 or newer.\n- Choose from 17 themes, by hand, at random or by time of day or season.\n- Bannerlord adds troop amount controls and trader money.\n- Kingdom Come: Deliverance II lists items added by mods and lets you wash your horse and Mutt.\n- Dark Souls III adds No Enemies, Attacks and Alter Appearance.\n- Dark Souls II adds a Give all missing option for each item category."
     ],
     "githubOK": true,
-    "githubDownloads": 524,
+    "githubDownloads": 526,
     "githubVersion": "1.11.1",
     "endorsements": 5,
     "reviewCompatibility": true,
@@ -66,7 +66,7 @@ const catalog = [
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
     "subs": 3229,
-    "favorites": 143,
+    "favorites": 144,
     "steamUpdated": 1797166004,
     "features": [
       "God mode",
@@ -543,7 +543,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 330,
+    "subs": 331,
     "endorsements": 1,
     "favorites": 10,
     "uniqueDownloads": 199,
@@ -906,7 +906,7 @@ const catalog = [
       "Fixed the great invocation in the Swamp Camp not starting because Y'Berion and Cor Kalom stay in the lab after you've brought them the eggs. If either of them is missing from the temple square for four minutes while the ritual is due, the patch now puts him there. It does so in existing saves too."
     ],
     "steamOK": true,
-    "subs": 1636,
+    "subs": 1637,
     "endorsements": 42,
     "favorites": 72,
     "uniqueDownloads": 978,
@@ -982,7 +982,7 @@ const catalog = [
       "Items tab: new switch next to the amount, Inventory or On the ground (G key, LT on a controller). On the ground, everything you spawn lands at your feet, logs included. Small items stay there until you walk away and come back. The menu remembers the setting. In all 11 languages (AI translation)."
     ],
     "steamOK": true,
-    "subs": 800,
+    "subs": 801,
     "endorsements": 20,
     "favorites": 41,
     "uniqueDownloads": 1128,
@@ -1014,7 +1014,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2101,
+    "downloads": 2102,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1035,7 +1035,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 10,
-    "uniqueDownloads": 1781,
+    "uniqueDownloads": 1782,
     "features": [
       "Weapons",
       "Resources",
@@ -1153,7 +1153,7 @@ const catalog = [
       "Skill editor: -100, -1, +1 and +100 buttons next to -10 and +10 for every skill"
     ],
     "steamOK": true,
-    "subs": 2060,
+    "subs": 2061,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1598,
@@ -1301,13 +1301,13 @@ const catalog = [
     "key": "kcd2-cheatmenu",
     "game": "Kingdom Come: Deliverance II",
     "title": "Cheat Menu",
-    "version": "3.10.0",
-    "date": "2026-12-30",
+    "version": "3.10.1",
+    "date": "2026-12-31",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
     "downloads": 9824,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1771300",
     "shots": [
@@ -1318,18 +1318,16 @@ const catalog = [
     "note": "Use Vortex or extract the ZIP into Mods so you have Mods\\cheat_menu\\mod.manifest. Add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing. Load a save and press F8. Make a separate manual save before using Refund point.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-30T20:39:46Z",
-      18,
-      30,
+      "2026-12-31T11:18:00Z",
+      19,
+      31,
       0
     ],
     "changes": [
-      "New Quality button in the Item Browser: pick I, II, III or IV for weapons, armour and clothes before you add them. If an item doesn't go that high, you get its best one. Shields, jewellery and horse gear have no such levels in the game, and items from other mods come as before.",
-      "Person in Front no longer picks a horse or a corpse that is closer than the person you look at.",
-      "The Unicorn chanfron is now on the Horse tab. It was on the Head tab before."
+      "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 12916,
+    "subs": 12917,
     "reviewCompatibility": true,
     "endorsements": 82,
     "favorites": 835,
@@ -1360,7 +1358,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798663202
+    "steamUpdated": 1798715889
   },
   {
     "key": "kcd2-skiplogos",
@@ -1453,7 +1451,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1585,
+    "subs": 1586,
     "endorsements": 15,
     "favorites": 194,
     "uniqueDownloads": 597,
@@ -1543,7 +1541,7 @@ const catalog = [
       "If the mod Service Records is active, this also happens by itself after every load."
     ],
     "steamOK": true,
-    "subs": 11694,
+    "subs": 11701,
     "endorsements": 105,
     "favorites": 670,
     "uniqueDownloads": 6270,
@@ -1836,7 +1834,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 484,
+    "subs": 485,
     "endorsements": 9,
     "favorites": 62,
     "uniqueDownloads": 1163,
@@ -1880,7 +1878,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2534,
+    "subs": 2535,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2266,
