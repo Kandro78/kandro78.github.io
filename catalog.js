@@ -731,7 +731,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2651,
+    "downloads": 2652,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -763,7 +763,7 @@ const catalog = [
     "subs": null,
     "endorsements": 49,
     "favorites": null,
-    "uniqueDownloads": 2143,
+    "uniqueDownloads": 2144,
     "features": [
       "Weapons",
       "Quests",
@@ -962,7 +962,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/graveyardkeeper2/mods/417",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827784401",
     "repo": "",
-    "downloads": 1526,
+    "downloads": 1528,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "4358690",
@@ -986,7 +986,7 @@ const catalog = [
     "subs": 817,
     "endorsements": 20,
     "favorites": 41,
-    "uniqueDownloads": 1143,
+    "uniqueDownloads": 1144,
     "features": [
       "God mode",
       "Fast travel",
@@ -1553,7 +1553,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12387,
+    "subs": 12389,
     "endorsements": 105,
     "favorites": 705,
     "uniqueDownloads": 6417,
@@ -1890,7 +1890,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2566,
+    "subs": 2567,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2281,
