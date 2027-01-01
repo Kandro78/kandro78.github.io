@@ -731,7 +731,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2625,
+    "downloads": 2626,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -763,7 +763,7 @@ const catalog = [
     "subs": null,
     "endorsements": 48,
     "favorites": null,
-    "uniqueDownloads": 2122,
+    "uniqueDownloads": 2123,
     "features": [
       "Weapons",
       "Quests",
@@ -1336,7 +1336,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 13331,
+    "subs": 13333,
     "reviewCompatibility": true,
     "endorsements": 83,
     "favorites": 859,
@@ -1550,7 +1550,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12227,
+    "subs": 12233,
     "endorsements": 105,
     "favorites": 698,
     "uniqueDownloads": 6383,
@@ -1611,7 +1611,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3129,
+    "downloads": 3130,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1636,7 +1636,7 @@ const catalog = [
     "subs": 1078,
     "endorsements": 21,
     "favorites": 42,
-    "uniqueDownloads": 2630,
+    "uniqueDownloads": 2631,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -2036,7 +2036,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2151,
+    "subs": 2154,
     "endorsements": 27,
     "favorites": 154,
     "uniqueDownloads": 2166,
@@ -3034,8 +3034,8 @@ const catalog = [
     "key": "n1216-nx262",
     "game": "BioShock",
     "title": "BioShock Legacy Edition Unofficial Patch and QoL",
-    "version": "1.1.1",
-    "date": "2026-12-31",
+    "version": "1.2.0",
+    "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
@@ -3048,7 +3048,7 @@ const catalog = [
       "gallery-5222680232198-2398",
       "gallery-5222680232198-2399"
     ],
-    "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
+    "note": "For BioShock: Legacy Edition. Extract dinput8.dll beside BioshockHD.exe: BioShock Remastered\\Build\\Final\\ on Steam, BioshockRemastered\\Build\\FinalEpic\\ on Epic Games. Open the menu with F7, the Pause screen button, or L3+R3 on controller.",
     "reviewCompatibility": true,
     "uniqueDownloads": 146,
     "endorsements": 2,
@@ -3066,18 +3066,13 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-31T11:42:20Z",
+      "2027-01-01T16:22:32Z",
       13,
-      4,
+      5,
       0
     ],
     "changes": [
-      "Fixed: Auto-Aim on a controller stayed off after restarting the game, because BioShock saved the mod's mouse setting as your own. It comes back by itself with this update. If you play with a controller and want Auto-Aim off, switch it off once more under Customize Controls in the game's options.",
-      "Fixed: Loot and Object Highlight Glow now switches the golden shimmer on and off. Before, the option did nothing.",
-      "Fixed: choosing an Anisotropic Filter level in the game's Graphics Options now works. The mod's 16x option turns itself off when you pick another level, and no restart is needed.",
-      "Fixed: switching Auto-Aim on under Customize Controls in the game's options now sticks. The mod's Disable PC Auto-Aim option turns itself off when you do.",
-      "Fixed: Disable PC Auto-Aim and Tutorial and Hint Popups now take effect right away instead of after the next level load.",
-      "Fixed: options changed in the mod's menu while paused (Auto-Aim, Quest Arrow, glow, tutorial popups, Vita-Chambers) are no longer undone when you press Apply on one of the game's options pages."
+      "Added: support for the Epic Games version. Put dinput8.dll into Build\\FinalEpic, beside BioshockHD.exe."
     ]
   },
   {
