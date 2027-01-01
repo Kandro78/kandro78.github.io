@@ -804,7 +804,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3921,
+    "subs": 3922,
     "endorsements": 26,
     "favorites": 138,
     "uniqueDownloads": 1501,
@@ -1128,13 +1128,13 @@ const catalog = [
     "key": "kenshi-2270",
     "game": "Kenshi",
     "title": "Cheat Menu",
-    "version": "2.0.2",
-    "date": "2026-12-31",
+    "version": "2.0.3",
+    "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
     "downloads": 2276,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "233860",
     "shots": [
@@ -1145,14 +1145,15 @@ const catalog = [
     "note": "Extract into the Kenshi\\mods folder (ends up in mods\\CheatMenu), then tick CheatMenu in the launcher's Mods tab. Requires RE_Kenshi.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T12:22:08Z",
+      "2027-01-01T17:37:51Z",
       13,
-      41,
+      43,
       0
     ],
     "changes": [
-      "Restore limbs: restored limbs get their full max health back (it stayed at 5); press it once more for limbs restored earlier",
-      "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
+      "Edit appearance and race: no more empty desert when the game was paused; the editor now always loads your character",
+      "Edit appearance and race: animals, dead characters and characters far from the camera get a message instead of an empty editor",
+      "Edit appearance and race: opening the editor no longer changes the race of characters whose race isn't in the editor's list"
     ],
     "steamOK": true,
     "subs": 2111,
@@ -1178,7 +1179,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798719736,
+    "steamUpdated": 1798825079,
     "reviewCompatibility": true
   },
   {
@@ -1336,7 +1337,7 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 13351,
+    "subs": 13353,
     "reviewCompatibility": true,
     "endorsements": 84,
     "favorites": 859,
@@ -1460,7 +1461,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1659,
+    "subs": 1660,
     "endorsements": 15,
     "favorites": 203,
     "uniqueDownloads": 611,
@@ -1550,7 +1551,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12275,
+    "subs": 12277,
     "endorsements": 105,
     "favorites": 701,
     "uniqueDownloads": 6392,
@@ -1887,7 +1888,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2565,
+    "subs": 2566,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2277,
@@ -2036,7 +2037,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2156,
+    "subs": 2157,
     "endorsements": 27,
     "favorites": 154,
     "uniqueDownloads": 2169,
@@ -2099,7 +2100,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4167,
+    "subs": 4168,
     "endorsements": 12,
     "favorites": 152,
     "uniqueDownloads": 688,
