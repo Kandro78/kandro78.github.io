@@ -143,7 +143,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2700,
+    "downloads": 2702,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -403,7 +403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 1910,
+    "downloads": 1913,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -423,7 +423,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1615,
+    "uniqueDownloads": 1618,
     "features": [
       "First person",
       "Third person",
@@ -677,7 +677,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2578,
+    "downloads": 2579,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -698,7 +698,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 43,
-    "uniqueDownloads": 1507,
+    "uniqueDownloads": 1508,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -803,7 +803,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3878,
+    "subs": 3877,
     "endorsements": 25,
     "favorites": 136,
     "uniqueDownloads": 1490,
@@ -866,7 +866,7 @@ const catalog = [
       "Fixed: F8 and the menu's other keys could stop working after the game let go of the hero and took him over again."
     ],
     "steamOK": true,
-    "subs": 193,
+    "subs": 194,
     "endorsements": 1,
     "favorites": 6,
     "uniqueDownloads": 149,
@@ -888,7 +888,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
     "downloads": 2084,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "1297900",
     "shots": [
@@ -906,7 +906,7 @@ const catalog = [
       "Fixed saves in which a lost arena duel against Gor Hanis still counts as a win. The patch has recorded that loss correctly since 1.0.9; now it also corrects saves from before you installed it. If Scatty has already given his approval, you keep it."
     ],
     "steamOK": true,
-    "subs": 1662,
+    "subs": 1661,
     "endorsements": 43,
     "favorites": 72,
     "uniqueDownloads": 993,
@@ -945,7 +945,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 280,
+    "subs": 279,
     "endorsements": null,
     "favorites": 21,
     "uniqueDownloads": null,
@@ -1132,8 +1132,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kenshi/mods/2270",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833747223",
     "repo": "",
-    "downloads": 2248,
-    "scan": "unverified",
+    "downloads": 2250,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "233860",
     "shots": [
@@ -1154,7 +1154,7 @@ const catalog = [
       "Item spawner: the weapon Model list only shows what the picked manufacturer makes; any other pair gave a level 30 weapon"
     ],
     "steamOK": true,
-    "subs": 2087,
+    "subs": 2088,
     "endorsements": 27,
     "favorites": 145,
     "uniqueDownloads": 1611,
@@ -1314,7 +1314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 9934,
+    "downloads": 9936,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1335,11 +1335,11 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 13083,
+    "subs": 13094,
     "reviewCompatibility": true,
     "endorsements": 83,
     "favorites": 843,
-    "uniqueDownloads": 6089,
+    "uniqueDownloads": 6090,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1459,9 +1459,9 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1606,
+    "subs": 1607,
     "endorsements": 15,
-    "favorites": 196,
+    "favorites": 197,
     "uniqueDownloads": 604,
     "features": [
       "Inventory",
@@ -1527,8 +1527,8 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12361,
-    "scan": "unverified",
+    "downloads": 12365,
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
     "shots": [
@@ -1548,10 +1548,10 @@ const catalog = [
       "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
     ],
     "steamOK": true,
-    "subs": 11941,
+    "subs": 11948,
     "endorsements": 105,
     "favorites": 684,
-    "uniqueDownloads": 6319,
+    "uniqueDownloads": 6320,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1609,7 +1609,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3103,
+    "downloads": 3104,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1631,10 +1631,10 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1076,
+    "subs": 1077,
     "endorsements": 21,
     "favorites": 40,
-    "uniqueDownloads": 2608,
+    "uniqueDownloads": 2609,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1710,7 +1710,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11479,
+    "downloads": 11480,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1733,7 +1733,7 @@ const catalog = [
     ],
     "endorsements": 161,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4206,
+    "uniqueDownloads": 4207,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1841,7 +1841,7 @@ const catalog = [
       "The score multiplier moved from the Game tab to the Rewards tab."
     ],
     "steamOK": true,
-    "subs": 493,
+    "subs": 494,
     "endorsements": 10,
     "favorites": 62,
     "uniqueDownloads": 1166,
@@ -1885,7 +1885,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2545,
+    "subs": 2547,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2270,
@@ -2010,7 +2010,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3360,
+    "downloads": 3361,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2034,7 +2034,7 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2117,
+    "subs": 2119,
     "endorsements": 24,
     "favorites": 152,
     "uniqueDownloads": 2153,
@@ -2077,7 +2077,7 @@ const catalog = [
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3836811650",
     "repo": "",
     "downloads": 978,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1142710",
     "shots": [
@@ -2097,7 +2097,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4060,
+    "subs": 4062,
     "endorsements": 12,
     "favorites": 151,
     "uniqueDownloads": 680,
@@ -2282,7 +2282,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1780,
+    "downloads": 1783,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2307,7 +2307,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1046,
+    "uniqueDownloads": 1048,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2348,7 +2348,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2509,
+    "downloads": 2512,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2369,7 +2369,7 @@ const catalog = [
       "Control Target: the camera now turns with the mouse and the right stick while you control an enemy. Before, it stayed put unless you locked on or pressed the camera reset."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1838,
+    "uniqueDownloads": 1840,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2394,7 +2394,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 978,
+    "downloads": 981,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
@@ -2415,7 +2415,7 @@ const catalog = [
       "The menu also starts when another mod loader or program takes over the game's DirectInput call. Until now the game then ran normally, without the menu."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 804,
+    "uniqueDownloads": 807,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2589,7 +2589,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 447,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2801,7 +2801,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/baldursgate3/mods/28281",
     "steam": "",
     "repo": "",
-    "downloads": 403,
+    "downloads": 404,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-14920716414585-247401",
@@ -2812,7 +2812,7 @@ const catalog = [
     ],
     "note": "Needs Norbyte's Script Extender (DWrite.dll in the game's bin folder). Import the zip in BG3 Mod Manager or put K78CheatMenu.pak into %LocalAppData%\\Larian Studios\\Baldur's Gate 3\\Mods, activate it, Export Order to Game. F11 opens the menu.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 265,
+    "uniqueDownloads": 266,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
@@ -2849,7 +2849,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 658,
+    "downloads": 662,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2860,7 +2860,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 546,
+    "uniqueDownloads": 550,
     "endorsements": 8,
     "nexusStatus": "published",
     "features": [
@@ -2892,7 +2892,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 1082,
+    "downloads": 1085,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2903,7 +2903,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 826,
+    "uniqueDownloads": 828,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -2980,7 +2980,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 445,
+    "downloads": 446,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2991,7 +2991,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 365,
+    "uniqueDownloads": 366,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -3034,7 +3034,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 153,
+    "downloads": 157,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3045,7 +3045,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll into BioShock Remastered\\Build\\Final\\ beside BioshockHD.exe. Open the menu with F7, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 113,
+    "uniqueDownloads": 115,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -3085,7 +3085,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 17,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Gameplay",
     "art": "1238040",
     "shots": [
@@ -3127,7 +3127,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 26,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Gameplay",
     "art": "250520",
     "shots": [
@@ -3201,4 +3201,4 @@ const catalog = [
     ]
   }
 ];
-const checked = "2026-12-31";
+const checked = "2027-01-01";
