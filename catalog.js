@@ -805,7 +805,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3943,
+    "subs": 3944,
     "endorsements": 26,
     "favorites": 138,
     "uniqueDownloads": 1505,
@@ -1464,7 +1464,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1667,
+    "subs": 1666,
     "endorsements": 15,
     "favorites": 203,
     "uniqueDownloads": 614,
@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12403,
+    "subs": 12405,
     "endorsements": 106,
     "favorites": 705,
     "uniqueDownloads": 6420,
@@ -1891,7 +1891,7 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2566,
+    "subs": 2567,
     "endorsements": 13,
     "favorites": 97,
     "uniqueDownloads": 2282,
@@ -2404,19 +2404,19 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 1049,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "335300",
     "shots": [
       "gallery-2070174238528-13220",
       "gallery-2070174238528-13221",
-      "gallery-2070174238528-13222"
+      "gallery-2070174238528-13582"
     ],
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
     "stamp": [
       "2027-01-01T22:35:04Z",
-      11,
+      10,
       6,
       0
     ],
