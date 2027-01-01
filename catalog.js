@@ -66,7 +66,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3273,
+    "subs": 3274,
     "favorites": 145,
     "steamUpdated": 1797166004,
     "features": [
@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12408,
+    "subs": 12409,
     "endorsements": 106,
     "favorites": 705,
     "uniqueDownloads": 6423,
