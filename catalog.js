@@ -678,7 +678,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2601,
+    "downloads": 2602,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -699,7 +699,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 43,
-    "uniqueDownloads": 1526,
+    "uniqueDownloads": 1527,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -907,7 +907,7 @@ const catalog = [
       "Fixed saves in which a lost arena duel against Gor Hanis still counts as a win. The patch has recorded that loss correctly since 1.0.9; now it also corrects saves from before you installed it. If Scatty has already given his approval, you keep it."
     ],
     "steamOK": true,
-    "subs": 1712,
+    "subs": 1713,
     "endorsements": 44,
     "favorites": 73,
     "uniqueDownloads": 1015,
@@ -1328,7 +1328,7 @@ const catalog = [
     "nexusStatus": "published",
     "stamp": [
       "2027-01-01T20:20:20Z",
-      19,
+      18,
       32,
       0
     ],
@@ -1339,7 +1339,7 @@ const catalog = [
       "Caftans are now in the Gambeson slot of Custom Fighter, as in the game. Saved fighters keep theirs."
     ],
     "steamOK": true,
-    "subs": 13407,
+    "subs": 13409,
     "reviewCompatibility": true,
     "endorsements": 84,
     "favorites": 862,
@@ -1553,7 +1553,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12350,
+    "subs": 12353,
     "endorsements": 105,
     "favorites": 704,
     "uniqueDownloads": 6407,
@@ -1614,7 +1614,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/projectzomboid/mods/477",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833837947",
     "repo": "",
-    "downloads": 3140,
+    "downloads": 3142,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "108600",
@@ -1639,7 +1639,7 @@ const catalog = [
     "subs": 1081,
     "endorsements": 21,
     "favorites": 42,
-    "uniqueDownloads": 2637,
+    "uniqueDownloads": 2639,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -1787,7 +1787,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 741,
+    "downloads": 742,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1807,7 +1807,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 653,
+    "uniqueDownloads": 654,
     "features": [
       "First person",
       "Jump height",
@@ -2591,13 +2591,13 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
     "downloads": 472,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2608,13 +2608,13 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2027-01-01T19:07:27Z",
+      "2027-01-01T20:21:36Z",
       7,
-      9,
+      10,
       0
     ],
     "changes": [
-      "New item category on the Items tab: Ammunition, with arrows, crossbow bolts and throwables. They also show up in All Items and the search."
+      "New on the Player tab: Stamina Regeneration, from +10 to +500 per second on top of the game's own. +0/s is off."
     ],
     "endorsements": 4,
     "uniqueDownloads": 352,
@@ -3041,7 +3041,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 226,
+    "downloads": 230,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3052,7 +3052,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll beside BioshockHD.exe: BioShock Remastered\\Build\\Final\\ on Steam, BioshockRemastered\\Build\\FinalEpic\\ on Epic Games. Open the menu with F7, the Pause screen button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 159,
+    "uniqueDownloads": 162,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
