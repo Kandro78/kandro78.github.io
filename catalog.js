@@ -143,7 +143,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2757,
+    "downloads": 2759,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "47810",
@@ -404,7 +404,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 2019,
+    "downloads": 2022,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -424,7 +424,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1702,
+    "uniqueDownloads": 1705,
     "features": [
       "First person",
       "Third person",
@@ -1054,7 +1054,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades2/mods/145",
     "steam": "",
     "repo": "",
-    "downloads": 1559,
+    "downloads": 1561,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145350",
@@ -1076,7 +1076,7 @@ const catalog = [
       "Fixed: \"Unlock All Nocturnal Arms\" unlocked only the aspects. It now unlocks the weapons themselves too."
     ],
     "endorsements": 22,
-    "uniqueDownloads": 1334,
+    "uniqueDownloads": 1335,
     "features": [
       "Weapons",
       "Gold",
@@ -1186,31 +1186,30 @@ const catalog = [
     "key": "kcd1-cheatmenu",
     "game": "Kingdom Come: Deliverance",
     "title": "Cheat Menu",
-    "version": "2.0.1",
-    "date": "2026-12-31",
+    "version": "2.1.0",
+    "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
     "downloads": 7125,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "379430",
     "shots": [
       "gallery-9869834848630-16237",
-      "gallery-9869834848630-16238",
+      "gallery-9869834848630-16345",
       "gallery-9869834848630-16239"
     ],
     "note": "Install and enable with Vortex, or extract into the game's Mods folder so you have Mods\\cheat_menu\\mod.manifest. For manual installs, add cheat_menu on its own line in Mods\\mod_order.txt. Create the file if missing or F8 will not work.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T15:32:48Z",
+      "2027-01-01T19:07:23Z",
       11,
-      12,
+      13,
       0
     ],
     "changes": [
-      "New: Reset NPC Routines (World tab, Time & Weather). People within 80 m start their daily schedule over, for those who stay in bed after time was stopped or skipped.",
-      "Fixed: +1 Hour and Skip to Morning now also update the game's own quest timers, as the 06:00 to 00:00 buttons already did."
+      "New: Gear Wear (Balance tab). Weapons, armour and clothes wear down slower (x0.25, x0.5) or faster (x2, x3) than in the normal game. Gear Never Wears on the Henry tab still stops it completely."
     ],
     "reviewCompatibility": true,
     "endorsements": 86,
@@ -1551,7 +1550,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12310,
+    "subs": 12311,
     "endorsements": 105,
     "favorites": 703,
     "uniqueDownloads": 6400,
@@ -2589,13 +2588,13 @@ const catalog = [
     "key": "lotf2023-cheatmenu",
     "game": "Lords of the Fallen (2023)",
     "title": "Cheat Menu",
-    "version": "0.4.2",
-    "date": "2026-12-31",
+    "version": "0.5.0",
+    "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
     "downloads": 469,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Cheat menus",
     "art": "1501750",
     "shots": [
@@ -2606,14 +2605,13 @@ const catalog = [
     "note": "The cheat menu. Needs UE4SS and the game started without Easy Anti-Cheat. Install with Vortex, or extract into LOTF2\\Binaries\\Win64\\ue4ss\\Mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T15:29:52Z",
+      "2027-01-01T19:07:27Z",
       7,
-      8,
+      9,
       0
     ],
     "changes": [
-      "Fixed: Vigor Gain now works in Umbral. The game's own Umbral bonus (x1.10 up to x3.00) replaced your setting; now both are multiplied, so x3 gives x3.30 up to x9.00.",
-      "Setting Vigor Gain back to x1 or using Reset All in Umbral leaves the game's Umbral bonus in place."
+      "New item category on the Items tab: Ammunition, with arrows, crossbow bolts and throwables. They also show up in All Items and the search."
     ],
     "endorsements": 4,
     "uniqueDownloads": 350,
@@ -2644,7 +2642,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 221,
+    "downloads": 223,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2664,7 +2662,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 204,
+    "uniqueDownloads": 206,
     "features": [
       "Companions",
       "Restored content"
