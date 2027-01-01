@@ -8,7 +8,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/site/mods/2669",
     "steam": "",
     "repo": "K78CheatHub",
-    "downloads": 370,
+    "downloads": 373,
     "scan": "cleared",
     "category": "Trainer",
     "art": "0",
@@ -33,7 +33,7 @@ const catalog = [
     "githubVersion": "1.12.0",
     "endorsements": 5,
     "reviewCompatibility": true,
-    "uniqueDownloads": 302,
+    "uniqueDownloads": 303,
     "features": [
       "Teleport",
       "Waypoints",
@@ -545,7 +545,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 342,
+    "subs": 343,
     "endorsements": 1,
     "favorites": 11,
     "uniqueDownloads": 208,
@@ -679,7 +679,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/newvegas/mods/100351",
     "steam": "",
     "repo": "",
-    "downloads": 2607,
+    "downloads": 2608,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "22380",
@@ -700,7 +700,7 @@ const catalog = [
       "- Fixed: item pictures were cut off or missing with high-resolution icon mods."
     ],
     "endorsements": 43,
-    "uniqueDownloads": 1530,
+    "uniqueDownloads": 1531,
     "features": [
       "God mode",
       "Unlimited ammo",
@@ -732,7 +732,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2656,
+    "downloads": 2657,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -764,7 +764,7 @@ const catalog = [
     "subs": null,
     "endorsements": 49,
     "favorites": null,
-    "uniqueDownloads": 2148,
+    "uniqueDownloads": 2149,
     "features": [
       "Weapons",
       "Quests",
@@ -805,7 +805,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3944,
+    "subs": 3945,
     "endorsements": 26,
     "favorites": 138,
     "uniqueDownloads": 1505,
@@ -1340,7 +1340,7 @@ const catalog = [
       "Caftans are now in the Gambeson slot of Custom Fighter, as in the game. Saved fighters keep theirs."
     ],
     "steamOK": true,
-    "subs": 13437,
+    "subs": 13439,
     "reviewCompatibility": true,
     "endorsements": 84,
     "favorites": 864,
@@ -1464,7 +1464,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1666,
+    "subs": 1667,
     "endorsements": 15,
     "favorites": 203,
     "uniqueDownloads": 614,
@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12409,
+    "subs": 12411,
     "endorsements": 106,
     "favorites": 705,
     "uniqueDownloads": 6423,
@@ -1788,7 +1788,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/196539",
     "steam": "",
     "repo": "",
-    "downloads": 744,
+    "downloads": 745,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "489830",
@@ -1808,7 +1808,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 656,
+    "uniqueDownloads": 657,
     "features": [
       "First person",
       "Jump height",
@@ -2040,9 +2040,9 @@ const catalog = [
       "Custom presets you saved earlier load the new rows at 1x."
     ],
     "steamOK": true,
-    "subs": 2159,
+    "subs": 2160,
     "endorsements": 27,
-    "favorites": 154,
+    "favorites": 155,
     "uniqueDownloads": 2174,
     "features": [
       "God mode",
@@ -2135,7 +2135,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/underrailexpedition/mods/41",
     "steam": "",
     "repo": "",
-    "downloads": 1072,
+    "downloads": 1073,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250520",
@@ -2160,7 +2160,7 @@ const catalog = [
       "Sandbox, Camera > You works when the game's Follow Player option is off."
     ],
     "endorsements": 28,
-    "uniqueDownloads": 485,
+    "uniqueDownloads": 486,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2859,7 +2859,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 807,
+    "downloads": 809,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2870,7 +2870,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 667,
+    "uniqueDownloads": 668,
     "endorsements": 10,
     "nexusStatus": "published",
     "features": [
@@ -3044,7 +3044,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 248,
+    "downloads": 249,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3055,7 +3055,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll beside BioshockHD.exe: BioShock Remastered\\Build\\Final\\ on Steam, BioshockRemastered\\Build\\FinalEpic\\ on Epic Games. Open the menu with F7, the Pause screen button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 176,
+    "uniqueDownloads": 177,
     "endorsements": 2,
     "nexusStatus": "published",
     "features": [
