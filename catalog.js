@@ -946,7 +946,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 284,
+    "subs": 285,
     "endorsements": null,
     "favorites": 21,
     "uniqueDownloads": null,
@@ -1015,7 +1015,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2136,
+    "downloads": 2137,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1036,7 +1036,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 11,
-    "uniqueDownloads": 1807,
+    "uniqueDownloads": 1808,
     "features": [
       "Weapons",
       "Resources",
@@ -1460,7 +1460,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1653,
+    "subs": 1656,
     "endorsements": 15,
     "favorites": 203,
     "uniqueDownloads": 610,
@@ -1550,7 +1550,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12215,
+    "subs": 12218,
     "endorsements": 105,
     "favorites": 696,
     "uniqueDownloads": 6383,
@@ -2099,7 +2099,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4153,
+    "subs": 4154,
     "endorsements": 12,
     "favorites": 152,
     "uniqueDownloads": 688,
