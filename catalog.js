@@ -803,7 +803,7 @@ const catalog = [
       "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
     ],
     "steamOK": true,
-    "subs": 3897,
+    "subs": 3898,
     "endorsements": 26,
     "favorites": 137,
     "uniqueDownloads": 1493,
@@ -906,7 +906,7 @@ const catalog = [
       "Fixed saves in which a lost arena duel against Gor Hanis still counts as a win. The patch has recorded that loss correctly since 1.0.9; now it also corrects saves from before you installed it. If Scatty has already given his approval, you keep it."
     ],
     "steamOK": true,
-    "subs": 1680,
+    "subs": 1681,
     "endorsements": 44,
     "favorites": 72,
     "uniqueDownloads": 1000,
@@ -945,7 +945,7 @@ const catalog = [
     ],
     "changes": [],
     "steamOK": true,
-    "subs": 281,
+    "subs": 280,
     "endorsements": null,
     "favorites": 21,
     "uniqueDownloads": null,
@@ -982,7 +982,7 @@ const catalog = [
       "Items tab: new switch next to the amount, Inventory or On the ground (G key, LT on a controller). On the ground, everything you spawn lands at your feet, logs included. Small items stay there until you walk away and come back. The menu remembers the setting. In all 11 languages (AI translation)."
     ],
     "steamOK": true,
-    "subs": 811,
+    "subs": 812,
     "endorsements": 20,
     "favorites": 41,
     "uniqueDownloads": 1137,
@@ -1189,7 +1189,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 7069,
+    "downloads": 7070,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1212,7 +1212,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 84,
-    "uniqueDownloads": 4708,
+    "uniqueDownloads": 4709,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1314,7 +1314,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 10014,
+    "downloads": 10016,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1335,11 +1335,11 @@ const catalog = [
       "Fixed: Kill (NPCs tab, Person in Front) left the person standing, dead but still on their feet. They now fall to the ground."
     ],
     "steamOK": true,
-    "subs": 13213,
+    "subs": 13212,
     "reviewCompatibility": true,
     "endorsements": 83,
     "favorites": 850,
-    "uniqueDownloads": 6131,
+    "uniqueDownloads": 6132,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1384,7 +1384,7 @@ const catalog = [
     "shots": [],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 244,
+    "subs": 245,
     "favorites": 14,
     "steamUpdated": 1792713659,
     "features": [
@@ -1459,7 +1459,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1627,
+    "subs": 1628,
     "endorsements": 15,
     "favorites": 200,
     "uniqueDownloads": 609,
@@ -1522,12 +1522,12 @@ const catalog = [
     "key": "bannerlord-cheatmenu",
     "game": "Mount & Blade II: Bannerlord",
     "title": "Cheat Menu",
-    "version": "2.12.0",
-    "date": "2026-12-31",
+    "version": "2.13.0",
+    "date": "2027-01-01",
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12428,
+    "downloads": 12430,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1539,19 +1539,20 @@ const catalog = [
     "note": "Bannerlord 1.5.7. Install with Vortex or unblock the ZIP in Properties and extract its Modules folder into the game folder. Tick Cheat Menu in the launcher. For achievements with other mods, enable both switches in Settings and reload your campaign.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T12:20:11Z",
+      "2027-01-01T10:15:21Z",
       11,
-      26,
+      27,
       0
     ],
     "changes": [
-      "Kingdom tab: higher limits for the settlement sliders. Extra Food per Day goes up to 1000, Extra Prosperity to 500, Extra Militia to 200, Extra Loyalty and Extra Security to 100, and Settlement Tax Income to 1000%."
+      "Clan tab: Boost Target and Clan Member are now one picker, Clan Member. Skill XP, skills, levels, points and Both Perks work for one person or All. Relation, age, gear, Reset Perks and loadouts ask you to choose one person first.",
+      "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12076,
+    "subs": 12081,
     "endorsements": 105,
     "favorites": 691,
-    "uniqueDownloads": 6344,
+    "uniqueDownloads": 6346,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1572,7 +1573,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798719634,
+    "steamUpdated": 1798798533,
     "reviewCompatibility": true
   },
   {
@@ -2097,7 +2098,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4116,
+    "subs": 4117,
     "endorsements": 12,
     "favorites": 151,
     "uniqueDownloads": 687,
@@ -2235,7 +2236,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2170,
+    "downloads": 2171,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2257,7 +2258,7 @@ const catalog = [
       "Run tab: skip 1, 5 or 10 minutes at once, and a new +100,000 gold button."
     ],
     "endorsements": 16,
-    "uniqueDownloads": 1570,
+    "uniqueDownloads": 1571,
     "features": [
       "Unlimited health",
       "Weapons",
@@ -2282,7 +2283,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1806,
+    "downloads": 1809,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2307,7 +2308,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 19,
-    "uniqueDownloads": 1065,
+    "uniqueDownloads": 1067,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2895,7 +2896,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 1151,
+    "downloads": 1152,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
