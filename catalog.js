@@ -93,7 +93,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/cyberpunk2077/mods/40076",
     "steam": "",
     "repo": "",
-    "downloads": 3743,
+    "downloads": 3744,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1091500",
@@ -908,7 +908,7 @@ const catalog = [
       "Fixed saves in which a lost arena duel against Gor Hanis still counts as a win. The patch has recorded that loss correctly since 1.0.9; now it also corrects saves from before you installed it. If Scatty has already given his approval, you keep it."
     ],
     "steamOK": true,
-    "subs": 1728,
+    "subs": 1729,
     "endorsements": 44,
     "favorites": 73,
     "uniqueDownloads": 1019,
@@ -2408,15 +2408,15 @@ const catalog = [
     "category": "Cheat menus",
     "art": "335300",
     "shots": [
-      "gallery-2070174238528-13220",
-      "gallery-2070174238528-13221",
-      "gallery-2070174238528-13582"
+      "gallery-2070174238528-13584",
+      "gallery-2070174238528-13585",
+      "gallery-2070174238528-13221"
     ],
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
     "stamp": [
       "2027-01-02T01:04:12Z",
-      12,
+      11,
       7,
       0
     ],
@@ -2650,7 +2650,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4786",
     "steam": "",
     "repo": "",
-    "downloads": 229,
+    "downloads": 231,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2670,7 +2670,7 @@ const catalog = [
       "Restored the ambush leader's order to attack in Inside Job."
     ],
     "endorsements": 7,
-    "uniqueDownloads": 212,
+    "uniqueDownloads": 214,
     "features": [
       "Companions",
       "Restored content"
@@ -2861,7 +2861,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 823,
+    "downloads": 824,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
