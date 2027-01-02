@@ -1191,7 +1191,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance/mods/2422",
     "steam": "",
     "repo": "",
-    "downloads": 7197,
+    "downloads": 7203,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "379430",
@@ -1213,7 +1213,7 @@ const catalog = [
     ],
     "reviewCompatibility": true,
     "endorsements": 88,
-    "uniqueDownloads": 4789,
+    "uniqueDownloads": 4793,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1339,7 +1339,7 @@ const catalog = [
       "Caftans are now in the Gambeson slot of Custom Fighter, as in the game. Saved fighters keep theirs."
     ],
     "steamOK": true,
-    "subs": 13644,
+    "subs": 13647,
     "reviewCompatibility": true,
     "endorsements": 86,
     "favorites": 871,
@@ -1463,7 +1463,7 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1711,
+    "subs": 1712,
     "endorsements": 16,
     "favorites": 206,
     "uniqueDownloads": 618,
@@ -1531,7 +1531,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12713,
+    "downloads": 12716,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1556,7 +1556,7 @@ const catalog = [
     "subs": 12629,
     "endorsements": 107,
     "favorites": 715,
-    "uniqueDownloads": 6469,
+    "uniqueDownloads": 6471,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -2402,7 +2402,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 1110,
+    "downloads": 1111,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2425,7 +2425,7 @@ const catalog = [
       "Reviving works like a Bonfire Ascetic without the higher intensity: all other bosses and enemies at that bonfire come back too. The bonfire has to be lit (Bonfire Travel > Unlock All Bonfires lights them all)."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 900,
+    "uniqueDownloads": 901,
     "features": [
       "God mode",
       "Infinite stamina",
