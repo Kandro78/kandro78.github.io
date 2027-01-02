@@ -804,7 +804,7 @@ const catalog = [
       "The options work as before. Nothing else changed."
     ],
     "steamOK": true,
-    "subs": 3982,
+    "subs": 3981,
     "endorsements": 26,
     "favorites": 138,
     "uniqueDownloads": 1510,
@@ -1156,7 +1156,7 @@ const catalog = [
       "Edit appearance and race: opening the editor no longer changes the race of characters whose race isn't in the editor's list"
     ],
     "steamOK": true,
-    "subs": 2147,
+    "subs": 2148,
     "endorsements": 27,
     "favorites": 146,
     "uniqueDownloads": 1650,
@@ -2397,7 +2397,7 @@ const catalog = [
     "key": "ds2-cheatmenu",
     "game": "Dark Souls II: Scholar of the First Sin",
     "title": "Cheat Menu",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
@@ -2414,15 +2414,13 @@ const catalog = [
     "note": "Copy dinput8.dll and DS2CheatMenu.ini next to DarkSoulsII.exe. Scholar of the First Sin, current Steam version.",
     "nexusStatus": "published",
     "stamp": [
-      "2027-01-02T01:04:12Z",
+      "2027-01-02T11:15:27Z",
       11,
-      7,
+      8,
       0
     ],
     "changes": [
-      "New page \"Bosses\" with all 41 boss fights of the game and its DLCs. \"Warp\" takes you to the bonfire of that boss, \"Revive & Warp\" also brings him back so you can fight him again.",
-      "Each boss shows his bonfire, and whether you have defeated him.",
-      "Reviving works like a Bonfire Ascetic without the higher intensity: all other bosses and enemies at that bonfire come back too. The bonfire has to be lit (Bonfire Travel > Unlock All Bonfires lights them all)."
+      "Works together with the DS2S Randomizer through Mod Engine: the menu now also loads the randomizer's memory fix (ds2s_memfix.dll). Before, the game closed while a character was loading."
     ],
     "endorsements": 6,
     "uniqueDownloads": 901,
