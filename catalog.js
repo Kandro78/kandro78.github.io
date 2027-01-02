@@ -884,13 +884,13 @@ const catalog = [
     "key": "g1r-unofficialpatch",
     "game": "Gothic 1 Remake",
     "title": "Unofficial Patch",
-    "version": "1.0.39",
-    "date": "2026-12-31",
+    "version": "1.0.40",
+    "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
     "downloads": 2134,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
     "shots": [
@@ -899,13 +899,13 @@ const catalog = [
     "note": "Fixes quest and dialogue bugs in Gothic 1 Remake 1.1 and later. Extract the G1R folder into your Gothic 1 Remake installation folder, then enable G1R Unofficial Patch in the game's Mod Management UI.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T18:53:09Z",
+      "2027-01-02T03:15:27Z",
       2,
-      30,
+      31,
       0
     ],
     "changes": [
-      "Fixed saves in which a lost arena duel against Gor Hanis still counts as a win. The patch has recorded that loss correctly since 1.0.9; now it also corrects saves from before you installed it. If Scatty has already given his approval, you keep it."
+      "Baal Tyon's three listeners go back to their normal day when he leaves with Cor Kalom; a save where they still kneel at his empty spot is repaired on load. Friends who watch the hero turn into an animal remember it and no longer treat him as a wild beast. Jump and Take off get their key back when the key settings hold none for them (left behind by the game's key reset bug)."
     ],
     "steamOK": true,
     "subs": 1733,
@@ -920,7 +920,7 @@ const catalog = [
       "Difficulty",
       "Translations"
     ],
-    "steamUpdated": 1798743196,
+    "steamUpdated": 1798859746,
     "reviewCompatibility": true
   },
   {
@@ -940,9 +940,9 @@ const catalog = [
     "note": "Optional add-on for G1R Unofficial Patch 1.0.27+: closed exploits and design changes. New in 1.0.12: a Water Mage who skipped the mercenaries can still do Lee's Myxir quest. Extract into the game folder and enable both mods.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T18:53:09Z",
+      "2027-01-02T03:15:27Z",
       2,
-      30,
+      31,
       0
     ],
     "changes": [],
@@ -1016,7 +1016,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/hades/mods/251",
     "steam": "",
     "repo": "",
-    "downloads": 2153,
+    "downloads": 2155,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1145360",
@@ -1037,7 +1037,7 @@ const catalog = [
       "New row \"Keep Cheats On\" (Player tab): invulnerability, damage, rarity and excluded gods are stored in your save and are still set after a restart. Each save slot has its own. Off by default."
     ],
     "endorsements": 12,
-    "uniqueDownloads": 1822,
+    "uniqueDownloads": 1824,
     "features": [
       "Weapons",
       "Resources",
@@ -1532,7 +1532,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/mountandblade2bannerlord/mods/14185",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830227288",
     "repo": "",
-    "downloads": 12659,
+    "downloads": 12663,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "261550",
@@ -1554,10 +1554,10 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12496,
+    "subs": 12498,
     "endorsements": 107,
     "favorites": 707,
-    "uniqueDownloads": 6442,
+    "uniqueDownloads": 6444,
     "features": [
       "God mode",
       "Infinite ammo",
@@ -1870,7 +1870,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2624,
+    "downloads": 2625,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1894,7 +1894,7 @@ const catalog = [
     "subs": 2570,
     "endorsements": 13,
     "favorites": 97,
-    "uniqueDownloads": 2286,
+    "uniqueDownloads": 2287,
     "features": [
       "God mode",
       "Teleport",
@@ -2241,7 +2241,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/vampiresurvivors/mods/131",
     "steam": "",
     "repo": "",
-    "downloads": 2194,
+    "downloads": 2195,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1794680",
@@ -2354,7 +2354,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2636,
+    "downloads": 2639,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2378,7 +2378,7 @@ const catalog = [
       "Items: removed the \"Greatsword of Artorias\" entry, which has no item data in the game. Wolf Knight's Greatsword is the real weapon and stays."
     ],
     "endorsements": 23,
-    "uniqueDownloads": 1936,
+    "uniqueDownloads": 1938,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2403,7 +2403,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls2/mods/1856",
     "steam": "",
     "repo": "",
-    "downloads": 1074,
+    "downloads": 1077,
     "scan": "unverified",
     "category": "Cheat menus",
     "art": "335300",
@@ -2426,7 +2426,7 @@ const catalog = [
       "Reviving works like a Bonfire Ascetic without the higher intensity: all other bosses and enemies at that bonfire come back too. The bonfire has to be lit (Bonfire Travel > Unlock All Bonfires lights them all)."
     ],
     "endorsements": 6,
-    "uniqueDownloads": 881,
+    "uniqueDownloads": 884,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -3059,7 +3059,7 @@ const catalog = [
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll beside BioshockHD.exe: BioShock Remastered\\Build\\Final\\ on Steam, BioshockRemastered\\Build\\FinalEpic\\ on Epic Games. Open the menu with F7, the Pause screen button, or L3+R3 on controller.",
     "reviewCompatibility": true,
     "uniqueDownloads": 188,
-    "endorsements": 2,
+    "endorsements": 3,
     "nexusStatus": "published",
     "features": [
       "Weapons",
@@ -3173,7 +3173,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 70,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
     "shots": [
@@ -3199,7 +3199,7 @@ const catalog = [
     ],
     "stamp": [
       "2027-01-02T03:09:46Z",
-      11,
+      12,
       5,
       0
     ],
