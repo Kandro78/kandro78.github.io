@@ -1465,7 +1465,7 @@ const catalog = [
     "steamOK": true,
     "subs": 1712,
     "endorsements": 16,
-    "favorites": 206,
+    "favorites": 207,
     "uniqueDownloads": 618,
     "features": [
       "Inventory",
@@ -2762,7 +2762,7 @@ const catalog = [
     "reviewCompatibility": true,
     "steamApp": "1297900",
     "steamOK": true,
-    "subs": 31,
+    "subs": 32,
     "favorites": 3,
     "steamUpdated": 1798888134,
     "features": [
