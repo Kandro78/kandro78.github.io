@@ -66,7 +66,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3282,
+    "subs": 3281,
     "favorites": 145,
     "steamUpdated": 1797166004,
     "features": [
@@ -777,8 +777,8 @@ const catalog = [
     "key": "g1r-cheatmenu",
     "game": "Gothic 1 Remake",
     "title": "Cheat Menu",
-    "version": "3.2.0",
-    "date": "2026-12-31",
+    "version": "3.2.1",
+    "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/661",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829622912",
     "repo": "",
@@ -794,15 +794,14 @@ const catalog = [
     "note": "For Gothic 1 Remake 1.1 or later, without UE4SS. Extract into the game folder containing G1R so you get G1R\\Mods\\Kandro78-G1RCheatMenu. In Steam, open the Mod Management UI, tick G1R Cheat Menu and click Start Game.",
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-31T11:00:21Z",
+      "2027-01-02T11:08:15Z",
       12,
-      26,
+      27,
       0
     ],
     "changes": [
-      "Fly hyper speed (Player page): flying is five times faster, Space and Left Shift included. It can have its own hotkey on the Settings page.",
-      "Hero light (Player page): the hero gives off light without shadows, in ten brightness levels and with a radius from 5 to 50 m.",
-      "Full bright (World page): lights up everything without shadows, caves included, in ten levels. The sky keeps its time of day."
+      "Compatibility: the Balance page's damage, poise and parry options now leave the game's own lines in the damage script in place, so mods that rewrite the same script (such as Gothic Remake - New Balance) load next to the menu without a script error.",
+      "The options work as before. Nothing else changed."
     ],
     "steamOK": true,
     "subs": 3982,
@@ -837,7 +836,7 @@ const catalog = [
       "Hotkeys",
       "Translations"
     ],
-    "steamUpdated": 1798714837,
+    "steamUpdated": 1798888141,
     "reviewCompatibility": true
   },
   {
@@ -1316,7 +1315,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 10233,
+    "downloads": 10235,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1344,7 +1343,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 86,
     "favorites": 871,
-    "uniqueDownloads": 6252,
+    "uniqueDownloads": 6254,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1637,7 +1636,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1085,
+    "subs": 1086,
     "endorsements": 22,
     "favorites": 42,
     "uniqueDownloads": 2662,
@@ -1716,7 +1715,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11670,
+    "downloads": 11671,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1739,7 +1738,7 @@ const catalog = [
     ],
     "endorsements": 164,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4322,
+    "uniqueDownloads": 4323,
     "features": [
       "God mode",
       "Unlimited health",
@@ -1870,7 +1869,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/thebindingofisaacrebirth/mods/143",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824904878",
     "repo": "",
-    "downloads": 2631,
+    "downloads": 2632,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "250900",
@@ -1891,10 +1890,10 @@ const catalog = [
       "Fixed: holding Back and pressing A on a controller opens the menu again. The game patch of 26 November changed how it reports controller buttons to mods"
     ],
     "steamOK": true,
-    "subs": 2579,
+    "subs": 2580,
     "endorsements": 13,
     "favorites": 97,
-    "uniqueDownloads": 2293,
+    "uniqueDownloads": 2294,
     "features": [
       "God mode",
       "Teleport",
@@ -2016,7 +2015,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/witcher3/mods/15815",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3842229922",
     "repo": "",
-    "downloads": 3433,
+    "downloads": 3434,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "292030",
@@ -2043,7 +2042,7 @@ const catalog = [
     "subs": 2175,
     "endorsements": 27,
     "favorites": 156,
-    "uniqueDownloads": 2181,
+    "uniqueDownloads": 2182,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2354,7 +2353,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksouls3/mods/2474",
     "steam": "",
     "repo": "",
-    "downloads": 2671,
+    "downloads": 2673,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "374320",
@@ -2378,7 +2377,7 @@ const catalog = [
       "Items: removed the \"Greatsword of Artorias\" entry, which has no item data in the game. Wolf Knight's Greatsword is the real weapon and stays."
     ],
     "endorsements": 24,
-    "uniqueDownloads": 1956,
+    "uniqueDownloads": 1958,
     "features": [
       "Infinite stamina",
       "Equipment",
@@ -2458,7 +2457,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage2/mods/4780",
     "steam": "",
     "repo": "",
-    "downloads": 793,
+    "downloads": 794,
     "scan": "cleared",
     "category": "Patches",
     "art": "1238040",
@@ -2745,13 +2744,13 @@ const catalog = [
     "key": "g1r-ws3862989202",
     "game": "Gothic 1 Remake",
     "title": "G1R Quality of Life",
-    "version": "2.0.0",
-    "date": "2026-12-27",
+    "version": "2.0.1",
+    "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/773",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862989202",
     "repo": "",
     "downloads": 75,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Gameplay",
     "art": "1297900",
     "shots": [
@@ -2765,7 +2764,7 @@ const catalog = [
     "steamOK": true,
     "subs": 31,
     "favorites": 3,
-    "steamUpdated": 1798401541,
+    "steamUpdated": 1798888134,
     "features": [
       "Teleport",
       "Inventory",
@@ -2782,26 +2781,15 @@ const catalog = [
     "endorsements": 0,
     "nexusStatus": "published",
     "stamp": [
-      "2026-12-27T19:58:48Z",
+      "2027-01-02T11:08:10Z",
       13,
-      2,
+      3,
       0
     ],
     "changes": [
-      "Sort mode \"Type and effect\": weapons by type and damage, then ammunition, armor, jewellery, runes, scrolls, food, potions and the rest",
-      "The sort mode also works in trade, chest and corpse lists (own option)",
-      "All switches and modes are now in the game's own Settings as well; keys and language stay in the F6 menu",
-      "Clock on screen: time, or day and time",
-      "Quicksave on a timer, every 5 to 30 minutes, only while it is calm",
-      "Load the last save three seconds after death",
-      "Put the teleport rune away after the jump",
-      "Show an item's base value while trading",
-      "\"Reset all to vanilla\" asks for a second press",
-      "Fixed: with the F6 menu open over the inventory or a talk, a held key switched an option on and off again and again",
-      "Fixed: \"Double-click to load save\" ignored a normal, fast double-click",
-      "Fixed: \"Subtitles for Orcish speech\" never showed any subtitles",
-      "Fixed: \"Show save list scrollbar\" never showed a scrollbar",
-      "Everything new is off by default. Version 1.0.0 stays under Old files in case this update gives you trouble"
+      "Compatibility: \"Separate bonus stat pool\" no longer changes the game's teaching script, so mods that rewrite that script (such as Gothic Remake - New Balance) load next to Quality of Life without a script error",
+      "Next to Gothic Remake - New Balance the bonus stat pool does nothing: that mod sells attribute points by its own limits per teacher",
+      "Nothing else changed"
     ]
   },
   {
@@ -2905,7 +2893,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 1333,
+    "downloads": 1335,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2916,7 +2904,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 1020,
+    "uniqueDownloads": 1021,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -3172,7 +3160,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock2/mods/133",
     "steam": "",
     "repo": "",
-    "downloads": 74,
+    "downloads": 75,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
@@ -3183,7 +3171,7 @@ const catalog = [
     ],
     "note": "For BioShock 2: Legacy Edition. Extract dinput8.dll into BioShock 2 Remastered\\Build\\Final\\ beside Bioshock2HD.exe. Open the menu with F9, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 55,
+    "uniqueDownloads": 56,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
