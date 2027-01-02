@@ -732,7 +732,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/678",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3829858119",
     "repo": "",
-    "downloads": 2662,
+    "downloads": 2663,
     "scan": "cleared",
     "category": "Utilities",
     "art": "1297900",
@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12452,
+    "subs": 12453,
     "endorsements": 106,
     "favorites": 707,
     "uniqueDownloads": 6429,
@@ -3171,7 +3171,7 @@ const catalog = [
     "steam": "",
     "repo": "",
     "downloads": 62,
-    "scan": "unverified",
+    "scan": "cleared",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
     "shots": [
