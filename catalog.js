@@ -66,7 +66,7 @@ const catalog = [
     ],
     "note": "Subscribe on Steam Workshop and let Steam finish downloading the mod before starting the game.",
     "steamOK": true,
-    "subs": 3283,
+    "subs": 3284,
     "favorites": 145,
     "steamUpdated": 1797166004,
     "features": [
@@ -196,7 +196,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1151",
     "steam": "",
     "repo": "",
-    "downloads": 462,
+    "downloads": 463,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "976620",
@@ -405,7 +405,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 2124,
+    "downloads": 2126,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -425,7 +425,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1793,
+    "uniqueDownloads": 1795,
     "features": [
       "First person",
       "Third person",
@@ -545,7 +545,7 @@ const catalog = [
       "Mod folder stays dtuner, so 2.0.0 saves and settings carry over. In the launcher it is now called \"EU4 Cheat Menu\"."
     ],
     "steamOK": true,
-    "subs": 346,
+    "subs": 347,
     "endorsements": 1,
     "favorites": 12,
     "uniqueDownloads": 212,
@@ -804,7 +804,7 @@ const catalog = [
       "The options work as before. Nothing else changed."
     ],
     "steamOK": true,
-    "subs": 3993,
+    "subs": 3994,
     "endorsements": 26,
     "favorites": 139,
     "uniqueDownloads": 1512,
@@ -888,7 +888,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/gothic1remake/mods/700",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833295241",
     "repo": "",
-    "downloads": 2152,
+    "downloads": 2155,
     "scan": "unverified",
     "category": "Patches",
     "art": "1297900",
@@ -910,7 +910,7 @@ const catalog = [
     "subs": 1762,
     "endorsements": 44,
     "favorites": 73,
-    "uniqueDownloads": 1025,
+    "uniqueDownloads": 1026,
     "features": [
       "Reputation",
       "Followers",
@@ -1339,10 +1339,10 @@ const catalog = [
       "Caftans are now in the Gambeson slot of Custom Fighter, as in the game. Saved fighters keep theirs."
     ],
     "steamOK": true,
-    "subs": 13681,
+    "subs": 13680,
     "reviewCompatibility": true,
-    "endorsements": 86,
-    "favorites": 872,
+    "endorsements": 87,
+    "favorites": 873,
     "uniqueDownloads": 6268,
     "features": [
       "God mode",
@@ -1440,7 +1440,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3976",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834401804",
     "repo": "",
-    "downloads": 915,
+    "downloads": 918,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "1771300",
@@ -1463,10 +1463,10 @@ const catalog = [
       "If you also use my Cheat Menu, update it to 3.7.2."
     ],
     "steamOK": true,
-    "subs": 1713,
+    "subs": 1714,
     "endorsements": 16,
     "favorites": 208,
-    "uniqueDownloads": 618,
+    "uniqueDownloads": 621,
     "features": [
       "Inventory",
       "Crafting",
@@ -1553,7 +1553,7 @@ const catalog = [
       "Battle tab: Enemies Never Flee. Enemies fight to the last soldier: they don't flee or retreat in fought or simulated battles, and troops of factions at war with you never desert. Castle defenders can still fall back to the keep."
     ],
     "steamOK": true,
-    "subs": 12674,
+    "subs": 12673,
     "endorsements": 108,
     "favorites": 715,
     "uniqueDownloads": 6475,
@@ -1636,7 +1636,7 @@ const catalog = [
       "Tested on Build 42.22.2."
     ],
     "steamOK": true,
-    "subs": 1087,
+    "subs": 1086,
     "endorsements": 22,
     "favorites": 42,
     "uniqueDownloads": 2663,
@@ -1736,7 +1736,7 @@ const catalog = [
       "Fixed the whole menu disappearing when you select an item while a mod or the console command SetImageSpace forces a screen color effect on the game (not in VR).",
       "New switch Settings > 3D Item Preview. Turn it off if the menu still disappears when you select an item."
     ],
-    "endorsements": 164,
+    "endorsements": 165,
     "reviewCompatibility": true,
     "uniqueDownloads": 4328,
     "features": [
@@ -2102,7 +2102,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4283,
+    "subs": 4285,
     "endorsements": 12,
     "favorites": 155,
     "uniqueDownloads": 698,
@@ -2847,7 +2847,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/sekiro/mods/3080",
     "steam": "",
     "repo": "",
-    "downloads": 902,
+    "downloads": 903,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-11866994641928-22777",
@@ -2858,7 +2858,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to sekiro.exe (...\\steamapps\\common\\Sekiro). F8 or L3+R3 opens the menu. Needs game version 1.06.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 738,
+    "uniqueDownloads": 739,
     "endorsements": 10,
     "nexusStatus": "published",
     "features": [
@@ -2979,7 +2979,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/darksoulsremastered/mods/1641",
     "steam": "",
     "repo": "",
-    "downloads": 637,
+    "downloads": 638,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-10445360465513-9929",
@@ -2990,7 +2990,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll into the game folder, next to DarkSoulsRemastered.exe (...\\steamapps\\common\\DARK SOULS REMASTERED). F8 or Back + Start opens the menu. Offline only.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 527,
+    "uniqueDownloads": 528,
     "endorsements": 7,
     "nexusStatus": "published",
     "features": [
@@ -3033,7 +3033,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
-    "downloads": 300,
+    "downloads": 301,
     "scan": "cleared",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
@@ -3044,7 +3044,7 @@ const catalog = [
     ],
     "note": "For BioShock: Legacy Edition. Extract dinput8.dll beside BioshockHD.exe: BioShock Remastered\\Build\\Final\\ on Steam, BioshockRemastered\\Build\\FinalEpic\\ on Epic Games. Open the menu with F7, the Pause screen button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 213,
+    "uniqueDownloads": 214,
     "endorsements": 3,
     "nexusStatus": "published",
     "features": [
