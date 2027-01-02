@@ -144,7 +144,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/dragonage/mods/7133",
     "steam": "",
     "repo": "",
-    "downloads": 2808,
+    "downloads": 2810,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "47810",
@@ -168,7 +168,7 @@ const catalog = [
     ],
     "endorsements": 39,
     "reviewCompatibility": true,
-    "uniqueDownloads": 1402,
+    "uniqueDownloads": 1403,
     "features": [
       "God mode",
       "Unlimited mana",
@@ -332,7 +332,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1137",
     "steam": "",
     "repo": "",
-    "downloads": 313,
+    "downloads": 314,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -349,7 +349,7 @@ const catalog = [
     ],
     "changes": [],
     "endorsements": 9,
-    "uniqueDownloads": 273,
+    "uniqueDownloads": 274,
     "features": [
       "Perks",
       "Sprint",
@@ -405,7 +405,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/enderalspecialedition/mods/1136",
     "steam": "",
     "repo": "",
-    "downloads": 2081,
+    "downloads": 2083,
     "scan": "cleared",
     "category": "Gameplay",
     "art": "976620",
@@ -425,7 +425,7 @@ const catalog = [
       "Removed leftover debug logging."
     ],
     "endorsements": 13,
-    "uniqueDownloads": 1754,
+    "uniqueDownloads": 1756,
     "features": [
       "First person",
       "Third person",
@@ -1316,7 +1316,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/kingdomcomedeliverance2/mods/3850",
     "steam": "https://steamcommunity.com/sharedfiles/filedetails/?id=3824912779",
     "repo": "",
-    "downloads": 10174,
+    "downloads": 10177,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1771300",
@@ -1344,7 +1344,7 @@ const catalog = [
     "reviewCompatibility": true,
     "endorsements": 86,
     "favorites": 866,
-    "uniqueDownloads": 6219,
+    "uniqueDownloads": 6220,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -1716,7 +1716,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/skyrimspecialedition/mods/197280",
     "steam": "",
     "repo": "",
-    "downloads": 11630,
+    "downloads": 11631,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "489830",
@@ -1739,7 +1739,7 @@ const catalog = [
     ],
     "endorsements": 163,
     "reviewCompatibility": true,
-    "uniqueDownloads": 4296,
+    "uniqueDownloads": 4297,
     "features": [
       "God mode",
       "Unlimited health",
@@ -2103,7 +2103,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4228,
+    "subs": 4229,
     "endorsements": 12,
     "favorites": 154,
     "uniqueDownloads": 694,
@@ -2288,7 +2288,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/taintedgrailthefallofavalon/mods/420",
     "steam": "",
     "repo": "",
-    "downloads": 1888,
+    "downloads": 1889,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1466060",
@@ -2313,7 +2313,7 @@ const catalog = [
       "Both game versions (IL2CPP and Mono) get this update."
     ],
     "endorsements": 20,
-    "uniqueDownloads": 1127,
+    "uniqueDownloads": 1128,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2601,7 +2601,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/lordsofthefallen2023/mods/135",
     "steam": "",
     "repo": "",
-    "downloads": 482,
+    "downloads": 484,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "1501750",
@@ -2622,7 +2622,7 @@ const catalog = [
       "New on the Player tab: Stamina Regeneration, from +10 to +500 per second on top of the game's own. +0/s is off."
     ],
     "endorsements": 4,
-    "uniqueDownloads": 357,
+    "uniqueDownloads": 358,
     "features": [
       "God mode",
       "Infinite stamina",
@@ -2905,7 +2905,7 @@ const catalog = [
     "nexus": "https://www.nexusmods.com/eldenring/mods/12095",
     "steam": "",
     "repo": "",
-    "downloads": 1290,
+    "downloads": 1292,
     "scan": "cleared",
     "category": "Cheat menus",
     "art": "gallery-18610093305663-82489",
@@ -2916,7 +2916,7 @@ const catalog = [
     ],
     "note": "Copy dinput8.dll and steam_appid.txt next to eldenring.exe. Start Steam, then eldenring.exe itself (not the Play button). Offline only. Needs game version 1.17.2.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 993,
+    "uniqueDownloads": 994,
     "endorsements": 6,
     "nexusStatus": "published",
     "features": [
@@ -3167,13 +3167,13 @@ const catalog = [
     "key": "n4853-nx133",
     "game": "BioShock 2",
     "title": "BioShock 2 Legacy Edition Unofficial Patch and QoL",
-    "version": "1.1.3",
+    "version": "1.2.0",
     "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/bioshock2/mods/133",
     "steam": "",
     "repo": "",
-    "downloads": 66,
-    "scan": "cleared",
+    "downloads": 70,
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
     "shots": [
@@ -3183,7 +3183,7 @@ const catalog = [
     ],
     "note": "For BioShock 2: Legacy Edition. Extract dinput8.dll into BioShock 2 Remastered\\Build\\Final\\ beside Bioshock2HD.exe. Open the menu with F9, the Pause screen Unofficial Patch button, or L3+R3 on controller.",
     "reviewCompatibility": true,
-    "uniqueDownloads": 50,
+    "uniqueDownloads": 51,
     "endorsements": 0,
     "nexusStatus": "published",
     "features": [
@@ -3198,13 +3198,16 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2027-01-02T02:29:46Z",
+      "2027-01-02T03:09:46Z",
       11,
-      4,
+      5,
       0
     ],
     "changes": [
-      "Fixed Instant Hack: it now completes the hack and gives the bonus reward. Before, the hack stayed unfinished, and after a remote hack dart the weapon could not fire again."
+      "Added Weapon Spread (Gameplay tab, 0% to 200%): scales the bullet and projectile spread of guns. In the game's data this is mostly the shotgun.",
+      "Fixed HUD Scale moving the HUD toward the middle of the screen above 100% and toward the edge below 100%. The HUD now grows and shrinks in place.",
+      "Fixed HUD Scale not resizing the weapon and ammo dial in place.",
+      "Fixed Instant Hack skipping the blue-zone bonus on most machines. 1.1.3 gave it only on safes and a few doors."
     ]
   }
 ];
