@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12449,
+    "subs": 12452,
     "endorsements": 106,
     "favorites": 707,
     "uniqueDownloads": 6429,
@@ -2103,7 +2103,7 @@ const catalog = [
       "Fixed: the menu showed empty buttons, with only numbers visible, when the text language in the game's options differed from the Steam language (for example Steam in Chinese, the game in English). It now uses the language the game shows. Reported by Nana."
     ],
     "steamOK": true,
-    "subs": 4217,
+    "subs": 4218,
     "endorsements": 12,
     "favorites": 153,
     "uniqueDownloads": 694,
@@ -3040,13 +3040,13 @@ const catalog = [
     "key": "n1216-nx262",
     "game": "BioShock",
     "title": "BioShock Legacy Edition Unofficial Patch and QoL",
-    "version": "1.2.0",
-    "date": "2027-01-01",
+    "version": "1.2.1",
+    "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/bioshock/mods/262",
     "steam": "",
     "repo": "",
     "downloads": 253,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-5222680232198-2397",
     "shots": [
@@ -3072,13 +3072,15 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2027-01-01T16:22:32Z",
+      "2027-01-02T00:38:33Z",
       13,
-      5,
+      6,
       0
     ],
     "changes": [
-      "Added: support for the Epic Games version. Put dinput8.dll into Build\\FinalEpic, beside BioshockHD.exe."
+      "Fixed: Ultrawide HUD Layout squeezed the HUD into the middle of the screen on 21:9 and 32:9. Health, EVE, ammo and plasmids now sit at the screen edges at their normal proportions.",
+      "Fixed: the security alarm timer moved to the middle of the screen with Ultrawide HUD Layout on or HUD Scale below 100%.",
+      "Fixed: with HUD Scale or Ultrawide HUD Layout on, the weapon and plasmid selector was too small and, at other HUD scales, in the wrong place, and the plasmid name was too large."
     ]
   },
   {
@@ -3163,13 +3165,13 @@ const catalog = [
     "key": "n4853-nx133",
     "game": "BioShock 2",
     "title": "BioShock 2 Legacy Edition Unofficial Patch and QoL",
-    "version": "1.1.0",
-    "date": "2026-12-31",
+    "version": "1.1.2",
+    "date": "2027-01-02",
     "nexus": "https://www.nexusmods.com/bioshock2/mods/133",
     "steam": "",
     "repo": "",
     "downloads": 62,
-    "scan": "cleared",
+    "scan": "unverified",
     "category": "Patches",
     "art": "gallery-20843476287621-1153",
     "shots": [
@@ -3194,16 +3196,15 @@ const catalog = [
       "Bug fixes"
     ],
     "stamp": [
-      "2026-12-31T13:42:56Z",
+      "2027-01-02T00:38:33Z",
       11,
-      2,
+      3,
       0
     ],
     "changes": [
-      "Added Dynamic Shadow Resolution (256 Vanilla, 512, 1024 default fix, 2048) to the Graphics tab in all 9 languages, raising character and Splicer dynamic shadow maps (MinShadowRes, MaxShadowRes, ScreenToShadowRes) above vanilla's 256px cap.",
-      "Fixed 21:9 and 32:9 Ultrawide HUD Layout so gameswf widens the HUD visible stage rectangle without stretching gauges or removing 16:9 pillarbox bars from Pause, Map, or Hacking screens, and separated HUDPC and HUDRadial state slots from PausePC.swf so Pause never affects crosshair scaling.",
-      "Improved Disable PC Auto-Aim on Mouse, 16x Anisotropic Filtering, and Fine Mouse Sensitivity sync with BioShock 2's native Options: controller Auto-Aim now survives game restarts (persisted via GameAutoAim in Bioshock2UnofficialPatch.ini) and mirrors live onto UGamepadPlayerInput when switching between mouse and controller mid-level, 16x Anisotropic Filtering applies live via UBioRenderDevice::SetAnisotropy, and UPCOptionsData stays aligned without overwriting pending changes before you click Accept.",
-      "Hardened F10 and WM_SYSKEYUP input handling so binding F10 to a mod hotkey or releasing system keys while the menu is open never triggers a Windows menu-bar focus freeze."
+      "Fixed the Ultrawide HUD Layout at 21:9 and 32:9: the plasmid name no longer runs into the EVE dial, and the two small tan squares and the stray radio on the right are gone.",
+      "Fixed HUD Scale changing the size of the hypo dials, ammo display and plasmid name relative to each other, and moving the plasmid name away from the gauges.",
+      "Fixed Viewmodel FOV not showing until you tabbed out of the game. It now changes right away."
     ]
   }
 ];
