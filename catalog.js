@@ -1340,7 +1340,7 @@ const catalog = [
       "Caftans are now in the Gambeson slot of Custom Fighter, as in the game. Saved fighters keep theirs."
     ],
     "steamOK": true,
-    "subs": 13493,
+    "subs": 13496,
     "reviewCompatibility": true,
     "endorsements": 86,
     "favorites": 866,
@@ -1554,7 +1554,7 @@ const catalog = [
       "Kingdom tab: Minor Factions, Remove All. Destroys every minor faction at once, also those serving a kingdom. Their lords and parties disappear and do not come back. This cannot be undone, so save first."
     ],
     "steamOK": true,
-    "subs": 12498,
+    "subs": 12500,
     "endorsements": 107,
     "favorites": 707,
     "uniqueDownloads": 6444,
